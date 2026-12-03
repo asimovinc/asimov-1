@@ -1,5 +1,11 @@
-*.STEP filter=lfs diff=lfs merge=lfs -text
-*.3mf filter=lfs diff=lfs merge=lfs -text
+# Git LFS: STEP, SolidWorks and 3MF files. Everything else, including STL, uses ordinary Git.
+# Patterns are case-insensitive so they match the same files on every OS.
+*.[sS][tT][eE][pP] filter=lfs diff=lfs merge=lfs -text
+*.[sS][tT][pP] filter=lfs diff=lfs merge=lfs -text
+*.[sS][lL][dD][pP][rR][tT] filter=lfs diff=lfs merge=lfs -text
+*.[sS][lL][dD][aA][sS][mM] filter=lfs diff=lfs merge=lfs -text
+*.[sS][lL][dD][dD][rR][wW] filter=lfs diff=lfs merge=lfs -text
+*.3[mM][fF] filter=lfs diff=lfs merge=lfs -text
 
 # Generated, self-contained viewer; store in ordinary Git without a text diff.
 mechanical/accessories/chair/preview/*.HTML -diff linguist-generated=true
