@@ -1,4 +1,4 @@
-name: Fabrication manifest
+name: Checks
 
 on:
   pull_request:
@@ -8,13 +8,16 @@ on:
 
 jobs:
   check:
-    name: Check generated fabrication manifest
+    name: Checks
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-        with:
-          lfs: true
+
+      # Fails if a STEP, SolidWorks or 3MF file was committed outside Git LFS
+      # (e.g. from a machine without `git lfs install`). Fix: git add --renormalize <file>.
+      - name: STEP, SolidWorks and 3MF files are in Git LFS
+        run: git lfs fsck --pointers
 
       - name: Set up Python
         uses: actions/setup-python@v5

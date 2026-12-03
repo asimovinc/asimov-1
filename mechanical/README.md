@@ -66,6 +66,6 @@ Commit both generated outputs alongside fabrication-file changes. The manifest r
 
 ## File storage
 
-Uppercase `.STEP` files and `.3mf` projects use Git LFS. The shoe STL and small documents use ordinary Git. Keep the original supplier/archive packages in the ignored root `temp/` folder while preparing contributions.
+STEP, SolidWorks and `.3mf` files use Git LFS: run `git lfs install` once before cloning or committing. STL files and small documents use ordinary Git. Keep the original supplier/archive packages in the ignored root `temp/` folder while preparing contributions.
 
 Hardware files are covered by the repository's [CERN-OHL-S-2.0 hardware license](../HARDWARE-LICENSE.txt).
