@@ -10,7 +10,7 @@ Asimov is an open-source humanoid robot that you can build, train and customize.
   <a href="https://asimov.inc">Website</a> ·
   <a href="https://manual.asimov.inc">Manual</a> ·
   <a href="https://asimov.inc/diy-kit">DIY Kit</a> ·
-  <a href="https://static.asimov.inc/asimov/v1/asimov-v1-20260420.html">3D Model</a> ·
+  <a href="https://static.asimov.inc/asimov/v1/asimov-v1-20260924.html">3D Model</a> ·
   <a href="mechanical/accessories/README.md">Accessories</a> ·
   <a href="https://discord.gg/HzDfGN7kUw">Discord</a> ·
   <a href="https://x.com/asimovinc">X</a> ·
