@@ -585,6 +585,12 @@
     {
       "subassembly": "500",
       "fabrication_class": "MJF_PA12",
+      "part_id": "ASV1_500_07C",
+      "path": "mechanical/ASV1/500/FABRICATION/MJF_PA12/ASV1_500_07C.STEP"
+    },
+    {
+      "subassembly": "500",
+      "fabrication_class": "MJF_PA12",
       "part_id": "ASV1_500_10C",
       "path": "mechanical/ASV1/500/FABRICATION/MJF_PA12/ASV1_500_10C.STEP"
     },
@@ -593,12 +599,6 @@
       "fabrication_class": "MJF_PA12",
       "part_id": "ASV1_500_13C",
       "path": "mechanical/ASV1/500/FABRICATION/MJF_PA12/ASV1_500_13C.STEP"
-    },
-    {
-      "subassembly": "500",
-      "fabrication_class": "MJF_PA12",
-      "part_id": "ASV1_500_14C",
-      "path": "mechanical/ASV1/500/FABRICATION/MJF_PA12/ASV1_500_14C.STEP"
     },
     {
       "subassembly": "500",
@@ -813,6 +813,12 @@
     {
       "subassembly": "600",
       "fabrication_class": "MJF_PA12",
+      "part_id": "ASV1_600_07C",
+      "path": "mechanical/ASV1/600/FABRICATION/MJF_PA12/ASV1_600_07C.STEP"
+    },
+    {
+      "subassembly": "600",
+      "fabrication_class": "MJF_PA12",
       "part_id": "ASV1_600_10C",
       "path": "mechanical/ASV1/600/FABRICATION/MJF_PA12/ASV1_600_10C.STEP"
     },
@@ -821,12 +827,6 @@
       "fabrication_class": "MJF_PA12",
       "part_id": "ASV1_600_13C",
       "path": "mechanical/ASV1/600/FABRICATION/MJF_PA12/ASV1_600_13C.STEP"
-    },
-    {
-      "subassembly": "600",
-      "fabrication_class": "MJF_PA12",
-      "part_id": "ASV1_600_14C",
-      "path": "mechanical/ASV1/600/FABRICATION/MJF_PA12/ASV1_600_14C.STEP"
     },
     {
       "subassembly": "600",

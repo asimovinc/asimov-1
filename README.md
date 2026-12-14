@@ -51,7 +51,7 @@ Asimov 1 is a 1.2 m, 35 kg biped with 25 actuated degrees of freedom. This repos
 > **Option 1: DIY Kit:** Everything you need to build Asimov 1, unassembled. Shipping now for $20,000. [Order now →](https://menlo.ai/asimov-1#buy)
 
 > [!NOTE]
-> **Option 2: Self-source:** Pull the [BOM](https://docs.menlo.ai/asimov/1/assembly-preparations/self-source/select-release-and-bom) and fabricate everything yourself. [Assembly Manual →](https://docs.menlo.ai/asimov/1)
+> **Option 2: Self-source:** Pull the [BOM](https://docs.asimov.inc/asimov/1/overview#bill-of-materials) and fabricate everything yourself. [Assembly Manual →](https://docs.menlo.ai/asimov/1)
 
 ### DIY Kit
 
@@ -66,7 +66,7 @@ Asimov 1 is a 1.2 m, 35 kg biped with 25 actuated degrees of freedom. This repos
 
 ### Self-source
 
-Start with the repo-local [fabrication manifest](mechanical/FABRICATION_MANIFEST.csv) for the CAD-derived part inventory, then cross-reference the [BOM](https://manual.asimov.inc/v1/bom) and assembly manual for procurement details, sourcing, and fabrication notes.
+Start with the repo-local [fabrication manifest](mechanical/FABRICATION_MANIFEST.csv) for the CAD-derived part inventory, then cross-reference the [BOM](https://docs.asimov.inc/asimov/1/overview#bill-of-materials) and assembly manual for procurement details, sourcing, and fabrication notes.
 
 See the [mechanical fabrication guide](mechanical/README.md) for the part-naming chart and material/process classes. The accessories have their own section [below](#accessories).
 
