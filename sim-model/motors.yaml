@@ -1,0 +1,64 @@
+# Actuator specs by part number, at the joint (after the gearbox). Units: SI.
+#   armature      kg·m²  reflected rotor inertia: rotor inertia (motor side) × reduction ratio²
+#   peak_torque   N·m    datasheet peak torque
+#   rated_torque  N·m    datasheet rated torque
+#   max_velocity  rad/s  datasheet peak (output) speed
+#   friction      N·m    Coulomb friction (MuJoCo frictionloss)
+
+motors:
+  EC-A4310-P2-36:
+    armature: 0.0235872    # 18.2 kg·mm² × 36²
+    peak_torque: 36.0
+    rated_torque: 12.0
+    max_velocity: 9.3201   # 89 RPM
+    friction: 0.40
+
+  EC-A4315-P2-36:
+    armature: 0.033048     # 25.5 kg·mm² × 36²
+    peak_torque: 75.0
+    rated_torque: 25.0
+    max_velocity: 12.2522  # 117 RPM
+    friction: 0.70
+
+  EC-A6416-P2-25:
+    armature: 0.065246875  # 104.395 kg·mm² × 25²
+    peak_torque: 120.0
+    rated_torque: 40.0
+    max_velocity: 12.5664  # 120 RPM
+    friction: 0.70
+
+  EC-A3814-H14-107:
+    armature: 0.034347     # 3 kg·mm² × 107²
+    peak_torque: 60.0
+    rated_torque: 20.0
+    max_velocity: 5.4454   # 52 RPM
+    friction: 0.70
+
+  EC-A5013-H17-100:
+    armature: 0.1          # 10 kg·mm² × 100²
+    peak_torque: 90.0
+    rated_torque: 30.0
+    max_velocity: 3.9794   # 38 RPM
+    friction: 0.20
+
+  SM45BL-24V:
+    armature: 0.010        # ESTIMATE, not published: ~0.8 g·cm² rotor (Ø9 × 17 mm) × 353²; plausible range 0.003–0.03
+    peak_torque: 4.413     # 45 kg·cm
+    rated_torque: 1.471    # 15 kg·cm
+    max_velocity: 7.3304   # 70 RPM
+    friction: 0.3          # ESTIMATE, not published: no-load drag at 70 RPM is 0.26–0.44 N·m from the no-load current
+
+  # Ankle joints: 2 × EC-A4310-P2-36 through the linkage at the flat pose, k_p = 2.02, k_r = 0.80.
+  asimov_1_ankle_pitch_motor_virtual:
+    armature: 0.19249042   # 2 × 2.02² × 0.0235872
+    peak_torque: 145.44    # 2 × 2.02 × 36
+    rated_torque: 48.48    # 2 × 2.02 × 12
+    max_velocity: 4.6139   # 9.3201 / 2.02
+    friction: 1.616        # 2 × 2.02 × 0.40
+
+  asimov_1_ankle_roll_motor_virtual:
+    armature: 0.03019162   # 2 × 0.80² × 0.0235872
+    peak_torque: 57.6      # 2 × 0.80 × 36
+    rated_torque: 19.2     # 2 × 0.80 × 12
+    max_velocity: 11.6501  # 9.3201 / 0.80
+    friction: 0.64         # 2 × 0.80 × 0.40
