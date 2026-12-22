@@ -1,0 +1,74 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: James Lim <jameslim@menlo.ai>
+Date: Mon, 16 Nov 2026 10:40:00 +0800
+Subject: arm64: dts: rockchip: rk3588s-radxa-cm5-io: run the CAN SPI
+ controllers without DMA
+
+spi0 (feb00000), spi1 (feb10000) and spi4 (fecb0000) carry the six
+MCP2518FD CAN controllers of the Asimov motor control board (enabled by
+the mcb-io overlay). rk3588-base.dtsi gives each of them a PL330 TX and
+RX channel, and spi-rockchip uses DMA for every transfer of 64 bytes or
+more, which a burst of CAN replies read by the mcp251xfd IRQ thread is.
+
+On PREEMPT_RT that DMA path can livelock: pl330_issue_pending() resumes
+the PL330 through runtime PM, rpm_resume() busy-waits (the PL330 is
+irq-safe) for a runtime suspend in progress, and the SCHED_OTHER pm
+kworker that would finish that suspend never runs on the CPU the
+SCHED_FIFO CAN IRQ thread spins on. The bus falls silent and the CPU
+starves.
+
+Delete the dmas and dma-names properties of the three controllers, so
+spi-rockchip finds no DMA channel and runs every transfer in PIO mode.
+The livelock path is gone, and the large reads are faster too (64 us
+instead of 82 us average for 64-127 byte reads on the bench). An
+overlay cannot delete a property, so this is done in the board DTS.
+
+Expected at boot, once per controller, and harmless:
+| rockchip-spi feb00000.spi: Failed to request optional TX DMA channel
+| rockchip-spi feb00000.spi: Failed to request optional RX DMA channel
+(-ENODEV: of_dma_request_slave_channel() finds no "dmas" property).
+
+Signed-off-by: James Lim <jameslim@menlo.ai>
+---
+ arch/arm64/boot/dts/rockchip/rk3588s-radxa-cm5-io.dts
+ 1 file changed, 27 insertions(+)
+
+diff --git a/arch/arm64/boot/dts/rockchip/rk3588s-radxa-cm5-io.dts b/arch/arm64/boot/dts/rockchip/rk3588s-radxa-cm5-io.dts
+--- a/arch/arm64/boot/dts/rockchip/rk3588s-radxa-cm5-io.dts
++++ b/arch/arm64/boot/dts/rockchip/rk3588s-radxa-cm5-io.dts
+@@ -238,6 +238,33 @@
+ 	status = "okay";
+ };
+ 
++/*
++ * Asimov: spi0, spi1 and spi4 drive the six MCP2518FD CAN controllers (the
++ * mcb-io overlay enables them). Give them no DMA channels, so spi-rockchip
++ * runs every transfer in PIO mode. A transfer of 64 bytes or more (a burst
++ * of CAN replies) would otherwise start the PL330, whose runtime resume on
++ * PREEMPT_RT can busy-wait from the CAN IRQ thread for a suspend a kworker
++ * on that CPU never gets to finish: the bus falls silent and the CPU
++ * starves. Without DMA that path is gone, and the large reads are faster
++ * too (64 us instead of 82 us on the bench). Expected at boot, once per
++ * controller: "Failed to request optional TX DMA channel" and the same for
++ * RX (-ENODEV, no "dmas" property).
++ */
++&spi0 {
++	/delete-property/ dmas;
++	/delete-property/ dma-names;
++};
++
++&spi1 {
++	/delete-property/ dmas;
++	/delete-property/ dma-names;
++};
++
++&spi4 {
++	/delete-property/ dmas;
++	/delete-property/ dma-names;
++};
++
+ &u2phy0 {
+ 	status = "okay";
+ };
+--
+Created with Armbian build tools https://github.com/armbian/build

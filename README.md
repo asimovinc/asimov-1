@@ -95,6 +95,10 @@ python3 scripts/generate_fabrication_manifest.py
 python3 scripts/generate_fabrication_manifest.py --check
 ```
 
+## Open-source software source code
+
+The source code of the GPL and LGPL programs in the Asimov robot software, including Menlo's changes to the Linux kernel and U-Boot, is published in [`open-source/`](open-source/README.md).
+
 ---
 
 ## Roadmap

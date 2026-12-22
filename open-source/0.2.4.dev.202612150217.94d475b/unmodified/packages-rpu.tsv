@@ -1,0 +1,293 @@
+package	version	architecture	source	source_version	gpl	licences
+adduser	3.152	all	adduser	3.152	yes	GPL-2+
+alsa-utils	1.2.14-1	arm64	alsa-utils	1.2.14-1	yes	GPL-2,LGPL-2+
+apt	3.0.4	arm64	apt	3.0.4	yes	GPL-2+,curl,BSD-3-clause,Expat,GPL-2
+apt-utils	3.0.4	arm64	apt	3.0.4	yes	GPL-2+,curl,BSD-3-clause,Expat,GPL-2
+armbian-bsp-cli-radxa-cm5-io-edge	26.08.0-trunk	arm64	armbian-bsp-cli-radxa-cm5-io-edge	26.08.0-trunk	unknown	-
+armbian-firmware	26.08.0-trunk	all	armbian-firmware	26.08.0-trunk	unknown	-
+base-files	26.08.0-trunk-13.8+deb13u8-trixie	arm64	base-files	26.08.0-trunk-13.8+deb13u8-trixie	yes	GPL-2+,verbatim
+base-passwd	3.6.7	arm64	base-passwd	3.6.7	yes	GPL-2,public-domain
+bash	5.2.37-2+b10	arm64	bash	5.2.37-2	yes	GPL-3+,GPL-3+ with Bison exception,GPL-2+,GFDL-NIV-1.3,Latex2e,BSD-4-clause-UC,MIT-like,permissive
+bash-completion	1:2.16.0-7	all	bash-completion	1:2.16.0-7	yes	GPL-2+
+bc	1.07.1-4+b1	arm64	bc	1.07.1-4	yes	GPL-2.0+,permissive,permissive',GPL-2.0+ with Texinfo exception,X11,public-domain
+bsdextrautils	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+bsdutils	1:2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+btrfs-progs	6.14-1	arm64	btrfs-progs	6.14-1	yes	GPL-2,GPL-3+ with Autoconf-2.0~Archive exception,FSFAP,GPL-2+,TLP-4,BSD-2-clause,LGPL-2.1+,LGPL-3+
+ca-certificates	20250419+deb13u1	all	ca-certificates	20250419+deb13u1	yes	GPL-2+,MPL-2.0
+can-utils	2023.03-1+b2	arm64	can-utils	2023.03-1	yes	GPL-2,BSD-3-clause,GPL-2 with Linux-syscall-note exception,GPL-2+
+chrony	4.6.1-3+deb13u2	arm64	chrony	4.6.1-3+deb13u2	yes	GPL-2,GPL-2+,RSA-MD
+console-setup	1.242~deb13u1	all	console-setup	1.242~deb13u1	yes	-
+console-setup-linux	1.242~deb13u1	all	console-setup	1.242~deb13u1	yes	-
+coreutils	9.7-3	arm64	coreutils	9.7-3	yes	GPL-3+,BSD-4-clause-UC,ISC,FSFULLR,GFDL-NIV-1.3
+cpio	2.15+dfsg-2	arm64	cpio	2.15+dfsg-2	yes	GPL-3+,LGPL-3+
+cron	3.0pl1-197	arm64	cron	3.0pl1-197	yes	Paul-Vixie's-license,GPL-2+,ISC,GPL-1+,Artistic
+cron-daemon-common	3.0pl1-197	all	cron	3.0pl1-197	yes	Paul-Vixie's-license,GPL-2+,ISC,GPL-1+,Artistic
+curl	8.14.1-2+deb13u7	arm64	curl	8.14.1-2+deb13u7	yes	curl,OLDAP-2.8,ISC,GPL-2+ with Autoconf-data exception,GPL-3+ with Autoconf-data exception,GPL-2+ with Libtool exception,BSD-3-clause,BSD-4-Clause-UC,FSFULLR,X11,BSD-3-Clause
+dash	0.5.12-12	arm64	dash	0.5.12-12	yes	BSD-3-Clause,public-domain,GPL-2+,BSD-3-clause
+dbus	1.16.6-0+deb13u1	arm64	dbus	1.16.6-0+deb13u1	yes	GPL-2+,AFL-2.1,and Expat,Tcl-BSDish,BSD-3-clause,BSD-3-clause-generic,LGPL-2.1+,g10-permissive,Expat
+dbus-bin	1.16.6-0+deb13u1	arm64	dbus	1.16.6-0+deb13u1	yes	GPL-2+,AFL-2.1,and Expat,Tcl-BSDish,BSD-3-clause,BSD-3-clause-generic,LGPL-2.1+,g10-permissive,Expat
+dbus-daemon	1.16.6-0+deb13u1	arm64	dbus	1.16.6-0+deb13u1	yes	GPL-2+,AFL-2.1,and Expat,Tcl-BSDish,BSD-3-clause,BSD-3-clause-generic,LGPL-2.1+,g10-permissive,Expat
+dbus-session-bus-common	1.16.6-0+deb13u1	all	dbus	1.16.6-0+deb13u1	yes	GPL-2+,AFL-2.1,and Expat,Tcl-BSDish,BSD-3-clause,BSD-3-clause-generic,LGPL-2.1+,g10-permissive,Expat
+dbus-system-bus-common	1.16.6-0+deb13u1	all	dbus	1.16.6-0+deb13u1	yes	GPL-2+,AFL-2.1,and Expat,Tcl-BSDish,BSD-3-clause,BSD-3-clause-generic,LGPL-2.1+,g10-permissive,Expat
+dbus-user-session	1.16.6-0+deb13u1	arm64	dbus	1.16.6-0+deb13u1	yes	GPL-2+,AFL-2.1,and Expat,Tcl-BSDish,BSD-3-clause,BSD-3-clause-generic,LGPL-2.1+,g10-permissive,Expat
+debconf	1.5.91	all	debconf	1.5.91	no	BSD-2-clause
+debconf-utils	1.5.91	all	debconf	1.5.91	no	BSD-2-clause
+debian-archive-keyring	2025.1	all	debian-archive-keyring	2025.1	yes	-
+debianutils	5.23.2	arm64	debianutils	5.23.2	yes	GPL-2+,public-domain,SMAIL-GPL
+debsums	3.0.2.3	all	debsums	3.0.2.3	yes	GPL,GPL-2+
+device-tree-compiler	1.7.2-2+b1	arm64	device-tree-compiler	1.7.2-2	yes	GPL-2+,BSD-2-clause,LGPL-2.1+
+dialog	1.3-20250116-1	arm64	dialog	1.3-20250116-1	yes	LGPL,other-BSD,GPL-3,public-domain
+diffutils	1:3.10-4	arm64	diffutils	1:3.10-4	yes	GPL-3+,FSFULLR,LGPL-2.1+,GPL-3+ with autoconf exception,GPL-3+ with texinfo exception,LGPL-2.0+,GPL-2+,X11,FSFAP,GFDL-NIV-1.3,LGPL-3.0+,public-domain
+dmsetup	2:1.02.205-2	arm64	lvm2	2.03.31-2	yes	GPL-2.0,LGPL-2.1,BSD-2-Clause,GPL-2.0+
+dosfstools	4.2-1.2	arm64	dosfstools	4.2-1.2	yes	GPL-3+,public-domain
+dpkg	1.22.22	arm64	dpkg	1.22.22	yes	GPL-2+,public-domain-s-s-d
+dracut-install	106-6	arm64	dracut	106-6	yes	GPL-2+,BSD-3-clause,LGPL-2.1+
+e2fsprogs	1.47.2-3+b12	arm64	e2fsprogs	1.47.2-3	yes	GPL-2,GPL-2+,0BSD,Expat,BSD-3-Clause-Variant,BSD-3-Clause,BSD-4-Clause-CMU,LGPL-2,Apache-2,ISC,GPL,MIT-US-export,Kazlib,Latex2e,GPL-2+ with Texinfo exception
+ethtool	1:6.14.2-1	arm64	ethtool	1:6.14.2-1	yes	GPL-2,GPL-3+ with autoconf exception
+fake-hwclock	0.14	all	fake-hwclock	0.14	yes	-
+fdisk	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+figlet	2.2.5-3+b2	arm64	figlet	2.2.5-3	yes	BSD-3-clause,Expat,ISC,Unicode,WTFPL-2,GPL-2+
+findutils	4.10.0-3	arm64	findutils	4.10.0-3	yes	GFDL-NIV-1.3+,GPL-3+,FSFAP,GPL-2+ with Autoconf-data exception,GPL-3+ with Autoconf-data exception,FSFULLR,GPL-2+,X11,public-domain,LGPL-2.1+,GPL with automake exception,LGPL-2+,LGPL-3+,BSD-3-clause,GPL-3+ with Bison-2.2 exception,LGPL-3,GPL,LGPL,ISC
+fping	5.1-1+b1	arm64	fping	5.1-1	no	BSD-3-Clause-Standford-Variant,Unlicense
+gcc-14-base	14.2.0-19	arm64	gcc-14	14.2.0-19	yes	-
+gpgv	2.4.7-21+deb13u1+b5	arm64	gnupg2	2.4.7-21+deb13u1	yes	GPL-3+,permissive,LGPL-2.1+,LGPL-3+,GPL-2+,Expat,BSD-3-clause,RFC-Reference,TinySCHEME,CC0-1.0
+gpiod	2.2.1-2+deb13u1	arm64	libgpiod	2.2.1-2+deb13u1	yes	LGPL-2.1+,GPL-2+,CC-BY-SA-4.0,CC0-1.0,Apache-2.0,BSD-3-clause,GPL-2+ with Autoconf exception,GPL-3+ with Autoconf exception,MIT-X-Consortium,GPL-2+ with Libtool exception
+grep	3.11-4+b1	arm64	grep	3.11-4	yes	GPL-3+
+groff-base	1.23.0-9	arm64	groff	1.23.0-9	yes	-
+gzip	1.13-1+deb13u1	arm64	gzip	1.13-1+deb13u1	yes	GPL-3+,GFDL-1.3+-no-invariant,FSF-manpages
+hostname	3.25	arm64	hostname	3.25	yes	GPL-2
+htop	3.4.1-5	arm64	htop	3.4.1-5	yes	GPL-2+
+init	1.69~deb13u1	arm64	init-system-helpers	1.69~deb13u1	yes	BSD-3-clause,GPL-2+
+init-system-helpers	1.69~deb13u1	all	init-system-helpers	1.69~deb13u1	yes	BSD-3-clause,GPL-2+
+initramfs-tools	0.148.4	all	initramfs-tools	0.148.4	yes	GPL-2+
+initramfs-tools-bin	0.148.4	arm64	initramfs-tools	0.148.4	yes	GPL-2+
+initramfs-tools-core	0.148.4	all	initramfs-tools	0.148.4	yes	GPL-2+
+iproute2	6.15.0-1	arm64	iproute2	6.15.0-1	yes	GPL-2
+iputils-ping	3:20240905-3	arm64	iputils	3:20240905-3	yes	BSD-3-clause,GPL-2+,public-domain
+iw	6.9-1+b1	arm64	iw	6.9-1	no	ISC
+jq	1.7.1-6+deb13u4	arm64	jq	1.7.1-6+deb13u4	yes	MIT,CC-BY-3.0,Expat,GPL-2.0+
+kbd	2.7.1-2	arm64	kbd	2.7.1-2	yes	GPL-2+,GPL-any,GPL-2-with-exceptions
+keyboard-configuration	1.242~deb13u1	all	console-setup	1.242~deb13u1	yes	-
+klibc-utils	2.0.14-1	arm64	klibc	2.0.14-1	yes	-
+kmod	34.2-2	arm64	kmod	34.2-2	yes	LGPL-2.1+,GPL-2+
+less	668-1	arm64	less	668-1	yes	GPL-3+,Less,and X11,X11,Spencer-86,public-domain
+libacl1	2.3.2-2+b1	arm64	acl	2.3.2-2	yes	GPL-2+,LGPL-2+
+libapparmor1	4.1.0-1	arm64	apparmor	4.1.0-1	yes	GPL-2+,BSD-3-clause,LGPL-2.1+,GPL-2
+libapt-pkg7.0	3.0.4	arm64	apt	3.0.4	yes	GPL-2+,curl,BSD-3-clause,Expat,GPL-2
+libasound2-data	1.2.14-1+deb13u1	all	alsa-lib	1.2.14-1+deb13u1	yes	LGPL-2.1+
+libasound2t64	1.2.14-1+deb13u1	arm64	alsa-lib	1.2.14-1+deb13u1	yes	LGPL-2.1+
+libatomic1	14.2.0-19	arm64	gcc-14	14.2.0-19	yes	-
+libatopology2t64	1.2.14-1+deb13u1	arm64	alsa-lib	1.2.14-1+deb13u1	yes	LGPL-2.1+
+libattr1	1:2.5.2-3	arm64	attr	1:2.5.2-3	yes	GPL-2+,LGPL-2+
+libaudit-common	1:4.0.2-2+deb13u1	all	audit	1:4.0.2-2+deb13u1	yes	GPL-2,LGPL-2.1
+libaudit1	1:4.0.2-2+deb13u1	arm64	audit	1:4.0.2-2+deb13u1	yes	GPL-2,LGPL-2.1
+libblkid1	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+libbpf1	1:1.5.0-3	arm64	libbpf	1.5.0-3	yes	LGPL-2.1,BSD-2-Clause,GPL-2.0,GPL-2 with Linux-syscall-note exception,GPL-2 with Linux-syscall-note exception OR BSD-3-Clause,GPL-2+,BSD-3-Clause
+libbrotli1	1.1.0-2+deb13u1	arm64	brotli	1.1.0-2+deb13u1	no	MIT
+libbsd0	0.12.2-2	arm64	libbsd	0.12.2-2	no	BSD-3-clause,BSD-3-clause-Regents,BSD-2-clause-NetBSD,BSD-3-clause-author,BSD-3-clause-John-Birrell,BSD-5-clause-Peter-Wemm,BSD-2-clause,BSD-2-clause-verbatim,BSD-2-clause-author,ISC,ISC-Original,Expat,public-domain,Beerware
+libbz2-1.0	1.0.8-6	arm64	bzip2	1.0.8-6	yes	BSD-variant,GPL-2
+libc-bin	2.41-12+deb13u6	arm64	glibc	2.41-12+deb13u6	yes	LGPL-2.1+,LGPL-2+,LGPL-2.1+-with-link-exception,LGPL-3+,GPL-2+,GPL-2+-with-link-exception,GPL-2,GPL-3+,FSFAP,Carnegie,Inner-Net,MIT-like-Lord,BSD-like-Spencer,PCRE,BSD-3-clause-Carnegie,Unicode-DFS-2016,BSL-1.0,SunPro,CORE-MATH,BSD-3-clause-Berkeley,BSD-3-clause-WIDE,BSD-2-clause,BSD-3-clause-Oracle,DEC,IBM,ISC,Univ-Coimbra,public-domain
+libc-l10n	2.41-12+deb13u6	all	glibc	2.41-12+deb13u6	yes	LGPL-2.1+,LGPL-2+,LGPL-2.1+-with-link-exception,LGPL-3+,GPL-2+,GPL-2+-with-link-exception,GPL-2,GPL-3+,FSFAP,Carnegie,Inner-Net,MIT-like-Lord,BSD-like-Spencer,PCRE,BSD-3-clause-Carnegie,Unicode-DFS-2016,BSL-1.0,SunPro,CORE-MATH,BSD-3-clause-Berkeley,BSD-3-clause-WIDE,BSD-2-clause,BSD-3-clause-Oracle,DEC,IBM,ISC,Univ-Coimbra,public-domain
+libc6	2.41-12+deb13u6	arm64	glibc	2.41-12+deb13u6	yes	LGPL-2.1+,LGPL-2+,LGPL-2.1+-with-link-exception,LGPL-3+,GPL-2+,GPL-2+-with-link-exception,GPL-2,GPL-3+,FSFAP,Carnegie,Inner-Net,MIT-like-Lord,BSD-like-Spencer,PCRE,BSD-3-clause-Carnegie,Unicode-DFS-2016,BSL-1.0,SunPro,CORE-MATH,BSD-3-clause-Berkeley,BSD-3-clause-WIDE,BSD-2-clause,BSD-3-clause-Oracle,DEC,IBM,ISC,Univ-Coimbra,public-domain
+libcaca0	0.99.beta20-5+deb13u1	arm64	libcaca	0.99.beta20-5+deb13u1	yes	WTFPL-2,ISC,LGPL-2+,GPL-2+,GPL
+libcap-ng0	0.8.5-4+b1	arm64	libcap-ng	0.8.5-4	yes	LGPL-2.1+,GPL-2+,GPL-3
+libcap2	1:2.75-10+deb13u1+b3	arm64	libcap2	1:2.75-10+deb13u1	yes	BSD-3-clause,GPL-2,GPL-2+
+libcap2-bin	1:2.75-10+deb13u1+b3	arm64	libcap2	1:2.75-10+deb13u1	yes	BSD-3-clause,GPL-2,GPL-2+
+libcbor0.10	0.10.2-2	arm64	libcbor	0.10.2-2	no	Expat
+libcom-err2	1.47.2-3+b12	arm64	e2fsprogs	1.47.2-3	yes	GPL-2,GPL-2+,0BSD,Expat,BSD-3-Clause-Variant,BSD-3-Clause,BSD-4-Clause-CMU,LGPL-2,Apache-2,ISC,GPL,MIT-US-export,Kazlib,Latex2e,GPL-2+ with Texinfo exception
+libcrypt1	1:4.4.38-1	arm64	libxcrypt	1:4.4.38-1	yes	-
+libcurl3t64-gnutls	8.14.1-2+deb13u7	arm64	curl	8.14.1-2+deb13u7	yes	curl,OLDAP-2.8,ISC,GPL-2+ with Autoconf-data exception,GPL-3+ with Autoconf-data exception,GPL-2+ with Libtool exception,BSD-3-clause,BSD-4-Clause-UC,FSFULLR,X11,BSD-3-Clause
+libcurl4t64	8.14.1-2+deb13u7	arm64	curl	8.14.1-2+deb13u7	yes	curl,OLDAP-2.8,ISC,GPL-2+ with Autoconf-data exception,GPL-3+ with Autoconf-data exception,GPL-2+ with Libtool exception,BSD-3-clause,BSD-4-Clause-UC,FSFULLR,X11,BSD-3-Clause
+libdb5.3t64	5.3.28+dfsg2-9	arm64	db5.3	5.3.28+dfsg2-9	yes	Sleepycat,BSD-3-clause,Ms-PL,GPL,Artistic,X11,MIT-old,TCL-like,BSD-3-clause-fjord,GPL-3,zlib
+libdbus-1-3	1.16.6-0+deb13u1	arm64	dbus	1.16.6-0+deb13u1	yes	GPL-2+,AFL-2.1,and Expat,Tcl-BSDish,BSD-3-clause,BSD-3-clause-generic,LGPL-2.1+,g10-permissive,Expat
+libdebconfclient0	0.280	arm64	cdebconf	0.280	yes	BSD-2-Clause,GPL-2+,BSD-2-clause
+libdevmapper1.02.1	2:1.02.205-2	arm64	lvm2	2.03.31-2	yes	GPL-2.0,LGPL-2.1,BSD-2-Clause,GPL-2.0+
+libdialog15	1.3-20250116-1	arm64	dialog	1.3-20250116-1	yes	LGPL,other-BSD,GPL-3,public-domain
+libdpkg-perl	1.22.22	all	dpkg	1.22.22	yes	GPL-2+,public-domain-s-s-d
+libdw1t64	0.192-4	arm64	elfutils	0.192-4	yes	GPL-3+,LGPL-3+,GPL-2+,BSD-2-clause,GFDL-NIV-1.3,LGPL-2.1+,GPL-3+ with Bison exception
+libedit2	3.1-20250104-1	arm64	libedit	3.1-20250104-1	no	BSD-3-clause
+libelf1t64	0.192-4	arm64	elfutils	0.192-4	yes	GPL-3+,LGPL-3+,GPL-2+,BSD-2-clause,GFDL-NIV-1.3,LGPL-2.1+,GPL-3+ with Bison exception
+libexpat1	2.9.0-1~deb13u1	arm64	expat	2.9.0-1~deb13u1	no	MIT
+libext2fs2t64	1.47.2-3+b12	arm64	e2fsprogs	1.47.2-3	yes	GPL-2,GPL-2+,0BSD,Expat,BSD-3-Clause-Variant,BSD-3-Clause,BSD-4-Clause-CMU,LGPL-2,Apache-2,ISC,GPL,MIT-US-export,Kazlib,Latex2e,GPL-2+ with Texinfo exception
+libfdisk1	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+libfdt1	1.7.2-2+b1	arm64	device-tree-compiler	1.7.2-2	yes	GPL-2+,BSD-2-clause,LGPL-2.1+
+libffi8	3.4.8-2	arm64	libffi	3.4.8-2	yes	Expat,X11,GPL-2+,GPL-3+,MPL-1.1,LGPL-2.1+,public-domain,GPL
+libfftw3-single3	3.3.10-2+b1	arm64	fftw3	3.3.10-2	yes	GPL-2+
+libfido2-1	1.15.0-1+b1	arm64	libfido2	1.15.0-1	no	BSD-2-clause,ISC,public-domain
+libfile-fnmatch-perl	0.02-3+b4	arm64	libfile-fnmatch-perl	0.02-3	yes	Artistic,GPL-1+
+libgcc-s1	14.2.0-19	arm64	gcc-14	14.2.0-19	yes	-
+libgcrypt20	1.11.0-7+deb13u1	arm64	libgcrypt20	1.11.0-7+deb13u1	yes	-
+libgdbm-compat4t64	1.24-2	arm64	gdbm	1.24-2	yes	GPL-3+,GPL-2+,GFDL-NIV-1.3+
+libgdbm6t64	1.24-2	arm64	gdbm	1.24-2	yes	GPL-3+,GPL-2+,GFDL-NIV-1.3+
+libglib2.0-0t64	2.84.4-3~deb13u5	arm64	glib2.0	2.84.4-3~deb13u5	yes	LGPL-2.1+,old-glib-tests,AFL-2.0,Janik-permissive,LGPL-2+,CC0-1.0,FSFULLR,Iconv-PD,Mingw-PD,Unicode-DFS-2016,Expat,GPL-2+,LGPL-3+,Apache-2.0 with LLVM exception,Kuchling-PD,Plumb-PD,bzip2-1.0.6,CC-BY-SA-3.0,cmph
+libgmp10	2:6.3.0+dfsg-3	arm64	gmp	2:6.3.0+dfsg-3	yes	GPL-2+,LGPL-3+,GPL-3+,GPL-3+ with Bison exception
+libgnutls30t64	3.8.9-3+deb13u4	arm64	gnutls28	3.8.9-3+deb13u4	yes	The main library is licensed under GNU Lesser,CC0 license,Expat,Apache-2.0,LGPLv3+_or_GPLv2+,LGPLv2.1+,GPLv3+,BSD-3-Clause,FSFAP
+libgomp1	14.2.0-19	arm64	gcc-14	14.2.0-19	yes	-
+libgpg-error0	1.51-4	arm64	libgpg-error	1.51-4	yes	LGPL-2.1+,BSD-3-clause,g10-permissive,GPL-3+
+libgpiod3	2.2.1-2+deb13u1	arm64	libgpiod	2.2.1-2+deb13u1	yes	LGPL-2.1+,GPL-2+,CC-BY-SA-4.0,CC0-1.0,Apache-2.0,BSD-3-clause,GPL-2+ with Autoconf exception,GPL-3+ with Autoconf exception,MIT-X-Consortium,GPL-2+ with Libtool exception
+libgssapi-krb5-2	1.21.3-5+deb13u2	arm64	krb5	1.21.3-5+deb13u2	yes	-
+libhogweed6t64	3.10.1-1	arm64	nettle	3.10.1-1	yes	LGPL-3+,GPL-2+,LGPL-2+,Expat,GPL-3+ with Autoconf exception,public-domain,GPL-2,GAP
+libidn2-0	2.3.8-2	arm64	libidn2	2.3.8-2	yes	GPL-3+,LGPL-3+,GPL-2+,Expat,Unicode
+libiniparser4	4.2.6-1	arm64	iniparser	4.2.6-1	no	Expat,Zlib
+libjq1	1.7.1-6+deb13u4	arm64	jq	1.7.1-6+deb13u4	yes	MIT,CC-BY-3.0,Expat,GPL-2.0+
+libjson-glib-1.0-0	1.10.6+ds-2	arm64	json-glib	1.10.6+ds-2	yes	LGPL-2.1+,CC0-1.0,Expat
+libjson-glib-1.0-common	1.10.6+ds-2	all	json-glib	1.10.6+ds-2	yes	LGPL-2.1+,CC0-1.0,Expat
+libk5crypto3	1.21.3-5+deb13u2	arm64	krb5	1.21.3-5+deb13u2	yes	-
+libkeyutils1	1.6.3-6	arm64	keyutils	1.6.3-6	yes	GPL-2+,LGPL-2+
+libklibc	2.0.14-1	arm64	klibc	2.0.14-1	yes	-
+libkmod2	34.2-2	arm64	kmod	34.2-2	yes	LGPL-2.1+,GPL-2+
+libkrb5-3	1.21.3-5+deb13u2	arm64	krb5	1.21.3-5+deb13u2	yes	-
+libkrb5support0	1.21.3-5+deb13u2	arm64	krb5	1.21.3-5+deb13u2	yes	-
+liblastlog2-2	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+libldap2	2.6.10+dfsg-1	arm64	openldap	2.6.10+dfsg-1	yes	OpenLDAP-2.8,FSF-unlimited,GPL-2+ with Autoconf exception,GPL-3+ with Autoconf exception,GPL-2+ with Libtool exception,GPL-3+ with Libtool exception,GPL-3+,GPL-2+,UMich,F5,JCG,MIT-XC,NeoSoft-permissive,BSD-3-clause,Beerware,public-domain,BSD-4-clause-California,BSD-3-clause-variant,Expat-ISC,Expat-UNM,Expat,BSD-3-clause-California
+liblocale-gettext-perl	1.07-7+b1	arm64	liblocale-gettext-perl	1.07-7	yes	Artistic,GPL-1+
+liblsof0	4.99.4+dfsg-2	arm64	lsof	4.99.4+dfsg-2	yes	Purdue,BSD-4-clause,FSFAP,PD,GPL-2+
+liblz4-1	1.10.0-4	arm64	lz4	1.10.0-4	yes	GPL-2+,BSD-2-clause
+liblzma5	5.8.1-1+deb13u2	arm64	xz-utils	5.8.1-1+deb13u2	yes	0BSD,GPL-2+,LGPL-2.1+,FSFULLR,GPL-3.0-or-later-WITH-Autoconf-exception-macro,none,PD,permissive-nowarranty,FSFUL,noderivs,PD-debian
+liblzo2-2	2.10-3+b1	arm64	lzo2	2.10-3	yes	GPL-2+
+libmd0	1.1.0-2+b1	arm64	libmd	1.1.0-2	no	BSD-3-clause,BSD-3-clause-Aaron-D-Gifford,BSD-2-clause,BSD-2-clause-NetBSD,ISC,Beerware,public-domain-md4,public-domain-md5,public-domain-sha1
+libmnl0	1.0.5-3	arm64	libmnl	1.0.5-3	yes	LGPL-2.1,GPL-2+
+libmount1	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+libncursesw6	6.5+20250216-2	arm64	ncurses	6.5+20250216-2	no	MIT/X11,X11,BSD-3-clause
+libnetplan1	1.1.2-7	arm64	netplan.io	1.1.2-7	yes	GPL-3
+libnettle8t64	3.10.1-1	arm64	nettle	3.10.1-1	yes	LGPL-3+,GPL-2+,LGPL-2+,Expat,GPL-3+ with Autoconf exception,public-domain,GPL-2,GAP
+libnghttp2-14	1.64.0-1.1+deb13u2	arm64	nghttp2	1.64.0-1.1+deb13u2	yes	Expat,all-permissive,GPL-3+ with autoconf exception,MIT,BSD-2-clause
+libnghttp3-9	1.8.0-1	arm64	nghttp3	1.8.0-1	yes	MIT,FSFULLR,GPL-3+ with Autoconf generic exception,FSFUL,GPL-2+ with Autoconf generic exception,FSFAP,GPL-2+ with Libtool Exception,GPL-3+
+libngtcp2-16	1.11.0-1+deb13u1	arm64	ngtcp2	1.11.0-1+deb13u1	yes	MIT,FSFULLR,GPL-3+ with Autoconf generic exception,FSFUL,GPL-2+ with Autoconf generic exception,FSFAP,GPL-2+ with Libtool Exception,GPL-3+
+libngtcp2-crypto-gnutls8	1.11.0-1+deb13u1	arm64	ngtcp2	1.11.0-1+deb13u1	yes	MIT,FSFULLR,GPL-3+ with Autoconf generic exception,FSFUL,GPL-2+ with Autoconf generic exception,FSFAP,GPL-2+ with Libtool Exception,GPL-3+
+libnl-3-200	3.12.0-2+b1	arm64	libnl3	3.12.0-2	yes	-
+libnl-genl-3-200	3.12.0-2+b1	arm64	libnl3	3.12.0-2	yes	-
+libnl-route-3-200	3.12.0-2+b1	arm64	libnl3	3.12.0-2	yes	-
+libnuma1	2.0.19-1	arm64	numactl	2.0.19-1	yes	-
+libonig5	6.9.9-1+b1	arm64	libonig	6.9.9-1	yes	BSD-2-clause,GPL-2+
+libp11-kit0	0.25.5-3	arm64	p11-kit	0.25.5-3	yes	BSD-3-clause,FSFULLR,GPL-2+ with Autoconf-data exception,GPL-3+ with Autoconf-data exception,X11,ISC,customFSFULLRWD,LGPL-2.1+,Apache-2.0,customFSFUL,FSFAP
+libpam-modules	1.7.0-5	arm64	pam	1.7.0-5	yes	BSD-3-clause,GPL,GPL-2,GPL-2+,GPL-3,GPL-3+ with Bison exception,BSD-tcp_wrappers,LGPL-2+,public-domain,Beerware
+libpam-modules-bin	1.7.0-5	arm64	pam	1.7.0-5	yes	BSD-3-clause,GPL,GPL-2,GPL-2+,GPL-3,GPL-3+ with Bison exception,BSD-tcp_wrappers,LGPL-2+,public-domain,Beerware
+libpam-runtime	1.7.0-5	all	pam	1.7.0-5	yes	BSD-3-clause,GPL,GPL-2,GPL-2+,GPL-3,GPL-3+ with Bison exception,BSD-tcp_wrappers,LGPL-2+,public-domain,Beerware
+libpam-systemd	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+libpam0g	1.7.0-5	arm64	pam	1.7.0-5	yes	BSD-3-clause,GPL,GPL-2,GPL-2+,GPL-3,GPL-3+ with Bison exception,BSD-tcp_wrappers,LGPL-2+,public-domain,Beerware
+libparted2t64	3.6-5+deb13u1	arm64	parted	3.6-5+deb13u1	yes	-
+libpcre2-8-0	10.46-1~deb13u3	arm64	pcre2	10.46-1~deb13u3	no	BSD-3-clause-Cambridge with BINARY LIBRARY-LIKE PACKAGES exception,BSD-3-clause,X11,BSD-2-clause,public-domain
+libpcsclite1	2.3.3-1	arm64	pcsc-lite	2.3.3-1	yes	BSD-3-clause,ISC,MIT,GPL-3+
+libperl5.40	5.40.1-6+deb13u1	arm64	perl	5.40.1-6+deb13u1	yes	GPL-1+,Artistic,Expat,REGCOMP,and GPL-1+,GPL-3+-WITH-BISON-EXCEPTION,Unicode,and Unicode,BZIP,ZLIB,GPL-2+,FSFAP,BSD-3-clause-with-weird-numbering,CC0-1.0,TEXT-TABS,and BSD-4-clause-POWERDOG,and BSD-3-clause-GENERIC,BSD-3-clause,SDBM-PUBLIC-DOMAIN,DONT-CHANGE-THE-GPL,Artistic-dist,and Expat,LGPL-2.1,Artistic-2,BSD-4-clause-POWERDOG,BSD-3-clause-GENERIC
+libpipeline1	1.5.8-1	arm64	libpipeline	1.5.8-1	yes	GPL-2+,GPL-3+
+libpopt0	1.19+dfsg-2	arm64	popt	1.19+dfsg-2	yes	expat,public-domain,GPL-2+
+libproc2-0	2:4.0.4-9	arm64	procps	2:4.0.4-9	yes	LGPL-2.1+,LGPL-2.0+,GPL-2.0+
+libpsl5t64	0.21.2-1.1+b1	arm64	libpsl	0.21.2-1.1	no	MIT,gnulib,Chromium
+libpython3-stdlib	3.13.5-1	arm64	python3-defaults	3.13.5-1	yes	-
+libpython3.13-minimal	3.13.5-2+deb13u5	arm64	python3.13	3.13.5-2+deb13u5	yes	Redistribution,use in source,binary forms,with,without,By obtaining,using,and/or copying this software and/or its,Permission to use,copy,modify,and distribute this software and,This software is provided 'as-is',without any express,implied,Permission  is  hereby granted,free  of charge,to  any person,Permission is hereby granted,free of charge,to any person obtaining,and distribute this software,its,This software is provided as-is,without express,and distribute this software for any,* Permission to use this software in any way is granted without
+libpython3.13-stdlib	3.13.5-2+deb13u5	arm64	python3.13	3.13.5-2+deb13u5	yes	Redistribution,use in source,binary forms,with,without,By obtaining,using,and/or copying this software and/or its,Permission to use,copy,modify,and distribute this software and,This software is provided 'as-is',without any express,implied,Permission  is  hereby granted,free  of charge,to  any person,Permission is hereby granted,free of charge,to any person obtaining,and distribute this software,its,This software is provided as-is,without express,and distribute this software for any,* Permission to use this software in any way is granted without
+libreadline8t64	8.2-6	arm64	readline	8.2-6	yes	GPL-3+,GPL-2+,GFDL-NIV-1.3+,ISC-no-attribution,GPL-3
+libreiserfscore0t64	1:3.6.27-9	arm64	reiserfsprogs	1:3.6.27-9	yes	GPL-2
+librtmp1	2.4+20151223.gitfa8646d.1-2+b5	arm64	rtmpdump	2.4+20151223.gitfa8646d.1-2	yes	-
+libsamplerate0	0.2.2-4+b2	arm64	libsamplerate	0.2.2-4	yes	BSD-2-clause,GPL-2+,FSFAP,GPL-3+
+libsasl2-2	2.1.28+dfsg1-9	arm64	cyrus-sasl2	2.1.28+dfsg1-9	yes	BSD-3-Clause-Attribution,BSD-3-clause,BSD-2-clause,GPL-3+,GPL-3,BSD-4-clause-UC,RSA-MD,IBM-as-is,BSD-3-clause-JANET,BSD-3-clause-PADL,MIT-OpenVision,OpenLDAP,FSFULLR,MIT-CMU,MIT-Export,BSD-2.2-clause
+libsasl2-modules-db	2.1.28+dfsg1-9	arm64	cyrus-sasl2	2.1.28+dfsg1-9	yes	BSD-3-Clause-Attribution,BSD-3-clause,BSD-2-clause,GPL-3+,GPL-3,BSD-4-clause-UC,RSA-MD,IBM-as-is,BSD-3-clause-JANET,BSD-3-clause-PADL,MIT-OpenVision,OpenLDAP,FSFULLR,MIT-CMU,MIT-Export,BSD-2.2-clause
+libseccomp2	2.6.0-2	arm64	libseccomp	2.6.0-2	yes	LGPL-2.1
+libselinux1	3.8.1-1	arm64	libselinux	3.8.1-1	yes	public-domain,GPL-2
+libsemanage-common	3.8.1-1	all	libsemanage	3.8.1-1	yes	LGPL-2.1+,GPL-2
+libsemanage2	3.8.1-1	arm64	libsemanage	3.8.1-1	yes	LGPL-2.1+,GPL-2
+libsepol2	3.8.1-1	arm64	libsepol	3.8.1-1	yes	LGPL-2.1+,Zlib,GPL-2,GPL-2+
+libslang2	2.3.3-5+b2	arm64	slang2	2.3.3-5	yes	GPL-2+
+libsmartcols1	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+libsqlite3-0	3.46.1-7+deb13u2	arm64	sqlite3	3.46.1-7+deb13u2	yes	public-domain,GPL-2+
+libss2	1.47.2-3+b12	arm64	e2fsprogs	1.47.2-3	yes	GPL-2,GPL-2+,0BSD,Expat,BSD-3-Clause-Variant,BSD-3-Clause,BSD-4-Clause-CMU,LGPL-2,Apache-2,ISC,GPL,MIT-US-export,Kazlib,Latex2e,GPL-2+ with Texinfo exception
+libssh2-1t64	1.11.1-1+deb13u2	arm64	libssh2	1.11.1-1+deb13u2	no	BSD3,ISC
+libssl3t64	3.5.10-1~deb13u1	arm64	openssl	3.5.10-1~deb13u1	yes	Apache-2.0,Artistic,GPL-1+
+libstdc++6	14.2.0-19	arm64	gcc-14	14.2.0-19	yes	-
+libsystemd-shared	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+libsystemd0	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+libtasn1-6	4.20.0-2+deb13u1	arm64	libtasn1-6	4.20.0-2+deb13u1	yes	-
+libtext-charwidth-perl	0.04-11+b4	arm64	libtext-charwidth-perl	0.04-11	yes	Artistic,GPL-1+
+libtext-wrapi18n-perl	0.06-10	all	libtext-wrapi18n-perl	0.06-10	yes	Artistic,GPL-1+
+libtinfo6	6.5+20250216-2	arm64	ncurses	6.5+20250216-2	no	MIT/X11,X11,BSD-3-clause
+libtirpc-common	1.3.6+ds-1	all	libtirpc	1.3.6+ds-1	yes	BSD-3-Clause,GPL-2,__AUTO_PERMISSIVE__,BSD-2-Clause,BSD-4-Clause,LGPL-2.1+,PERMISSIVE
+libtirpc3t64	1.3.6+ds-1	arm64	libtirpc	1.3.6+ds-1	yes	BSD-3-Clause,GPL-2,__AUTO_PERMISSIVE__,BSD-2-Clause,BSD-4-Clause,LGPL-2.1+,PERMISSIVE
+libubootenv-tool	0.3.5-0.1+b2	arm64	libubootenv	0.3.5-0.1	yes	LGPL-2.1+,GPL-2+
+libubootenv0.1	0.3.5-0.1+b2	arm64	libubootenv	0.3.5-0.1	yes	LGPL-2.1+,GPL-2+
+libuchardet0	0.0.8-1+b2	arm64	uchardet	0.0.8-1	yes	MPL-1.1,GPL-2+,LGPL-2.1+
+libudev1	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+libunistring5	1.3-2	arm64	libunistring	1.3-2	yes	GPL-3+,LGPL-3+,LGPL-2+,GFDL-1.3+,GFDL-1.2+,LGPL-3,LGPL-2.1+,BSD-3-clause,ISC,Unicode-DFS-2016,public-domain,FreeSoftware,GPL-2+,GPL-2+ with distribution exception,Expat,X11,bsd-3-clause,gfdl-1.2+,gfdl-1.3+,unicode-dfs-2016,isc
+libusb-1.0-0	2:1.0.28-1	arm64	libusb-1.0	2:1.0.28-1	yes	LGPL-2.1+,GPL-2+,MIT,FSFAP
+libuuid1	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+libwrap0	7.6.q-36	arm64	tcp-wrappers	7.6.q-36	no	TCP-wrappers,BSD-3-clause,SSH
+libwtmpdb0	0.73.0-3+deb13u1	arm64	wtmpdb	0.73.0-3+deb13u1	yes	BSD-2-Clause,GPL-2+
+libxtables12	1.8.11-2	arm64	iptables	1.8.11-2	yes	GPL-2,Artistic,GPL-2+,custom
+libxxhash0	0.8.3-2	arm64	xxhash	0.8.3-2	yes	BSD-2-clause,GPL-2+
+libyaml-0-2	0.2.5-2	arm64	libyaml	0.2.5-2	no	Expat,permissive
+libzstd1	1.5.7+dfsg-1+deb13u1	arm64	libzstd	1.5.7+dfsg-1+deb13u1	yes	BSD-3-clause,GPL-2,zlib,Expat
+linux-base	4.12.1	all	linux-base	4.12.1	yes	GPL-2,LGPL-2.1+
+linux-dtb-edge-rockchip64	26.08.0-trunk	arm64	linux-dtb-edge-rockchip64	26.08.0-trunk	yes	-
+linux-image-edge-rockchip64	26.08.0-trunk	arm64	linux-7.1.8	26.08.0-trunk	yes	-
+linux-u-boot-radxa-cm5-io-edge	26.08.0-trunk	arm64	linux-u-boot-radxa-cm5-io-edge	26.08.0-trunk	unknown	-
+locales	2.41-12+deb13u6	all	glibc	2.41-12+deb13u6	yes	LGPL-2.1+,LGPL-2+,LGPL-2.1+-with-link-exception,LGPL-3+,GPL-2+,GPL-2+-with-link-exception,GPL-2,GPL-3+,FSFAP,Carnegie,Inner-Net,MIT-like-Lord,BSD-like-Spencer,PCRE,BSD-3-clause-Carnegie,Unicode-DFS-2016,BSL-1.0,SunPro,CORE-MATH,BSD-3-clause-Berkeley,BSD-3-clause-WIDE,BSD-2-clause,BSD-3-clause-Oracle,DEC,IBM,ISC,Univ-Coimbra,public-domain
+login	1:4.16.0-2+really2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+login.defs	1:4.17.4-2+deb13u1	all	shadow	1:4.17.4-2+deb13u1	yes	BSD-3-clause,GPL-1,GPL-2+
+logrotate	3.22.0-1+b2	arm64	logrotate	3.22.0-1	yes	GPL-2,GPL-3+,BSD-3-Clause
+logsave	1.47.2-3+b12	arm64	e2fsprogs	1.47.2-3	yes	GPL-2,GPL-2+,0BSD,Expat,BSD-3-Clause-Variant,BSD-3-Clause,BSD-4-Clause-CMU,LGPL-2,Apache-2,ISC,GPL,MIT-US-export,Kazlib,Latex2e,GPL-2+ with Texinfo exception
+lsb-release	12.1-1	all	lsb-release-minimal	12.1-1	no	ISC,0BSD
+lsof	4.99.4+dfsg-2	arm64	lsof	4.99.4+dfsg-2	yes	Purdue,BSD-4-clause,FSFAP,PD,GPL-2+
+man-db	2.13.1-1	arm64	man-db	2.13.1-1	yes	GPL-2+,GPL-3+
+mawk	1.3.4.20250131-1	arm64	mawk	1.3.4.20250131-1	yes	GPL-2.0-only,X11,CC-BY-3.0
+media-types	13.0.0	all	media-types	13.0.0	no	ad-hoc
+mmc-utils	0+git20240329.f757f413-1+b1	arm64	mmc-utils	0+git20240329.f757f413-1	yes	GPL-2,BSD-3-clause
+mount	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+mtd-utils	1:2.3.0-1	arm64	mtd-utils	1:2.3.0-1	yes	GPL-2+,BSD-3-clause,BSD-2-clause,unrestricted,Expat
+nano	8.4-1+deb13u1	arm64	nano	8.4-1+deb13u1	yes	GPL-3+,GFDL-NIV+
+ncurses-base	6.5+20250216-2	all	ncurses	6.5+20250216-2	no	MIT/X11,X11,BSD-3-clause
+ncurses-bin	6.5+20250216-2	arm64	ncurses	6.5+20250216-2	no	MIT/X11,X11,BSD-3-clause
+ncurses-term	6.5+20250216-2	all	ncurses	6.5+20250216-2	no	MIT/X11,X11,BSD-3-clause
+netbase	6.5	all	netbase	6.5	yes	GPL-2
+netcat-openbsd	1.229-1	arm64	netcat-openbsd	1.229-1	no	BSD-3-Clause,BSD-2-Clause
+netplan-generator	1.1.2-7	arm64	netplan.io	1.1.2-7	yes	GPL-3
+netplan.io	1.1.2-7	arm64	netplan.io	1.1.2-7	yes	GPL-3
+openssh-client	1:10.0p1-7+deb13u4	arm64	openssh	1:10.0p1-7+deb13u4	no	OpenSSH,Mazieres-BSD-style,public-domain,BSD-3-clause,Powell-BSD-style,Expat-with-advertising-restriction,BSD-2-clause
+openssh-server	1:10.0p1-7+deb13u4	arm64	openssh	1:10.0p1-7+deb13u4	no	OpenSSH,Mazieres-BSD-style,public-domain,BSD-3-clause,Powell-BSD-style,Expat-with-advertising-restriction,BSD-2-clause
+openssh-sftp-server	1:10.0p1-7+deb13u4	arm64	openssh	1:10.0p1-7+deb13u4	no	OpenSSH,Mazieres-BSD-style,public-domain,BSD-3-clause,Powell-BSD-style,Expat-with-advertising-restriction,BSD-2-clause
+openssl	3.5.10-1~deb13u1	arm64	openssl	3.5.10-1~deb13u1	yes	Apache-2.0,Artistic,GPL-1+
+openssl-provider-legacy	3.5.10-1~deb13u1	arm64	openssl	3.5.10-1~deb13u1	yes	Apache-2.0,Artistic,GPL-1+
+pahole	1.30-1	arm64	dwarves	1.30-1	yes	GPL-2.0-only,GPL-2.0-or-later
+parted	3.6-5+deb13u1	arm64	parted	3.6-5+deb13u1	yes	-
+passwd	1:4.17.4-2+deb13u1	arm64	shadow	1:4.17.4-2+deb13u1	yes	BSD-3-clause,GPL-1,GPL-2+
+perl	5.40.1-6+deb13u1	arm64	perl	5.40.1-6+deb13u1	yes	GPL-1+,Artistic,Expat,REGCOMP,and GPL-1+,GPL-3+-WITH-BISON-EXCEPTION,Unicode,and Unicode,BZIP,ZLIB,GPL-2+,FSFAP,BSD-3-clause-with-weird-numbering,CC0-1.0,TEXT-TABS,and BSD-4-clause-POWERDOG,and BSD-3-clause-GENERIC,BSD-3-clause,SDBM-PUBLIC-DOMAIN,DONT-CHANGE-THE-GPL,Artistic-dist,and Expat,LGPL-2.1,Artistic-2,BSD-4-clause-POWERDOG,BSD-3-clause-GENERIC
+perl-base	5.40.1-6+deb13u1	arm64	perl	5.40.1-6+deb13u1	yes	GPL-1+,Artistic,Expat,REGCOMP,and GPL-1+,GPL-3+-WITH-BISON-EXCEPTION,Unicode,and Unicode,BZIP,ZLIB,GPL-2+,FSFAP,BSD-3-clause-with-weird-numbering,CC0-1.0,TEXT-TABS,and BSD-4-clause-POWERDOG,and BSD-3-clause-GENERIC,BSD-3-clause,SDBM-PUBLIC-DOMAIN,DONT-CHANGE-THE-GPL,Artistic-dist,and Expat,LGPL-2.1,Artistic-2,BSD-4-clause-POWERDOG,BSD-3-clause-GENERIC
+perl-modules-5.40	5.40.1-6+deb13u1	all	perl	5.40.1-6+deb13u1	yes	GPL-1+,Artistic,Expat,REGCOMP,and GPL-1+,GPL-3+-WITH-BISON-EXCEPTION,Unicode,and Unicode,BZIP,ZLIB,GPL-2+,FSFAP,BSD-3-clause-with-weird-numbering,CC0-1.0,TEXT-TABS,and BSD-4-clause-POWERDOG,and BSD-3-clause-GENERIC,BSD-3-clause,SDBM-PUBLIC-DOMAIN,DONT-CHANGE-THE-GPL,Artistic-dist,and Expat,LGPL-2.1,Artistic-2,BSD-4-clause-POWERDOG,BSD-3-clause-GENERIC
+procps	2:4.0.4-9	arm64	procps	2:4.0.4-9	yes	LGPL-2.1+,LGPL-2.0+,GPL-2.0+
+psmisc	23.7-2	arm64	psmisc	23.7-2	yes	GPL-2+
+python3	3.13.5-1	arm64	python3-defaults	3.13.5-1	yes	-
+python3-cffi-backend	1.17.1-3	arm64	python-cffi	1.17.1-3	no	Expat
+python3-minimal	3.13.5-1	arm64	python3-defaults	3.13.5-1	yes	-
+python3-netplan	1.1.2-7	arm64	netplan.io	1.1.2-7	yes	GPL-3
+python3-yaml	6.0.2-1+b2	arm64	pyyaml	6.0.2-1	no	-
+python3.13	3.13.5-2+deb13u5	arm64	python3.13	3.13.5-2+deb13u5	yes	Redistribution,use in source,binary forms,with,without,By obtaining,using,and/or copying this software and/or its,Permission to use,copy,modify,and distribute this software and,This software is provided 'as-is',without any express,implied,Permission  is  hereby granted,free  of charge,to  any person,Permission is hereby granted,free of charge,to any person obtaining,and distribute this software,its,This software is provided as-is,without express,and distribute this software for any,* Permission to use this software in any way is granted without
+python3.13-minimal	3.13.5-2+deb13u5	arm64	python3.13	3.13.5-2+deb13u5	yes	Redistribution,use in source,binary forms,with,without,By obtaining,using,and/or copying this software and/or its,Permission to use,copy,modify,and distribute this software and,This software is provided 'as-is',without any express,implied,Permission  is  hereby granted,free  of charge,to  any person,Permission is hereby granted,free of charge,to any person obtaining,and distribute this software,its,This software is provided as-is,without express,and distribute this software for any,* Permission to use this software in any way is granted without
+rauc	1.15.2-1	arm64	rauc	1.15.2-1	yes	LGPL-2.1+,GPL-3+,CC0-1.0,GPL-3+-autoconfexception,Permissive,LGPL-2+
+rauc-service	1.15.2-1	all	rauc	1.15.2-1	yes	LGPL-2.1+,GPL-3+,CC0-1.0,GPL-3+-autoconfexception,Permissive,LGPL-2+
+readline-common	8.2-6	all	readline	8.2-6	yes	GPL-3+,GPL-2+,GFDL-NIV-1.3+,ISC-no-attribution,GPL-3
+rsync	3.5.0+ds1-0+deb13u2	arm64	rsync	3.5.0+ds1-0+deb13u2	yes	GPL-3+,public-domain,GPL-3+ with OpenSSL-xxhash exception,GPL-3,GPL-3 with OpenSSL-xxhash exception,GPL-3 with Autoconf-data exception,GPL-2+,GPL-2,PostgreSQL,ISC,snprintf,FSF-unlimited,FSFULLR
+rt-tests	2.6-1.1	arm64	rt-tests	2.6-1.1	yes	GPL-2,GPL-2+,LGPL-2.1+
+runit-helper	2.16.4	all	dh-runit	2.16.4	yes	GPL-3+
+sed	4.9-2+deb13u1	arm64	sed	4.9-2+deb13u1	yes	GPL-3+,X11,GFDL-NIV-1.3+,ISC,BSD-4-clause-UC,BSL-1,pcre
+sensible-utils	0.0.25	all	sensible-utils	0.0.25	yes	GPL-2+,All-permissive,configure,installsh
+squashfs-tools	1:4.6.1-1+b1	arm64	squashfs-tools	1:4.6.1-1	yes	GPL-2+
+sqv	1.3.0-3+b2	arm64	rust-sequoia-sqv	1.3.0-3	yes	LGPL-2.0-or-later
+sudo	1.9.16p2-3+deb13u5	arm64	sudo	1.9.16p2-3+deb13u5	yes	ISC,BSD-2-Clause,BSD-3-Clause,Zlib,other,public-domain,GPL-2+
+systemd	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+systemd-resolved	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+systemd-sysv	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+sysvinit-utils	3.14-4	arm64	sysvinit	3.14-4	yes	GPL-2.0+,LGPL-2.1+,GPL-3.0,GPL-2.0
+tar	1.35+dfsg-3.1	arm64	tar	1.35+dfsg-3.1	yes	GPL-3+,GPL-3+ with Bison exception,LGPL-2.1+,LGPL-3+,GPL-2+
+toilet	0.3-3	arm64	toilet	0.3-3	no	-
+toilet-fonts	0.3-3	all	toilet	0.3-3	no	-
+tzdata	2026f-0+deb13u1	all	tzdata	2026f-0+deb13u1	no	public-domain
+u-boot-tools	2025.01-3+deb13u1	arm64	u-boot	2025.01-3+deb13u1	yes	GPL-2.0+,GPL-2.0,GPL-2.0 OR BSD-2-Clause,GPL-2.0+ OR MIT,BSD-3-Clause,GPL-2.0 OR MIT,Apache-2.0 OR GPL-2.0+,GPL-2.0+ OR BSD-3-Clause,GPL-2.0+ OR X11,GPL-2.0+ OR BSD-2-Clause,GPL-2.0 OR X11,MIT,GPL-2.0 OR BSD-3-Clause,Intel,BSD-2-Clause,ISC,BSD-2-Clause-Patent,LGPL-2.1+,Apache-2.0,X11,GPL-2.0 WITH Linux-syscall-note EXCEPTION,CC0-1.0,BEER-WARE,eCos-2.0,MIT OR BSD-3-Clause,LGPL-2.1,BSD-3-Clause OR GPL-2.0+,LGPL-2.0+,Unlicense,Unicode-DFS-2016,GPL-2.0+ WITH Linux-syscall-note EXCEPTION,BSD-3-Clause AND GPL-2.0,bzip2-1.0.6,GPL-2.0 OR Apache-2.0,CC-BY-SA-4.0,GPL-2.0+ AND bzip2-1.0.6,GPL-2.0 OR IBM-pibs,BSD-Chromium,BSD-Facebook,BSD-lwip,Permissive-lwip,lwip-long,lwip-short,DCO,BSD-Broadcom,BSD-chromium,BSD-HP,bzlib-BSD-4,ecos-2.0,IBM-pibs,Public-Domain
+ucf	3.0052	all	ucf	3.0052	yes	GPL-2
+udev	257.13-1~deb13u1	arm64	systemd	257.13-1~deb13u1	yes	LGPL-2.1+,CC0-1.0,GPL-2 with Linux-syscall-note exception,Expat,public-domain,GPL-2+
+usbutils	1:018-2	arm64	usbutils	1:018-2	yes	GPL-2.0+,CC0-1.0,GPL-2.0,GPL-3.0,LGPL-2.1+,MIT
+util-linux	2.41.5-0+deb13u1	arm64	util-linux	2.41.5-0+deb13u1	yes	GPL-2+,GPL-2,GPL-3+,LGPL-2.1+,public-domain,BSD-4-clause,Expat,ISC,BSD-3-clause,BSLA,LGPL-2+,LGPL,BSD-2-clause,LGPL-3+
+wget	1.25.0-2	arm64	wget	1.25.0-2	yes	-
+wireguard-tools	1.0.20210914-3	arm64	wireguard	1.0.20210914-3	yes	GPL-2,MIT,LGPL-2.1+,ISC
+wireless-regdb	2026.09.03-1~deb13u1	all	wireless-regdb	2026.09.03-1~deb13u1	no	ISC
+wpasupplicant	2:2.10-24+deb13u1	arm64	wpa	2:2.10-24+deb13u1	yes	BSD-3-clause,GPL-2,ISC,public-domain
+xkb-data	2.42-1	all	xkeyboard-config	2.42-1	no	-
+zlib1g	1:1.3.dfsg+really1.3.1-1+deb13u1	arm64	zlib	1:1.3.dfsg+really1.3.1-1+deb13u1	no	Zlib

@@ -1,0 +1,327 @@
+source	version	origin	bytes	files
+7zip	25.01+dfsg-1~deb13u2	debian	1549505	7zip_25.01+dfsg-1~deb13u2.dsc 7zip_25.01+dfsg.orig.tar.xz 7zip_25.01+dfsg-1~deb13u2.debian.tar.xz
+ack	3.8.1-1	debian	298627	ack_3.8.1-1.dsc ack_3.8.1.orig.tar.gz ack_3.8.1-1.debian.tar.xz
+acl	2.3.2-2	debian	399413	acl_2.3.2-2.dsc acl_2.3.2.orig.tar.xz acl_2.3.2.orig.tar.xz.asc acl_2.3.2-2.debian.tar.xz
+adduser	3.152	debian	335930	adduser_3.152.dsc adduser_3.152.tar.xz
+alsa-lib	1.2.14-1+deb13u1	debian	1153401	alsa-lib_1.2.14-1+deb13u1.dsc alsa-lib_1.2.14.orig.tar.bz2 alsa-lib_1.2.14.orig.tar.bz2.asc alsa-lib_1.2.14-1+deb13u1.debian.tar.xz
+alsa-lib	1.2.14-1+rpt1+deb13u1	raspberrypi	1153656	alsa-lib_1.2.14-1+rpt1+deb13u1.dsc alsa-lib_1.2.14.orig.tar.bz2 alsa-lib_1.2.14.orig.tar.bz2.asc alsa-lib_1.2.14-1+rpt1+deb13u1.debian.tar.xz
+alsa-utils	1.2.14-1	debian	1686098	alsa-utils_1.2.14-1.dsc alsa-utils_1.2.14.orig.tar.bz2 alsa-utils_1.2.14.orig.tar.bz2.asc alsa-utils_1.2.14-1.debian.tar.xz
+alsa-utils	1.2.14-1+rpt1	raspberrypi	1686277	alsa-utils_1.2.14-1+rpt1.dsc alsa-utils_1.2.14.orig.tar.bz2 alsa-utils_1.2.14.orig.tar.bz2.asc alsa-utils_1.2.14-1+rpt1.debian.tar.xz
+apparmor	4.1.0-1	debian	8594249	apparmor_4.1.0-1.dsc apparmor_4.1.0.orig.tar.gz apparmor_4.1.0.orig.tar.gz.asc apparmor_4.1.0-1.debian.tar.xz
+apt	3.0.4	debian	2426551	apt_3.0.4.dsc apt_3.0.4.tar.xz
+apt-listchanges	4.8	debian	486331	apt-listchanges_4.8.dsc apt-listchanges_4.8.tar.xz
+armbian-bsp-cli-radxa-cm5-io-edge	26.08.0-trunk	armbian	0	-
+armbian-firmware	26.08.0-trunk	armbian	0	-
+asimov-system	0.2.4.dev.202612150217.94d475b	menlo	0	-
+asimov-system-apps-0.2.4.dev.202612150217.94d475b	0.2.4.dev.202612150217.94d475b	menlo	0	-
+asimov-updater	0.2.4.dev.202612150217.94d475b	menlo	0	-
+attr	1:2.5.2-3	debian	369849	attr_2.5.2-3.dsc attr_2.5.2.orig.tar.xz attr_2.5.2.orig.tar.xz.asc attr_2.5.2-3.debian.tar.xz
+audit	1:4.0.2-2+deb13u1	debian	1226538	audit_4.0.2-2+deb13u1.dsc audit_4.0.2.orig.tar.gz audit_4.0.2-2+deb13u1.debian.tar.xz
+avahi	0.8-16	debian	1648159	avahi_0.8-16.dsc avahi_0.8.orig.tar.gz avahi_0.8-16.debian.tar.xz
+babeltrace	1.5.11-4	debian	1014602	babeltrace_1.5.11-4.dsc babeltrace_1.5.11.orig.tar.bz2 babeltrace_1.5.11.orig.tar.bz2.asc babeltrace_1.5.11-4.debian.tar.xz
+base-files	13.8+deb13u8	debian	84771	base-files_13.8+deb13u8.dsc base-files_13.8+deb13u8.tar.xz
+base-files	26.08.0-trunk-13.8+deb13u8-trixie	armbian	0	-
+base-passwd	3.6.7	debian	62763	base-passwd_3.6.7.dsc base-passwd_3.6.7.tar.xz
+bash	5.2.37-2	debian	5691454	bash_5.2.37-2.dsc bash_5.2.37.orig.tar.xz bash_5.2.37-2.debian.tar.xz
+bash-completion	1:2.16.0-7	debian	526367	bash-completion_2.16.0-7.dsc bash-completion_2.16.0.orig.tar.gz bash-completion_2.16.0-7.debian.tar.xz
+bc	1.07.1-4	debian	446874	bc_1.07.1-4.dsc bc_1.07.1.orig.tar.gz bc_1.07.1-4.debian.tar.xz
+binutils	2.44-3	debian	27647897	binutils_2.44-3.dsc binutils_2.44.orig.tar.xz binutils_2.44-3.debian.tar.xz
+bluez	5.82-1.1+rpt2	raspberrypi	3729583	bluez_5.82-1.1+rpt2.dsc bluez_5.82.orig.tar.gz bluez_5.82-1.1+rpt2.debian.tar.xz
+bluez-firmware	1.2-13+rpt3	raspberrypi	527077	bluez-firmware_1.2-13+rpt3.dsc bluez-firmware_1.2.orig.tar.gz bluez-firmware_1.2-13+rpt3.debian.tar.xz
+btrfs-progs	6.14-1	debian	3257633	btrfs-progs_6.14-1.dsc btrfs-progs_6.14.orig.tar.gz btrfs-progs_6.14-1.debian.tar.xz
+build-essential	12.12	debian	54031	build-essential_12.12.dsc build-essential_12.12.tar.xz
+busybox	1:1.37.0-6	debian	2633075	busybox_1.37.0-6.dsc busybox_1.37.0.orig.tar.bz2 busybox_1.37.0-6.debian.tar.xz
+bzip2	1.0.8-6	debian	838624	bzip2_1.0.8-6.dsc bzip2_1.0.8.orig.tar.gz bzip2_1.0.8-6.debian.tar.bz2
+ca-certificates	20250419+deb13u1	debian	279208	ca-certificates_20250419+deb13u1.dsc ca-certificates_20250419+deb13u1.tar.xz
+can-utils	2023.03-1	debian	135994	can-utils_2023.03-1.dsc can-utils_2023.03.orig.tar.xz can-utils_2023.03-1.debian.tar.xz
+cdebconf	0.280	debian	288835	cdebconf_0.280.dsc cdebconf_0.280.tar.xz
+chardet	5.2.0+dfsg-2	debian	2042841	chardet_5.2.0+dfsg-2.dsc chardet_5.2.0+dfsg.orig.tar.gz chardet_5.2.0+dfsg-2.debian.tar.xz
+chrony	4.6.1-3+deb13u2	debian	684163	chrony_4.6.1-3+deb13u2.dsc chrony_4.6.1.orig.tar.gz chrony_4.6.1.orig.tar.gz.asc chrony_4.6.1-3+deb13u2.debian.tar.xz
+cifs-utils	2:7.4-1+deb13u2	debian	410121	cifs-utils_7.4-1+deb13u2.dsc cifs-utils_7.4.orig.tar.bz2 cifs-utils_7.4.orig.tar.bz2.asc cifs-utils_7.4-1+deb13u2.debian.tar.xz
+cloud-init	25.2-1~bpo13+1+rpt20	raspberrypi	1999769	cloud-init_25.2-1~bpo13+1+rpt20.dsc cloud-init_25.2.orig.tar.gz cloud-init_25.2-1~bpo13+1+rpt20.debian.tar.xz
+cloud-utils	0.33-1	debian	70000	cloud-utils_0.33-1.dsc cloud-utils_0.33.orig.tar.gz cloud-utils_0.33-1.debian.tar.xz
+console-setup	1.242~deb13u1	debian	3891336	console-setup_1.242~deb13u1.dsc console-setup_1.242~deb13u1.tar.xz
+coreutils	9.7-3	debian	6188735	coreutils_9.7-3.dsc coreutils_9.7.orig.tar.xz coreutils_9.7.orig.tar.xz.asc coreutils_9.7-3.debian.tar.xz
+cpio	2.15+dfsg-2	debian	1648817	cpio_2.15+dfsg-2.dsc cpio_2.15+dfsg.orig.tar.bz2 cpio_2.15+dfsg-2.debian.tar.xz
+cron	3.0pl1-197	debian	200928	cron_3.0pl1-197.dsc cron_3.0pl1.orig.tar.gz cron_3.0pl1-197.debian.tar.xz
+cryptsetup	2:2.7.5-2	debian	12015119	cryptsetup_2.7.5-2.dsc cryptsetup_2.7.5.orig.tar.gz cryptsetup_2.7.5-2.debian.tar.xz
+curl	8.14.1-2+deb13u7	debian	4329839	curl_8.14.1-2+deb13u7.dsc curl_8.14.1.orig.tar.gz curl_8.14.1.orig.tar.gz.asc curl_8.14.1-2+deb13u7.debian.tar.xz
+cyrus-sasl2	2.1.28+dfsg1-9	debian	897026	cyrus-sasl2_2.1.28+dfsg1-9.dsc cyrus-sasl2_2.1.28+dfsg1.orig.tar.xz cyrus-sasl2_2.1.28+dfsg1-9.debian.tar.xz
+dash	0.5.12-12	debian	294814	dash_0.5.12-12.dsc dash_0.5.12.orig.tar.gz dash_0.5.12-12.debian.tar.xz
+db5.3	5.3.28+dfsg2-9	debian	21326473	db5.3_5.3.28+dfsg2-9.dsc db5.3_5.3.28+dfsg2.orig.tar.xz db5.3_5.3.28+dfsg2-9.debian.tar.xz
+dbus	1.16.6-0+deb13u1	debian-security	1198239	dbus_1.16.6-0+deb13u1.dsc dbus_1.16.6.orig.tar.xz dbus_1.16.6.orig.tar.xz.asc dbus_1.16.6-0+deb13u1.debian.tar.xz
+dconf	0.40.0-5	debian	131782	dconf_0.40.0-5.dsc dconf_0.40.0.orig.tar.xz dconf_0.40.0-5.debian.tar.xz
+debian-archive-keyring	2025.1	debian	139515	debian-archive-keyring_2025.1.dsc debian-archive-keyring_2025.1.tar.xz
+debianutils	5.23.2	debian	84284	debianutils_5.23.2.dsc debianutils_5.23.2.tar.xz
+debsums	3.0.2.3	debian	50672	debsums_3.0.2.3.dsc debsums_3.0.2.3.tar.xz
+device-tree-compiler	1.7.2-2	debian	198414	device-tree-compiler_1.7.2-2.dsc device-tree-compiler_1.7.2.orig.tar.xz device-tree-compiler_1.7.2-2.debian.tar.xz
+dh-runit	2.16.4	debian	20218	dh-runit_2.16.4.dsc dh-runit_2.16.4.tar.xz
+dhcpcd	1:10.1.0-11+deb13u5	debian	394581	dhcpcd_10.1.0-11+deb13u5.dsc dhcpcd_10.1.0.orig.tar.gz dhcpcd_10.1.0-11+deb13u5.debian.tar.xz
+dialog	1.3-20250116-1	debian	594121	dialog_1.3-20250116-1.dsc dialog_1.3-20250116.orig.tar.gz dialog_1.3-20250116.orig.tar.gz.asc dialog_1.3-20250116-1.debian.tar.xz
+diffutils	1:3.10-4	debian	1641252	diffutils_3.10-4.dsc diffutils_3.10.orig.tar.xz diffutils_3.10.orig.tar.xz.asc diffutils_3.10-4.debian.tar.xz
+dmidecode	3.6-2	debian	89968	dmidecode_3.6-2.dsc dmidecode_3.6.orig.tar.xz dmidecode_3.6.orig.tar.xz.asc dmidecode_3.6-2.debian.tar.xz
+dnsmasq	2.91-1+deb13u2	debian	890886	dnsmasq_2.91-1+deb13u2.dsc dnsmasq_2.91.orig.tar.gz dnsmasq_2.91-1+deb13u2.debian.tar.xz
+dos2unix	7.5.2-1	debian	1001474	dos2unix_7.5.2-1.dsc dos2unix_7.5.2.orig.tar.gz dos2unix_7.5.2.orig.tar.gz.asc dos2unix_7.5.2-1.debian.tar.xz
+dosfstools	4.2-1.2	debian	341711	dosfstools_4.2-1.2.dsc dosfstools_4.2.orig.tar.gz dosfstools_4.2-1.2.debian.tar.xz
+dpkg	1.22.22	debian	5750173	dpkg_1.22.22.dsc dpkg_1.22.22.tar.xz
+dracut	106-6	debian	554817	dracut_106-6.dsc dracut_106.orig.tar.gz dracut_106-6.debian.tar.xz
+dwarves	1.30-1	debian	2368366	dwarves_1.30-1.dsc dwarves_1.30.orig.tar.xz dwarves_1.30-1.debian.tar.xz
+e2fsprogs	1.47.2-3	debian	10103932	e2fsprogs_1.47.2-3.dsc e2fsprogs_1.47.2.orig.tar.gz e2fsprogs_1.47.2.orig.tar.gz.asc e2fsprogs_1.47.2-3.debian.tar.xz
+ed	1.21.1-1	debian	104780	ed_1.21.1-1.dsc ed_1.21.1.orig.tar.gz ed_1.21.1-1.debian.tar.xz
+elfutils	0.192-4	debian	11961667	elfutils_0.192-4.dsc elfutils_0.192.orig.tar.bz2 elfutils_0.192-4.debian.tar.xz
+ethtool	1:6.14.2-1	debian	307556	ethtool_6.14.2-1.dsc ethtool_6.14.2.orig.tar.xz ethtool_6.14.2-1.debian.tar.xz
+exfatprogs	1.2.9-1+deb13u1	debian	381607	exfatprogs_1.2.9-1+deb13u1.dsc exfatprogs_1.2.9.orig.tar.xz exfatprogs_1.2.9.orig.tar.xz.asc exfatprogs_1.2.9-1+deb13u1.debian.tar.xz
+fake-hwclock	0.14	debian	13472	fake-hwclock_0.14.dsc fake-hwclock_0.14.tar.xz
+fakeroot	1.37.1.1-1	debian	624090	fakeroot_1.37.1.1-1.dsc fakeroot_1.37.1.1.orig.tar.gz fakeroot_1.37.1.1-1.debian.tar.xz
+fbset	2.1-34	debian	111625	fbset_2.1-34.dsc fbset_2.1.orig.tar.gz fbset_2.1-34.debian.tar.xz
+fftw3	3.3.10-2	debian	4161482	fftw3_3.3.10-2.dsc fftw3_3.3.10.orig.tar.gz fftw3_3.3.10-2.debian.tar.xz
+figlet	2.2.5-3	debian	243863	figlet_2.2.5-3.dsc figlet_2.2.5.orig.tar.gz figlet_2.2.5-3.debian.tar.xz
+findutils	4.10.0-3	debian	2276855	findutils_4.10.0-3.dsc findutils_4.10.0.orig.tar.xz findutils_4.10.0.orig.tar.xz.asc findutils_4.10.0-3.debian.tar.xz
+firmware-nonfree	1:20260519-1~bpo13+1+rpt4	raspberrypi	346608540	firmware-nonfree_20260519-1~bpo13+1+rpt4.dsc firmware-nonfree_20260519.orig.tar.xz firmware-nonfree_20260519-1~bpo13+1+rpt4.debian.tar.xz
+flac	1.5.0+ds-2	debian	831134	flac_1.5.0+ds-2.dsc flac_1.5.0+ds.orig.tar.xz flac_1.5.0+ds-2.debian.tar.xz
+flashrom	1.4.0-3+rpt1	raspberrypi	1239494	flashrom_1.4.0-3+rpt1.dsc flashrom_1.4.0.orig.tar.gz flashrom_1.4.0-3+rpt1.debian.tar.xz
+fmtlib	10.1.1+ds1-4	debian	346065	fmtlib_10.1.1+ds1-4.dsc fmtlib_10.1.1+ds1.orig.tar.gz fmtlib_10.1.1+ds1-4.debian.tar.xz
+fuse3	3.17.2-3	debian	5649210	fuse3_3.17.2-3.dsc fuse3_3.17.2.orig.tar.gz fuse3_3.17.2.orig.tar.gz.asc fuse3_3.17.2-3.debian.tar.xz
+gcc-14	14.2.0-19	debian	96923996	gcc-14_14.2.0-19.dsc gcc-14_14.2.0.orig.tar.gz gcc-14_14.2.0-19.debian.tar.xz
+gcc-defaults	1.220	debian	90939	gcc-defaults_1.220.dsc gcc-defaults_1.220.tar.xz
+gdb	16.3-1	debian	25752008	gdb_16.3-1.dsc gdb_16.3.orig.tar.xz gdb_16.3-1.debian.tar.xz
+gdbm	1.24-2	debian	1215472	gdbm_1.24-2.dsc gdbm_1.24.orig.tar.gz gdbm_1.24.orig.tar.gz.asc gdbm_1.24-2.debian.tar.xz
+gdisk	1.0.10-2	debian	228733	gdisk_1.0.10-2.dsc gdisk_1.0.10.orig.tar.gz gdisk_1.0.10-2.debian.tar.xz
+gettext	0.23.1-2	debian	11068157	gettext_0.23.1-2.dsc gettext_0.23.1.orig.tar.xz gettext_0.23.1.orig.tar.xz.asc gettext_0.23.1-2.debian.tar.xz
+git	1:2.47.3-0+deb13u1	debian	8453230	git_2.47.3-0+deb13u1.dsc git_2.47.3.orig.tar.xz git_2.47.3-0+deb13u1.debian.tar.xz
+glib2.0	2.84.4-3~deb13u5	debian	6456462	glib2.0_2.84.4-3~deb13u5.dsc glib2.0_2.84.4.orig-unicode-data.tar.xz glib2.0_2.84.4.orig.tar.xz glib2.0_2.84.4-3~deb13u5.debian.tar.xz
+glibc	2.41-12+deb13u6	debian-security	20869580	glibc_2.41-12+deb13u6.dsc glibc_2.41.orig.tar.xz glibc_2.41-12+deb13u6.debian.tar.xz
+glibc	2.41-12+rpt2+deb13u6	raspberrypi	20869623	glibc_2.41-12+rpt2+deb13u6.dsc glibc_2.41.orig.tar.xz glibc_2.41-12+rpt2+deb13u6.debian.tar.xz
+glibmm2.4	2.66.8-1	debian	1036875	glibmm2.4_2.66.8-1.dsc glibmm2.4_2.66.8.orig.tar.xz glibmm2.4_2.66.8-1.debian.tar.xz
+gmp	2:6.3.0+dfsg-3	debian	1892719	gmp_6.3.0+dfsg-3.dsc gmp_6.3.0+dfsg.orig.tar.xz gmp_6.3.0+dfsg-3.debian.tar.xz
+gnupg2	2.4.7-21+deb13u1	debian	8146831	gnupg2_2.4.7-21+deb13u1.dsc gnupg2_2.4.7.orig.tar.bz2 gnupg2_2.4.7.orig.tar.bz2.asc gnupg2_2.4.7-21+deb13u1.debian.tar.xz
+gnutls28	3.8.9-3+deb13u4	debian	6992348	gnutls28_3.8.9-3+deb13u4.dsc gnutls28_3.8.9.orig.tar.xz gnutls28_3.8.9.orig.tar.xz.asc gnutls28_3.8.9-3+deb13u4.debian.tar.xz
+gpgme1.0	1.24.2-3+deb13u1	debian-security	1924016	gpgme1.0_1.24.2-3+deb13u1.dsc gpgme1.0_1.24.2.orig.tar.bz2 gpgme1.0_1.24.2.orig.tar.bz2.asc gpgme1.0_1.24.2-3+deb13u1.debian.tar.xz
+gpm	1.20.7-11	debian	942118	gpm_1.20.7-11.dsc gpm_1.20.7.orig.tar.gz gpm_1.20.7-11.debian.tar.xz
+grep	3.11-4	debian	1726719	grep_3.11-4.dsc grep_3.11.orig.tar.xz grep_3.11.orig.tar.xz.asc grep_3.11-4.debian.tar.xz
+groff	1.23.0-9	debian	7482829	groff_1.23.0-9.dsc groff_1.23.0.orig.tar.gz groff_1.23.0.orig.tar.gz.asc groff_1.23.0-9.debian.tar.xz
+gzip	1.13-1+deb13u1	debian	861320	gzip_1.13-1+deb13u1.dsc gzip_1.13.orig.tar.xz gzip_1.13-1+deb13u1.debian.tar.xz
+hidapi	0.14.0-1	debian	356088	hidapi_0.14.0-1.dsc hidapi_0.14.0.orig.tar.gz hidapi_0.14.0-1.debian.tar.xz
+hostname	3.25	debian	14323	hostname_3.25.dsc hostname_3.25.tar.xz
+htop	3.4.1-5	debian	443234	htop_3.4.1-5.dsc htop_3.4.1.orig.tar.gz htop_3.4.1-5.debian.tar.xz
+icu	76.1-4	debian	27505447	icu_76.1-4.dsc icu_76.1.orig.tar.gz icu_76.1.orig.tar.gz.asc icu_76.1-4.debian.tar.xz
+init-system-helpers	1.69~deb13u1	debian	48118	init-system-helpers_1.69~deb13u1.dsc init-system-helpers_1.69~deb13u1.tar.xz
+initramfs-tools	0.148.4	debian	118230	initramfs-tools_0.148.4.dsc initramfs-tools_0.148.4.tar.xz
+initramfs-tools	0.148.4+rpt2	raspberrypi	118625	initramfs-tools_0.148.4+rpt2.dsc initramfs-tools_0.148.4+rpt2.tar.xz
+inotify-tools	4.23.9.0-2	debian	104100	inotify-tools_4.23.9.0-2.dsc inotify-tools_4.23.9.0.orig.tar.gz inotify-tools_4.23.9.0-2.debian.tar.xz
+iproute2	6.15.0-1	debian	973176	iproute2_6.15.0-1.dsc iproute2_6.15.0.orig.tar.xz iproute2_6.15.0-1.debian.tar.xz
+iptables	1.8.11-2	debian	682939	iptables_1.8.11-2.dsc iptables_1.8.11.orig.tar.xz iptables_1.8.11.orig.tar.xz.asc iptables_1.8.11-2.debian.tar.xz
+iputils	3:20240905-3	debian	463239	iputils_20240905-3.dsc iputils_20240905.orig.tar.xz iputils_20240905-3.debian.tar.xz
+isl	0.27-1	debian	2083133	isl_0.27-1.dsc isl_0.27.orig.tar.xz isl_0.27-1.debian.tar.xz
+iso-codes	4.18.0-1	debian	4405001	iso-codes_4.18.0-1.dsc iso-codes_4.18.0.orig.tar.xz iso-codes_4.18.0-1.debian.tar.xz
+javascript-common	12+nmu1	debian	7659	javascript-common_12+nmu1.dsc javascript-common_12+nmu1.tar.xz
+jbigkit	2.1-6.1	debian	450043	jbigkit_2.1-6.1.dsc jbigkit_2.1.orig.tar.gz jbigkit_2.1-6.1.debian.tar.xz
+jinja2	3.1.6-1	debian	258071	jinja2_3.1.6-1.dsc jinja2_3.1.6.orig.tar.gz jinja2_3.1.6-1.debian.tar.xz
+jq	1.7.1-6+deb13u4	debian	1360513	jq_1.7.1-6+deb13u4.dsc jq_1.7.1.orig.tar.gz jq_1.7.1-6+deb13u4.debian.tar.xz
+json-glib	1.10.6+ds-2	debian	189578	json-glib_1.10.6+ds-2.dsc json-glib_1.10.6+ds.orig.tar.xz json-glib_1.10.6+ds-2.debian.tar.xz
+kbd	2.7.1-2	debian	2022161	kbd_2.7.1-2.dsc kbd_2.7.1.orig.tar.gz kbd_2.7.1-2.debian.tar.xz
+keyutils	1.6.3-6	debian	155710	keyutils_1.6.3-6.dsc keyutils_1.6.3.orig.tar.gz keyutils_1.6.3-6.debian.tar.xz
+klibc	2.0.14-1	debian	489076	klibc_2.0.14-1.dsc klibc_2.0.14.orig.tar.xz klibc_2.0.14-1.debian.tar.xz
+kmod	34.2-2	debian	206483	kmod_34.2-2.dsc kmod_34.2.orig.tar.xz kmod_34.2-2.debian.tar.xz
+krb5	1.21.3-5+deb13u2	debian-security	9264023	krb5_1.21.3-5+deb13u2.dsc krb5_1.21.3.orig.tar.gz krb5_1.21.3.orig.tar.gz.asc krb5_1.21.3-5+deb13u2.debian.tar.xz
+lame	3.100-6	debian	1539621	lame_3.100-6.dsc lame_3.100.orig.tar.gz lame_3.100-6.debian.tar.xz
+less	668-1	debian	674186	less_668-1.dsc less_668.orig.tar.gz less_668.orig.tar.gz.asc less_668-1.debian.tar.xz
+libalgorithm-diff-perl	1.201-1	debian	36998	libalgorithm-diff-perl_1.201-1.dsc libalgorithm-diff-perl_1.201.orig.tar.gz libalgorithm-diff-perl_1.201-1.debian.tar.xz
+libalgorithm-diff-xs-perl	0.04-9	debian	52805	libalgorithm-diff-xs-perl_0.04-9.dsc libalgorithm-diff-xs-perl_0.04.orig.tar.gz libalgorithm-diff-xs-perl_0.04-9.debian.tar.xz
+libalgorithm-merge-perl	0.08-5	debian	14807	libalgorithm-merge-perl_0.08-5.dsc libalgorithm-merge-perl_0.08.orig.tar.gz libalgorithm-merge-perl_0.08-5.debian.tar.xz
+libassuan	3.0.2-2	debian	614363	libassuan_3.0.2-2.dsc libassuan_3.0.2.orig.tar.bz2 libassuan_3.0.2.orig.tar.bz2.asc libassuan_3.0.2-2.debian.tar.xz
+libasyncns	0.8-6	debian	348076	libasyncns_0.8-6.dsc libasyncns_0.8.orig.tar.gz libasyncns_0.8-6.debian.tar.xz
+libatasmart	0.19-5	debian	259792	libatasmart_0.19-5.dsc libatasmart_0.19.orig.tar.xz libatasmart_0.19-5.debian.tar.xz
+libblockdev	3.3.0-2.1	debian	605967	libblockdev_3.3.0-2.1.dsc libblockdev_3.3.0.orig.tar.gz libblockdev_3.3.0-2.1.debian.tar.xz
+libbpf	1.5.0-3	debian	1047598	libbpf_1.5.0-3.dsc libbpf_1.5.0.orig.tar.gz libbpf_1.5.0-3.debian.tar.xz
+libbytesize	2.11-2	debian	104374	libbytesize_2.11-2.dsc libbytesize_2.11.orig.tar.gz libbytesize_2.11-2.debian.tar.xz
+libcaca	0.99.beta20-5+deb13u1	debian	743233	libcaca_0.99.beta20-5+deb13u1.dsc libcaca_0.99.beta20.orig.tar.gz libcaca_0.99.beta20-5+deb13u1.debian.tar.xz
+libcamera	0.8.0+rpt20261104-1	raspberrypi	1870079	libcamera_0.8.0+rpt20261104-1.dsc libcamera_0.8.0+rpt20261104.orig.tar.xz libcamera_0.8.0+rpt20261104-1.debian.tar.xz
+libcap-ng	0.8.5-4	debian	68791	libcap-ng_0.8.5-4.dsc libcap-ng_0.8.5.orig.tar.gz libcap-ng_0.8.5-4.debian.tar.xz
+libcap2	1:2.75-10+deb13u1	debian	226043	libcap2_2.75-10+deb13u1.dsc libcap2_2.75.orig.tar.xz libcap2_2.75.orig.tar.xz.asc libcap2_2.75-10+deb13u1.debian.tar.xz
+libconfig	1.7.3-2	debian	739523	libconfig_1.7.3-2.dsc libconfig_1.7.3.orig.tar.gz libconfig_1.7.3-2.debian.tar.xz
+libdaemon	0.14-7.1	debian	348812	libdaemon_0.14-7.1.dsc libdaemon_0.14.orig.tar.gz libdaemon_0.14-7.1.debian.tar.xz
+libdrm	2.4.134-3~bpo13+1+rpt1	raspberrypi	517779	libdrm_2.4.134-3~bpo13+1+rpt1.dsc libdrm_2.4.134.orig.tar.xz libdrm_2.4.134.orig.tar.xz.asc libdrm_2.4.134-3~bpo13+1+rpt1.debian.tar.xz
+libdvdread	6.1.3-2	debian	409862	libdvdread_6.1.3-2.dsc libdvdread_6.1.3.orig.tar.bz2 libdvdread_6.1.3.orig.tar.bz2.asc libdvdread_6.1.3-2.debian.tar.xz
+libeatmydata	131-2	debian	388106	libeatmydata_131-2.dsc libeatmydata_131.orig.tar.gz libeatmydata_131.orig.tar.gz.asc libeatmydata_131-2.debian.tar.xz
+libebml	1.4.5-1	debian	72262	libebml_1.4.5-1.dsc libebml_1.4.5.orig.tar.xz libebml_1.4.5-1.debian.tar.xz
+liberror-perl	0.17030-1	debian	40485	liberror-perl_0.17030-1.dsc liberror-perl_0.17030.orig.tar.gz liberror-perl_0.17030-1.debian.tar.xz
+libexif	0.6.25-1+deb13u1	debian	1269195	libexif_0.6.25-1+deb13u1.dsc libexif_0.6.25.orig.tar.gz libexif_0.6.25-1+deb13u1.debian.tar.xz
+libffado	2.4.9-2	debian	902771	libffado_2.4.9-2.dsc libffado_2.4.9.orig.tar.xz libffado_2.4.9-2.debian.tar.xz
+libffi	3.4.8-2	debian	608219	libffi_3.4.8-2.dsc libffi_3.4.8.orig.tar.gz libffi_3.4.8-2.debian.tar.xz
+libfile-fcntllock-perl	0.22-4	debian	21765	libfile-fcntllock-perl_0.22-4.dsc libfile-fcntllock-perl_0.22.orig.tar.gz libfile-fcntllock-perl_0.22-4.debian.tar.xz
+libfile-fnmatch-perl	0.02-3	debian	36880	libfile-fnmatch-perl_0.02-3.dsc libfile-fnmatch-perl_0.02.orig.tar.gz libfile-fnmatch-perl_0.02-3.debian.tar.xz
+libfile-next-perl	1.18-2	debian	26943	libfile-next-perl_1.18-2.dsc libfile-next-perl_1.18.orig.tar.gz libfile-next-perl_1.18-2.debian.tar.xz
+libftdi1	1.5-10	debian	134117	libftdi1_1.5-10.dsc libftdi1_1.5.orig.tar.bz2 libftdi1_1.5.orig.tar.bz2.asc libftdi1_1.5-10.debian.tar.xz
+libgcrypt20	1.11.0-7+deb13u1	debian	4224666	libgcrypt20_1.11.0-7+deb13u1.dsc libgcrypt20_1.11.0.orig.tar.bz2 libgcrypt20_1.11.0.orig.tar.bz2.asc libgcrypt20_1.11.0-7+deb13u1.debian.tar.xz
+libgpg-error	1.51-4	debian	1111026	libgpg-error_1.51-4.dsc libgpg-error_1.51.orig.tar.bz2 libgpg-error_1.51.orig.tar.bz2.asc libgpg-error_1.51-4.debian.tar.xz
+libgpiod	2.2.1-2+deb13u1	debian	525525	libgpiod_2.2.1-2+deb13u1.dsc libgpiod_2.2.1.orig.tar.xz libgpiod_2.2.1-2+deb13u1.debian.tar.xz
+libgudev	238-6	debian	37645	libgudev_238-6.dsc libgudev_238.orig.tar.xz libgudev_238-6.debian.tar.xz
+libidn2	2.3.8-2	debian	740353	libidn2_2.3.8-2.dsc libidn2_2.3.8.orig.tar.gz libidn2_2.3.8.orig.tar.gz.asc libidn2_2.3.8-2.debian.tar.xz
+libiec61883	1.2.0-7	debian	348862	libiec61883_1.2.0-7.dsc libiec61883_1.2.0.orig.tar.gz libiec61883_1.2.0-7.debian.tar.xz
+libjaylink	0.4.0-1	debian	66394	libjaylink_0.4.0-1.dsc libjaylink_0.4.0.orig.tar.bz2 libjaylink_0.4.0-1.debian.tar.xz
+libksba	1.6.7-2	debian	724019	libksba_1.6.7-2.dsc libksba_1.6.7.orig.tar.bz2 libksba_1.6.7.orig.tar.bz2.asc libksba_1.6.7-2.debian.tar.xz
+liblocale-gettext-perl	1.07-7	debian	17625	liblocale-gettext-perl_1.07-7.dsc liblocale-gettext-perl_1.07.orig.tar.gz liblocale-gettext-perl_1.07-7.debian.tar.xz
+libmatroska	1.7.1-1	debian	69282	libmatroska_1.7.1-1.dsc libmatroska_1.7.1.orig.tar.xz libmatroska_1.7.1-1.debian.tar.xz
+libmnl	1.0.5-3	debian	328293	libmnl_1.0.5-3.dsc libmnl_1.0.5.orig.tar.bz2 libmnl_1.0.5.orig.tar.bz2.asc libmnl_1.0.5-3.debian.tar.xz
+libmtp	1.1.22-1	debian	1405949	libmtp_1.1.22-1.dsc libmtp_1.1.22.orig.tar.gz libmtp_1.1.22-1.debian.tar.xz
+libndp	1.9-1	debian	36593	libndp_1.9-1.dsc libndp_1.9.orig.tar.gz libndp_1.9-1.debian.tar.xz
+libnetfilter-conntrack	1.1.0-1	debian	354011	libnetfilter-conntrack_1.1.0-1.dsc libnetfilter-conntrack_1.1.0.orig.tar.xz libnetfilter-conntrack_1.1.0.orig.tar.xz.asc libnetfilter-conntrack_1.1.0-1.debian.tar.xz
+libnfnetlink	1.0.2-3	debian	308807	libnfnetlink_1.0.2-3.dsc libnfnetlink_1.0.2.orig.tar.bz2 libnfnetlink_1.0.2.orig.tar.bz2.asc libnfnetlink_1.0.2-3.debian.tar.xz
+libnftnl	1.2.9-1	debian	360527	libnftnl_1.2.9-1.dsc libnftnl_1.2.9.orig.tar.xz libnftnl_1.2.9.orig.tar.xz.asc libnftnl_1.2.9-1.debian.tar.xz
+libnl3	3.12.0-2	snapshot.debian.org	1206643	libnl3_3.12.0.orig.tar.gz libnl3_3.12.0-2.debian.tar.xz libnl3_3.12.0-2.dsc
+libnl3	3.7.0-2	debian	1026316	libnl3_3.7.0-2.dsc libnl3_3.7.0.orig.tar.gz libnl3_3.7.0-2.debian.tar.xz
+libnvme	1.13-2	debian	508361	libnvme_1.13-2.dsc libnvme_1.13.orig.tar.xz libnvme_1.13-2.debian.tar.xz
+libonig	6.9.9-1	debian	656438	libonig_6.9.9-1.dsc libonig_6.9.9.orig.tar.gz libonig_6.9.9-1.debian.tar.xz
+libpipeline	1.5.8-1	debian	1083550	libpipeline_1.5.8-1.dsc libpipeline_1.5.8.orig.tar.gz libpipeline_1.5.8.orig.tar.gz.asc libpipeline_1.5.8-1.debian.tar.xz
+libpisp	1.8.0-1	raspberrypi	99077	libpisp_1.8.0-1.dsc libpisp_1.8.0.orig.tar.xz libpisp_1.8.0-1.debian.tar.xz
+libpng1.6	1.6.48-1+deb13u6	debian	1628493	libpng1.6_1.6.48-1+deb13u6.dsc libpng1.6_1.6.48.orig.tar.gz libpng1.6_1.6.48-1+deb13u6.debian.tar.xz
+libraw1394	2.1.2-2	debian	466868	libraw1394_2.1.2-2.dsc libraw1394_2.1.2.orig.tar.gz libraw1394_2.1.2-2.debian.tar.xz
+libsamplerate	0.2.2-4	debian	3964418	libsamplerate_0.2.2-4.dsc libsamplerate_0.2.2.orig.tar.gz libsamplerate_0.2.2-4.debian.tar.xz
+libseccomp	2.6.0-2	debian	709910	libseccomp_2.6.0-2.dsc libseccomp_2.6.0.orig.tar.gz libseccomp_2.6.0.orig.tar.gz.asc libseccomp_2.6.0-2.debian.tar.xz
+libselinux	3.8.1-1	debian	246069	libselinux_3.8.1-1.dsc libselinux_3.8.1.orig.tar.gz libselinux_3.8.1.orig.tar.gz.asc libselinux_3.8.1-1.debian.tar.xz
+libsemanage	3.8.1-1	debian	226015	libsemanage_3.8.1-1.dsc libsemanage_3.8.1.orig.tar.gz libsemanage_3.8.1.orig.tar.gz.asc libsemanage_3.8.1-1.debian.tar.xz
+libsepol	3.8.1-1	debian	538442	libsepol_3.8.1-1.dsc libsepol_3.8.1.orig.tar.gz libsepol_3.8.1.orig.tar.gz.asc libsepol_3.8.1-1.debian.tar.xz
+libsigc++-2.0	2.12.1-3	debian	177052	libsigc++-2.0_2.12.1-3.dsc libsigc++-2.0_2.12.1.orig.tar.xz libsigc++-2.0_2.12.1-3.debian.tar.xz
+libsndfile	1.2.2-2+deb13u1	debian	716835	libsndfile_1.2.2-2+deb13u1.dsc libsndfile_1.2.2.orig.tar.gz libsndfile_1.2.2-2+deb13u1.debian.tar.xz
+libtasn1-6	4.20.0-2+deb13u1	debian	1806989	libtasn1-6_4.20.0-2+deb13u1.dsc libtasn1-6_4.20.0.orig.tar.gz libtasn1-6_4.20.0.orig.tar.gz.asc libtasn1-6_4.20.0-2+deb13u1.debian.tar.xz
+libteam	1.31-1	debian	147980	libteam_1.31-1.dsc libteam_1.31.orig.tar.xz libteam_1.31-1.debian.tar.xz
+libtext-charwidth-perl	0.04-11	debian	13505	libtext-charwidth-perl_0.04-11.dsc libtext-charwidth-perl_0.04.orig.tar.bz2 libtext-charwidth-perl_0.04-11.debian.tar.xz
+libtext-iconv-perl	1.7-8	debian	15600	libtext-iconv-perl_1.7-8.dsc libtext-iconv-perl_1.7.orig.tar.bz2 libtext-iconv-perl_1.7-8.debian.tar.xz
+libtext-wrapi18n-perl	0.06-10	debian	9078	libtext-wrapi18n-perl_0.06-10.dsc libtext-wrapi18n-perl_0.06.orig.tar.gz libtext-wrapi18n-perl_0.06-10.debian.tar.xz
+libtirpc	1.3.6+ds-1	debian	718591	libtirpc_1.3.6+ds-1.dsc libtirpc_1.3.6+ds.orig.tar.gz libtirpc_1.3.6+ds-1.debian.tar.xz
+libubootenv	0.3.5-0.1	debian	59914	libubootenv_0.3.5-0.1.dsc libubootenv_0.3.5.orig.tar.xz libubootenv_0.3.5-0.1.debian.tar.xz
+libunistring	1.3-2	debian	2784976	libunistring_1.3-2.dsc libunistring_1.3.orig.tar.xz libunistring_1.3.orig.tar.xz.asc libunistring_1.3-2.debian.tar.xz
+libusb-1.0	2:1.0.28-1	debian	679637	libusb-1.0_1.0.28-1.dsc libusb-1.0_1.0.28.orig.tar.bz2 libusb-1.0_1.0.28.orig.tar.bz2.asc libusb-1.0_1.0.28-1.debian.tar.xz
+libuv1	1.50.0-2	debian	1370358	libuv1_1.50.0-2.dsc libuv1_1.50.0.orig.tar.gz libuv1_1.50.0-2.debian.tar.xz
+libxcrypt	1:4.4.38-1	debian	404301	libxcrypt_4.4.38-1.dsc libxcrypt_4.4.38.orig.tar.xz libxcrypt_4.4.38-1.debian.tar.xz
+libxml++2.6	2.42.3-2	debian	144989	libxml++2.6_2.42.3-2.dsc libxml++2.6_2.42.3.orig.tar.xz libxml++2.6_2.42.3-2.debian.tar.xz
+libzstd	1.5.7+dfsg-1+deb13u1	debian-security	1861459	libzstd_1.5.7+dfsg-1+deb13u1.dsc libzstd_1.5.7+dfsg.orig.tar.xz libzstd_1.5.7+dfsg-1+deb13u1.debian.tar.xz
+linux	1:6.18.65-1+rpt1	raspberrypi	158069461	linux_6.18.65-1+rpt1.dsc linux_6.18.65.orig.tar.xz linux_6.18.65-1+rpt1.debian.tar.xz
+linux-7.1.8	26.08.0-trunk	armbian	0	-
+linux-base	4.12.1	debian	31278	linux-base_4.12.1.dsc linux-base_4.12.1.tar.xz
+linux-dtb-edge-rockchip64	26.08.0-trunk	armbian	0	-
+linux-u-boot-radxa-cm5-io-edge	26.08.0-trunk	armbian	0	-
+logrotate	3.22.0-1	debian	266367	logrotate_3.22.0-1.dsc logrotate_3.22.0.orig.tar.gz logrotate_3.22.0.orig.tar.gz.asc logrotate_3.22.0-1.debian.tar.xz
+lsof	4.99.4+dfsg-2	debian	683453	lsof_4.99.4+dfsg-2.dsc lsof_4.99.4+dfsg.orig.tar.xz lsof_4.99.4+dfsg-2.debian.tar.xz
+lvm2	2.03.31-2	debian	1974782	lvm2_2.03.31-2.dsc lvm2_2.03.31.orig.tar.xz lvm2_2.03.31-2.debian.tar.xz
+lz4	1.10.0-4	debian	397135	lz4_1.10.0-4.dsc lz4_1.10.0.orig.tar.gz lz4_1.10.0-4.debian.tar.xz
+lzo2	2.10-3	debian	609773	lzo2_2.10-3.dsc lzo2_2.10.orig.tar.gz lzo2_2.10-3.debian.tar.xz
+make-dfsg	4.4.1-2	debian	1171244	make-dfsg_4.4.1-2.dsc make-dfsg_4.4.1.orig.tar.xz make-dfsg_4.4.1-2.debian.tar.xz
+man-db	2.13.1-1	debian	2188971	man-db_2.13.1-1.dsc man-db_2.13.1.orig.tar.xz man-db_2.13.1.orig.tar.xz.asc man-db_2.13.1-1.debian.tar.xz
+manpages	6.9.1-1	debian	1924258	manpages_6.9.1-1.dsc manpages_6.9.1.orig.tar.xz manpages_6.9.1-1.debian.tar.xz
+mawk	1.3.4.20250131-1	debian	452919	mawk_1.3.4.20250131-1.dsc mawk_1.3.4.20250131.orig.tar.gz mawk_1.3.4.20250131.orig.tar.gz.asc mawk_1.3.4.20250131-1.debian.tar.xz
+mkvtoolnix	92.0-1+deb13u1	debian	11340654	mkvtoolnix_92.0-1+deb13u1.dsc mkvtoolnix_92.0.orig.tar.xz mkvtoolnix_92.0.orig.tar.xz.asc mkvtoolnix_92.0-1+deb13u1.debian.tar.xz
+mmc-utils	0+git20240329.f757f413-1	debian	50203	mmc-utils_0+git20240329.f757f413-1.dsc mmc-utils_0+git20240329.f757f413.orig.tar.xz mmc-utils_0+git20240329.f757f413-1.debian.tar.xz
+modemmanager	1.24.0-1+deb13u1	debian	1402121	modemmanager_1.24.0-1+deb13u1.dsc modemmanager_1.24.0.orig.tar.xz modemmanager_1.24.0-1+deb13u1.debian.tar.xz
+mpclib3	1.3.1-1	debian	780106	mpclib3_1.3.1-1.dsc mpclib3_1.3.1.orig.tar.gz mpclib3_1.3.1-1.debian.tar.xz
+mpfr4	4.2.2-1	debian	1520120	mpfr4_4.2.2-1.dsc mpfr4_4.2.2.orig.tar.xz mpfr4_4.2.2-1.debian.tar.xz
+mpg123	1.32.10-1+deb13u1	debian	960393	mpg123_1.32.10-1+deb13u1.dsc mpg123_1.32.10.orig.tar.xz mpg123_1.32.10-1+deb13u1.debian.tar.xz
+mtd-utils	1:2.3.0-1	debian	675867	mtd-utils_2.3.0-1.dsc mtd-utils_2.3.0.orig.tar.xz mtd-utils_2.3.0-1.debian.tar.xz
+nano	8.4-1+deb13u1	debian	1730072	nano_8.4-1+deb13u1.dsc nano_8.4.orig.tar.xz nano_8.4.orig.tar.xz.asc nano_8.4-1+deb13u1.debian.tar.xz
+ncdu	1.22-1	debian	168743	ncdu_1.22-1.dsc ncdu_1.22.orig.tar.gz ncdu_1.22.orig.tar.gz.asc ncdu_1.22-1.debian.tar.xz
+net-tools	2.10-1.3	debian	291130	net-tools_2.10-1.3.dsc net-tools_2.10.orig.tar.xz net-tools_2.10-1.3.debian.tar.xz
+netbase	6.5	debian	33443	netbase_6.5.dsc netbase_6.5.tar.xz
+netplan.io	1.1.2-7	debian	547921	netplan.io_1.1.2-7.dsc netplan.io_1.1.2.orig.tar.gz netplan.io_1.1.2-7.debian.tar.xz
+netplan.io	1.1.2-7+rpt1	raspberrypi	548300	netplan.io_1.1.2-7+rpt1.dsc netplan.io_1.1.2.orig.tar.gz netplan.io_1.1.2-7+rpt1.debian.tar.xz
+nettle	3.10.1-1	debian	2670356	nettle_3.10.1-1.dsc nettle_3.10.1.orig.tar.gz nettle_3.10.1-1.debian.tar.xz
+network-manager	1.52.1-1+rpt5	raspberrypi	5614180	network-manager_1.52.1-1+rpt5.dsc network-manager_1.52.1.orig.tar.xz network-manager_1.52.1-1+rpt5.debian.tar.xz
+newt	0.52.25-1	debian	184263	newt_0.52.25-1.dsc newt_0.52.25.orig.tar.xz newt_0.52.25-1.debian.tar.xz
+nftables	1.1.3-1	debian	1016750	nftables_1.1.3-1.dsc nftables_1.1.3.orig.tar.xz nftables_1.1.3.orig.tar.xz.asc nftables_1.1.3-1.debian.tar.xz
+nghttp2	1.64.0-1.1+deb13u2	debian	1116772	nghttp2_1.64.0-1.1+deb13u2.dsc nghttp2_1.64.0.orig.tar.gz nghttp2_1.64.0-1.1+deb13u2.debian.tar.xz
+nghttp3	1.8.0-1	debian	409304	nghttp3_1.8.0-1.dsc nghttp3_1.8.0.orig.tar.xz nghttp3_1.8.0.orig.tar.xz.asc nghttp3_1.8.0-1.debian.tar.xz
+ngtcp2	1.11.0-1+deb13u1	debian	666670	ngtcp2_1.11.0-1+deb13u1.dsc ngtcp2_1.11.0.orig.tar.xz ngtcp2_1.11.0.orig.tar.xz.asc ngtcp2_1.11.0-1+deb13u1.debian.tar.xz
+npth	1.8-3	debian	328985	npth_1.8-3.dsc npth_1.8.orig.tar.bz2 npth_1.8.orig.tar.bz2.asc npth_1.8-3.debian.tar.xz
+nss-mdns	0.15.1-4	debian	390039	nss-mdns_0.15.1-4.dsc nss-mdns_0.15.1.orig.tar.gz nss-mdns_0.15.1-4.debian.tar.xz
+ntfs-3g	1:2022.10.3-5+deb13u3	debian	939471	ntfs-3g_2022.10.3-5+deb13u3.dsc ntfs-3g_2022.10.3.orig.tar.gz ntfs-3g_2022.10.3-5+deb13u3.debian.tar.xz
+numactl	2.0.19-1	debian	227640	numactl_2.0.19-1.dsc numactl_2.0.19.orig.tar.gz numactl_2.0.19-1.debian.tar.xz
+openfec	1.4.2.11+dfsg-1	debian	243940	openfec_1.4.2.11+dfsg-1.dsc openfec_1.4.2.11+dfsg.orig.tar.xz openfec_1.4.2.11+dfsg-1.debian.tar.xz
+openldap	2.6.10+dfsg-1	debian	3927957	openldap_2.6.10+dfsg-1.dsc openldap_2.6.10+dfsg.orig.tar.xz openldap_2.6.10+dfsg-1.debian.tar.xz
+openssl	3.5.10-1~deb13u1	debian-security	53396257	openssl_3.5.10-1~deb13u1.dsc openssl_3.5.10.orig.tar.gz openssl_3.5.10.orig.tar.gz.asc openssl_3.5.10-1~deb13u1.debian.tar.xz
+openssl	3.5.10-1~deb13u1+rpt1	raspberrypi	53396228	openssl_3.5.10-1~deb13u1+rpt1.dsc openssl_3.5.10.orig.tar.gz openssl_3.5.10.orig.tar.gz.asc openssl_3.5.10-1~deb13u1+rpt1.debian.tar.xz
+p11-kit	0.25.5-3	debian	1029006	p11-kit_0.25.5-3.dsc p11-kit_0.25.5.orig.tar.xz p11-kit_0.25.5.orig.tar.xz.asc p11-kit_0.25.5-3.debian.tar.xz
+p7zip	16.02+transitional.1	debian	9751	p7zip_16.02+transitional.1.dsc p7zip_16.02+transitional.1.tar.xz
+pam	1.7.0-5	debian	656475	pam_1.7.0-5.dsc pam_1.7.0.orig.tar.xz pam_1.7.0.orig.tar.xz.asc pam_1.7.0-5.debian.tar.xz
+parted	3.6-5+deb13u1	debian	1959310	parted_3.6-5+deb13u1.dsc parted_3.6.orig.tar.xz parted_3.6.orig.tar.xz.asc parted_3.6-5+deb13u1.debian.tar.xz
+pastebinit	1.7.1-1+~rpt2	raspberrypi	62681	pastebinit_1.7.1-1+~rpt2.dsc pastebinit_1.7.1.orig.tar.gz pastebinit_1.7.1-1+~rpt2.debian.tar.xz
+patch	2.8-2+deb13u1	debian	919180	patch_2.8-2+deb13u1.dsc patch_2.8.orig.tar.xz patch_2.8-2+deb13u1.debian.tar.xz
+pci.ids	0.0~2025.06.09-1	debian	272055	pci.ids_0.0~2025.06.09-1.dsc pci.ids_0.0~2025.06.09.orig.tar.xz pci.ids_0.0~2025.06.09-1.debian.tar.xz
+pciutils	1:3.13.0-2	debian	695971	pciutils_3.13.0-2.dsc pciutils_3.13.0.orig.tar.gz pciutils_3.13.0.orig.tar.gz.asc pciutils_3.13.0-2.debian.tar.xz
+pcsc-lite	2.3.3-1	debian	234239	pcsc-lite_2.3.3-1.dsc pcsc-lite_2.3.3.orig.tar.xz pcsc-lite_2.3.3.orig.tar.xz.asc pcsc-lite_2.3.3-1.debian.tar.xz
+perl	5.40.1-6+deb13u1	debian	14540744	perl_5.40.1-6+deb13u1.dsc perl_5.40.1.orig-regen-configure.tar.xz perl_5.40.1.orig.tar.xz perl_5.40.1-6+deb13u1.debian.tar.xz
+pinentry	1.3.1-2	debian	635861	pinentry_1.3.1-2.dsc pinentry_1.3.1.orig.tar.bz2 pinentry_1.3.1.orig.tar.bz2.asc pinentry_1.3.1-2.debian.tar.xz
+pipewire	1.4.2-1+rpt5	raspberrypi	1954303	pipewire_1.4.2-1+rpt5.dsc pipewire_1.4.2.orig.tar.bz2 pipewire_1.4.2-1+rpt5.debian.tar.xz
+pkgconf	1.8.1-4	debian	322238	pkgconf_1.8.1-4.dsc pkgconf_1.8.1.orig.tar.xz pkgconf_1.8.1-4.debian.tar.xz
+policykit-1	126-2	debian	489204	policykit-1_126-2.dsc policykit-1_126.orig.tar.gz policykit-1_126-2.debian.tar.xz
+popt	1.19+dfsg-2	debian	367384	popt_1.19+dfsg-2.dsc popt_1.19+dfsg.orig.tar.xz popt_1.19+dfsg-2.debian.tar.xz
+ppp	2.5.2-1+1	debian	1060004	ppp_2.5.2-1+1.dsc ppp_2.5.2.orig.tar.gz ppp_2.5.2.orig.tar.gz.asc ppp_2.5.2-1+1.debian.tar.xz
+procps	2:4.0.4-9	debian	1449596	procps_4.0.4-9.dsc procps_4.0.4.orig.tar.xz procps_4.0.4-9.debian.tar.xz
+psmisc	23.7-2	debian	442720	psmisc_23.7-2.dsc psmisc_23.7.orig.tar.xz psmisc_23.7-2.debian.tar.xz
+publicsuffix	20250328.1952-0.1	debian	452366	publicsuffix_20250328.1952-0.1.dsc publicsuffix_20250328.1952.orig.tar.gz publicsuffix_20250328.1952-0.1.debian.tar.xz
+pugixml	1.14-2	debian	589617	pugixml_1.14-2.dsc pugixml_1.14.orig.tar.gz pugixml_1.14-2.debian.tar.xz
+pulseaudio	17.0+dfsg1-2+rpt1	raspberrypi	1505112	pulseaudio_17.0+dfsg1-2+rpt1.dsc pulseaudio_17.0+dfsg1.orig.tar.xz pulseaudio_17.0+dfsg1-2+rpt1.debian.tar.xz
+pycryptodome	3.20.0+dfsg-3	debian	10899048	pycryptodome_3.20.0+dfsg-3.dsc pycryptodome_3.20.0+dfsg.orig.tar.xz pycryptodome_3.20.0+dfsg-3.debian.tar.xz
+python-apt	3.0.0	debian	350812	python-apt_3.0.0.dsc python-apt_3.0.0.tar.xz
+python-babel	2.17.0-1	debian	323285	python-babel_2.17.0-1.dsc python-babel_2.17.0.orig.tar.gz python-babel_2.17.0-1.debian.tar.xz
+python-bcrypt	4.2.0-2.1	debian	29488	python-bcrypt_4.2.0-2.1.dsc python-bcrypt_4.2.0.orig.tar.xz python-bcrypt_4.2.0-2.1.debian.tar.xz
+python-certifi	2025.1.31+ds-1	debian	15173	python-certifi_2025.1.31+ds-1.dsc python-certifi_2025.1.31+ds.orig.tar.xz python-certifi_2025.1.31+ds-1.debian.tar.xz
+python-jsonschema	4.19.2-6	debian	168063	python-jsonschema_4.19.2-6.dsc python-jsonschema_4.19.2.orig.tar.xz python-jsonschema_4.19.2-6.debian.tar.xz
+python-pip	25.1.1+dfsg-1+rpt1	raspberrypi	1207924	python-pip_25.1.1+dfsg-1+rpt1.dsc python-pip_25.1.1+dfsg.orig.tar.xz python-pip_25.1.1+dfsg-1+rpt1.debian.tar.xz
+python-rfc3987	1.3.8-3	debian	22006	python-rfc3987_1.3.8-3.dsc python-rfc3987_1.3.8.orig.tar.xz python-rfc3987_1.3.8-3.debian.tar.xz
+python3-defaults	3.13.5-1	debian	149185	python3-defaults_3.13.5-1.dsc python3-defaults_3.13.5-1.tar.gz
+python3.13	3.13.5-2+deb13u5	debian	23160917	python3.13_3.13.5-2+deb13u5.dsc python3.13_3.13.5.orig.tar.xz python3.13_3.13.5.orig.tar.xz.asc python3.13_3.13.5-2+deb13u5.debian.tar.xz
+qt6-base	6.8.2+dfsg-9+deb13u2	debian	46573559	qt6-base_6.8.2+dfsg-9+deb13u2.dsc qt6-base_6.8.2+dfsg.orig.tar.xz qt6-base_6.8.2+dfsg-9+deb13u2.debian.tar.xz
+raspberrypi-archive-keyring	2025.1+rpt1	raspberrypi	10052	raspberrypi-archive-keyring_2025.1+rpt1.dsc raspberrypi-archive-keyring_2025.1+rpt1.tar.xz
+raspi-firmware	1:1.20260915-1	raspberrypi	3904074	raspi-firmware_1.20260915-1.dsc raspi-firmware_1.20260915.orig.tar.xz raspi-firmware_1.20260915-1.debian.tar.xz
+rauc	1.15.2-1	snapshot.debian.org	1003660	rauc_1.15.2-1.debian.tar.xz rauc_1.15.2-1.dsc rauc_1.15.2.orig.tar.xz.asc rauc_1.15.2.orig.tar.xz
+readline	8.2-6	debian	3085158	readline_8.2-6.dsc readline_8.2.orig.tar.gz readline_8.2-6.debian.tar.xz
+reiserfsprogs	1:3.6.27-9	debian	703046	reiserfsprogs_3.6.27-9.dsc reiserfsprogs_3.6.27.orig.tar.gz reiserfsprogs_3.6.27-9.debian.tar.xz
+rpcsvc-proto	1.4.3-1	debian	174191	rpcsvc-proto_1.4.3-1.dsc rpcsvc-proto_1.4.3.orig.tar.xz rpcsvc-proto_1.4.3-1.debian.tar.xz
+rsync	3.5.0+ds1-0+deb13u2	debian	1229129	rsync_3.5.0+ds1-0+deb13u2.dsc rsync_3.5.0+ds1.orig.tar.xz rsync_3.5.0+ds1-0+deb13u2.debian.tar.xz
+rt-tests	2.6-1.1	debian	127395	rt-tests_2.6-1.1.dsc rt-tests_2.6.orig.tar.xz rt-tests_2.6-1.1.debian.tar.xz
+rtkit	0.13-5.1	debian	150102	rtkit_0.13-5.1.dsc rtkit_0.13.orig.tar.xz rtkit_0.13.orig.tar.xz.asc rtkit_0.13-5.1.debian.tar.xz
+rtmpdump	2.4+20151223.gitfa8646d.1-2	debian	152608	rtmpdump_2.4+20151223.gitfa8646d.1-2.dsc rtmpdump_2.4+20151223.gitfa8646d.1.orig.tar.gz rtmpdump_2.4+20151223.gitfa8646d.1-2.debian.tar.xz
+rust-sequoia-sq	1.3.1-2	debian	749967	rust-sequoia-sq_1.3.1-2.dsc rust-sequoia-sq_1.3.1.orig.tar.gz rust-sequoia-sq_1.3.1-2.debian.tar.xz
+rust-sequoia-sqv	1.3.0-3	debian	147339	rust-sequoia-sqv_1.3.0-3.dsc rust-sequoia-sqv_1.3.0.orig.tar.gz rust-sequoia-sqv_1.3.0-3.debian.tar.xz
+samba	2:4.22.11+dfsg-0+deb13u2	snapshot.debian.org	25840225	samba_4.22.11+dfsg.orig.tar.xz samba_4.22.11+dfsg-0+deb13u2.debian.tar.xz samba_4.22.11+dfsg-0+deb13u2.dsc
+sed	4.9-2+deb13u1	debian	1462783	sed_4.9-2+deb13u1.dsc sed_4.9.orig.tar.xz sed_4.9-2+deb13u1.debian.tar.xz
+sensible-utils	0.0.25	debian	77850	sensible-utils_0.0.25.dsc sensible-utils_0.0.25.tar.xz
+sgml-base	1.31+nmu1	debian	14378	sgml-base_1.31+nmu1.dsc sgml-base_1.31+nmu1.tar.xz
+shadow	1:4.17.4-2+deb13u1	snapshot.debian.org	2500454	shadow_4.17.4.orig.tar.xz shadow_4.17.4-2+deb13u1.dsc shadow_4.17.4.orig.tar.xz.asc shadow_4.17.4-2+deb13u1.debian.tar.xz
+shared-mime-info	2.4-5	debian	7109396	shared-mime-info_2.4-5.dsc shared-mime-info_2.4.orig.tar.bz2 shared-mime-info_2.4-5.debian.tar.xz
+slang2	2.3.3-5	debian	1409786	slang2_2.3.3-5.dsc slang2_2.3.3.orig.tar.xz slang2_2.3.3-5.debian.tar.xz
+source-highlight	3.1.9-4.3	debian	1727633	source-highlight_3.1.9-4.3.dsc source-highlight_3.1.9.orig.tar.gz source-highlight_3.1.9-4.3.debian.tar.xz
+sqlite3	3.46.1-7+deb13u2	debian	14358353	sqlite3_3.46.1-7+deb13u2.dsc sqlite3_3.46.1.orig-www.tar.xz sqlite3_3.46.1.orig.tar.xz sqlite3_3.46.1-7+deb13u2.debian.tar.xz
+squashfs-tools	1:4.6.1-1	debian	299015	squashfs-tools_4.6.1-1.dsc squashfs-tools_4.6.1.orig.tar.gz squashfs-tools_4.6.1-1.debian.tar.xz
+ssh-import-id	5.10-3	debian	154323	ssh-import-id_5.10-3.dsc ssh-import-id_5.10.orig.tar.gz ssh-import-id_5.10-3.debian.tar.xz
+strace	6.13+ds-1	debian	3111695	strace_6.13+ds-1.dsc strace_6.13+ds.orig.tar.xz strace_6.13+ds-1.debian.tar.xz
+sudo	1.9.16p2-3+deb13u5	debian	5473681	sudo_1.9.16p2-3+deb13u5.dsc sudo_1.9.16p2.orig.tar.gz sudo_1.9.16p2.orig.tar.gz.asc sudo_1.9.16p2-3+deb13u5.debian.tar.xz
+systemd	257.13-1~deb13u1	debian	16735477	systemd_257.13-1~deb13u1.dsc systemd_257.13.orig.tar.gz systemd_257.13-1~deb13u1.debian.tar.xz
+sysvinit	3.14-4	debian	640888	sysvinit_3.14-4.dsc sysvinit_3.14.orig.tar.gz sysvinit_3.14-4.debian.tar.xz
+tar	1.35+dfsg-3.1	debian	2135165	tar_1.35+dfsg-3.1.dsc tar_1.35+dfsg.orig.tar.xz tar_1.35+dfsg-3.1.debian.tar.xz
+tensorflow	2.20.0-1+rpt1	raspberrypi	65772164	tensorflow_2.20.0-1+rpt1.dsc tensorflow_2.20.0.orig.tar.xz tensorflow_2.20.0-1+rpt1.debian.tar.xz
+u-boot	2025.01-3+deb13u1	debian	33069791	u-boot_2025.01-3+deb13u1.dsc u-boot_2025.01.orig.tar.bz2 u-boot_2025.01.orig.tar.bz2.asc u-boot_2025.01-3+deb13u1.debian.tar.xz
+ucf	3.0052	debian	73000	ucf_3.0052.dsc ucf_3.0052.tar.xz
+uchardet	0.0.8-1	debian	229653	uchardet_0.0.8-1.dsc uchardet_0.0.8.orig.tar.xz uchardet_0.0.8-1.debian.tar.xz
+udisks2	2.10.1-12.1+deb13u2	debian	1931322	udisks2_2.10.1-12.1+deb13u2.dsc udisks2_2.10.1.orig.tar.bz2 udisks2_2.10.1-12.1+deb13u2.debian.tar.xz
+underscore	1.13.4~dfsg+~1.11.4-3	debian	253215	underscore_1.13.4~dfsg+~1.11.4-3.dsc underscore_1.13.4~dfsg+~1.11.4.orig-types-underscore.tar.xz underscore_1.13.4~dfsg+~1.11.4.orig.tar.xz underscore_1.13.4~dfsg+~1.11.4-3.debian.tar.xz
+usb-modeswitch	2.6.1-4	debian	60370	usb-modeswitch_2.6.1-4.dsc usb-modeswitch_2.6.1.orig.tar.bz2 usb-modeswitch_2.6.1-4.debian.tar.xz
+usb-modeswitch-data	20191128-7	debian	50165	usb-modeswitch-data_20191128-7.dsc usb-modeswitch-data_20191128.orig.tar.bz2 usb-modeswitch-data_20191128-7.debian.tar.xz
+usbutils	1:018-2	debian	133968	usbutils_018-2.dsc usbutils_018.orig.tar.xz usbutils_018-2.debian.tar.xz
+ust	2.13.9-1	debian	1381626	ust_2.13.9-1.dsc ust_2.13.9.orig.tar.bz2 ust_2.13.9.orig.tar.bz2.asc ust_2.13.9-1.debian.tar.xz
+util-linux	2.41.5-0+deb13u1	debian	9587584	util-linux_2.41.5-0+deb13u1.dsc util-linux_2.41.5.orig.tar.xz util-linux_2.41.5-0+deb13u1.debian.tar.xz
+v4l-utils	1.30.1-1	debian	1408859	v4l-utils_1.30.1-1.dsc v4l-utils_1.30.1.orig.tar.xz v4l-utils_1.30.1.orig.tar.xz.asc v4l-utils_1.30.1-1.debian.tar.xz
+vim	2:9.1.1230-2+deb13u2	debian	12576370	vim_9.1.1230-2+deb13u2.dsc vim_9.1.1230.orig.tar.xz vim_9.1.1230-2+deb13u2.debian.tar.xz
+volume-key	0.3.12-9	debian	499148	volume-key_0.3.12-9.dsc volume-key_0.3.12.orig.tar.xz volume-key_0.3.12-9.debian.tar.xz
+wget	1.25.0-2	debian	5294725	wget_1.25.0-2.dsc wget_1.25.0.orig.tar.gz wget_1.25.0.orig.tar.gz.asc wget_1.25.0-2.debian.tar.xz
+what-is-python	15	debian	4324	what-is-python_15.dsc what-is-python_15.tar.xz
+wheel	0.46.1-2	debian	63549	wheel_0.46.1-2.dsc wheel_0.46.1.orig.tar.gz wheel_0.46.1-2.debian.tar.xz
+wireguard	1.0.20210914-3	debian	114796	wireguard_1.0.20210914-3.dsc wireguard_1.0.20210914.orig.tar.xz wireguard_1.0.20210914-3.debian.tar.xz
+wireless-tools	30~pre9-18	debian	363546	wireless-tools_30~pre9-18.dsc wireless-tools_30~pre9.orig.tar.gz wireless-tools_30~pre9-18.debian.tar.xz
+wpa	2:2.10-24+deb13u1	snapshot.debian.org	2652953	wpa_2.10-24+deb13u1.dsc wpa_2.10.orig.tar.xz wpa_2.10-24+deb13u1.debian.tar.xz
+wpa	2:2.10-24+rpt3+deb13u2	raspberrypi	2653501	wpa_2.10-24+rpt3+deb13u2.dsc wpa_2.10.orig.tar.xz wpa_2.10-24+rpt3+deb13u2.debian.tar.xz
+wtmpdb	0.73.0-3+deb13u1	debian	56508	wtmpdb_0.73.0-3+deb13u1.dsc wtmpdb_0.73.0.orig.tar.gz wtmpdb_0.73.0-3+deb13u1.debian.tar.xz
+xdg-user-dirs	0.18-2	debian	280056	xdg-user-dirs_0.18-2.dsc xdg-user-dirs_0.18.orig.tar.gz xdg-user-dirs_0.18-2.debian.tar.xz
+xml-core	0.19	debian	25606	xml-core_0.19.dsc xml-core_0.19.tar.xz
+xxhash	0.8.3-2	debian	1154743	xxhash_0.8.3-2.dsc xxhash_0.8.3.orig.tar.gz xxhash_0.8.3-2.debian.tar.xz
+xz-utils	5.8.1-1+deb13u2	debian	1493311	xz-utils_5.8.1-1+deb13u2.dsc xz-utils_5.8.1.orig.tar.xz xz-utils_5.8.1.orig.tar.xz.asc xz-utils_5.8.1-1+deb13u2.debian.tar.xz

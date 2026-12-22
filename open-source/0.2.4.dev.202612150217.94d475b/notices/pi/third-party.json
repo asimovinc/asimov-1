@@ -1,0 +1,64 @@
+{
+  "schema": "asimov-third-party-v1",
+  "component": "pi-image",
+  "title": "Robot computer operating system",
+  "intro": "The robot computer (the Raspberry Pi 5) runs Raspberry Pi OS, which is Debian 13. This lists what Menlo Research adds to that system outside the robot software itself; every other package keeps its own notice where Debian puts it, in `/usr/share/doc/<package>/copyright`. The notices of the robot software (Edge, the Manager and their Python runtime) are in `/opt/asimov/current/third-party/`, and those of the system services in `/usr/share/doc/asimov-system/`.",
+  "packages": [
+    {
+      "name": "LiveKit server",
+      "version": "1.13.3",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/livekit/livekit",
+      "copyright": "LiveKit, Inc.",
+      "note": "The video and audio server, `/usr/local/bin/livekit-server`: LiveKit's release binary, unmodified. It is one program built from LiveKit's source and the Go modules that source names; the release carries the one licence text shipped here.",
+      "files": [
+        "livekit-server/LICENSE"
+      ]
+    },
+    {
+      "name": "Mender client",
+      "version": "mender-update and mender-auth, from Northern.tech's package repository",
+      "license": "Apache-2.0",
+      "homepage": "https://mender.io",
+      "copyright": "Northern.tech AS",
+      "note": "The update client, unmodified.",
+      "files_at": "/usr/share/doc/mender-update/copyright"
+    },
+    {
+      "name": "Linux kernel",
+      "version": "as Raspberry Pi OS ships it (linux-image-rpi-2712)",
+      "license": "GPL-2.0-only",
+      "homepage": "https://github.com/raspberrypi/linux",
+      "copyright": "Linus Torvalds and others",
+      "note": "Unmodified.",
+      "license_exception": "The operating system kernel, a separate program from the robot's own software. Its source is offered under Source code below.",
+      "files_at": "/usr/share/doc/linux-image-rpi-2712/copyright"
+    },
+    {
+      "name": "Raspberry Pi firmware",
+      "version": "raspi-firmware, rpi-eeprom",
+      "license": "Broadcom and Raspberry Pi binary licences (redistribution allowed, no source)",
+      "homepage": "https://github.com/raspberrypi/firmware",
+      "copyright": "Broadcom Corporation, Raspberry Pi Ltd",
+      "note": "The boot firmware of the Raspberry Pi, unmodified.",
+      "files_at": "/usr/share/doc/raspi-firmware/copyright"
+    },
+    {
+      "name": "Debian and Raspberry Pi OS packages",
+      "version": "Debian 13 (trixie)",
+      "license": "Various; each package states its own",
+      "homepage": "https://www.raspberrypi.com/software/",
+      "note": "About 700 unmodified packages. Each one's licence and copyright notice is in `/usr/share/doc/<package>/copyright`; the full texts of the common licences are in `/usr/share/common-licenses/`.",
+      "files_at": "/usr/share/doc"
+    }
+  ],
+  "source_offer": {
+    "text": "Menlo Research provides the complete source code of the GPL and LGPL programs in this software, such as the Linux kernel, to anyone, free of charge, as a download, for at least three years after this version was last shipped. To get it, write to the contact below and name the software version.",
+    "contact": "opensource@menlo.ai",
+    "covers": [
+      "the Linux kernel as Raspberry Pi OS ships it",
+      "the GPL and LGPL packages of the Debian system",
+      "libgpiod, built into the `gpiod` Python package that Edge uses (LGPL-2.1-or-later)"
+    ]
+  }
+}

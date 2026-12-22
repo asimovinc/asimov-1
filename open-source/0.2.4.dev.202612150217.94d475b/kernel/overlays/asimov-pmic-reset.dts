@@ -1,0 +1,17 @@
+/dts-v1/;
+/plugin/;
+
+/* RK806 RST_FUN = 2: on any global reset, the PMIC pulls RESETB low for
+ * 5 ms — the deepest reset available in software; warm reboots behave like
+ * a cold power cycle. THE fix for the intermittent RK3588 warm-reboot hang
+ * (bench 2026-08-17: reboot hung ~50% without it; 10/10 clean with it —
+ * the SoC global reset wedges when CPUs were PSCI-parked first; the PMIC
+ * hard reset clears that state). Kernel: rockchip,reset-mode >= v6.17. */
+/ {
+    fragment@0 {
+        target-path = "/spi@feb20000/pmic@0";
+        __overlay__ {
+            rockchip,reset-mode = <2>;
+        };
+    };
+};

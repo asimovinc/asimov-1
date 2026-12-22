@@ -1,0 +1,2 @@
+part	name	version	licence	sdist
+edge	gpiod	2.5.0	LGPL-2.1-or-later	python/gpiod-2.5.0.tar.gz

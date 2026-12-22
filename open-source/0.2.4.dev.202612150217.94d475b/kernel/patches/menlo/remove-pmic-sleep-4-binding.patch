@@ -1,0 +1,34 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Jasshan Kumeresh <jasshank@gmail.com>
+Date: Sun, 28 Jun 2026 11:45:53 +0000
+Subject: arm64: dts: rockchip: rk3588: drop pmic_sleep4 from pmic_pins
+
+GPIO0 RK_PC2 is used as the SPI chip-select for the motor control board.
+Leaving it configured as a PMIC sleep pin caused the pin claim to conflict,
+preventing the sixth CAN controller from probing.
+
+Signed-off-by: Jasshan Kumeresh <jasshank@gmail.com>
+---
+ arch/arm64/boot/dts/rockchip/rk3588-base-pinctrl.dtsi | 2 --
+ 1 file changed, 2 deletions(-)
+
+diff --git a/arch/arm64/boot/dts/rockchip/rk3588-base-pinctrl.dtsi b/arch/arm64/boot/dts/rockchip/rk3588-base-pinctrl.dtsi
+index 6584d73660f6..2e18e69df7ed 100644
+--- a/arch/arm64/boot/dts/rockchip/rk3588-base-pinctrl.dtsi
++++ b/arch/arm64/boot/dts/rockchip/rk3588-base-pinctrl.dtsi
+@@ -2180,12 +2180,10 @@ pmic_pins: pmic-pins {
+ 				<0 RK_PA2 1 &pcfg_pull_none>,
+ 				/* pmic_sleep2 */
+ 				<0 RK_PA3 1 &pcfg_pull_none>,
+ 				/* pmic_sleep3 */
+ 				<0 RK_PC1 1 &pcfg_pull_none>,
+-				/* pmic_sleep4 */
+-				<0 RK_PC2 1 &pcfg_pull_none>,
+ 				/* pmic_sleep5 */
+ 				<0 RK_PC3 1 &pcfg_pull_none>,
+ 				/* pmic_sleep6 */
+ 				<0 RK_PD6 1 &pcfg_pull_none>;
+ 		};
+-- 
+Created with Armbian build tools https://github.com/armbian/build
+

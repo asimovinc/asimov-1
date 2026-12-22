@@ -1,0 +1,399 @@
+# kernel: the tree that was compiled, rebuilt by ./prepare-source.sh
+archive linux-7.1.8.tar.xz 1
+patch patches/generated/armbian-drivers.patch
+patch patches/armbian/HACK-Ignore-SError-to-enable-rk3399-PCIe-bus-enumera.patch
+patch patches/armbian/add-board-helios64.patch
+patch patches/armbian/board-firefly-rk3399-dts.patch
+patch patches/armbian/board-helios64-dts-fix-stability-issues.patch
+patch patches/armbian/board-helios64-remove-pcie-ep-gpios.patch
+patch patches/armbian/board-nanopc-t4-add-typec-dp.patch
+patch patches/armbian/board-nanopi-m4v2-dts-add-sound-card.patch
+patch patches/armbian/board-nanopi-m5-add-wifi-bt-and-misc.patch
+patch patches/armbian/board-nanopi-r2c-plus.patch
+patch patches/armbian/board-nanopi-r2s.patch
+patch patches/armbian/board-nanopi-r3s-fix-leds.patch
+patch patches/armbian/board-nanopi-r4s-pwmfan.patch
+patch patches/armbian/board-nanopi-zero2-enable-pcie.patch
+patch patches/armbian/board-odroidm1-add-nodes-for-i2c-pwm-uart-spi.patch
+patch patches/armbian/board-odroidm1-change-ethernet-TXD-timing-delay-value.patch
+patch patches/armbian/board-odroidm2-enable-hdmi-audio.patch
+patch patches/armbian/board-odroidm2-fix-for-ethernet.patch
+patch patches/armbian/board-odroidm2-fix-usbc-in-otg-mode.patch
+patch patches/armbian/board-odroidm2-support-for-vu8s-panel.patch
+patch patches/armbian/board-orangepi-r1-plus.patch
+patch patches/armbian/board-orangepi-rk3399-pcie.patch
+patch patches/armbian/board-orangepi3b-0001-add-uwe5622-wifi-bt-nodes.patch
+patch patches/armbian/board-orangepi3b-0002-specify-target-supply-for-sata2.patch
+patch patches/armbian/board-orangepi5-sata-supply.patch
+patch patches/armbian/board-pbp-add-dp-alt-mode.patch
+patch patches/armbian/board-radxa-e25-sdmmc0-fix.patch
+patch patches/armbian/board-radxa-e25-usb3-and-emmc-fix.patch
+patch patches/armbian/board-rgds-01-asoc-aw87391.patch
+patch patches/armbian/board-rgds-03-goodix-no-cfg-from-disk.patch
+patch patches/armbian/board-rgds-04-usb-otg-dual-role.patch
+patch patches/armbian/board-rk3328-roc-cc-dts-enable-dmc.patch
+patch patches/armbian/board-rk3328-roc-cc-dts-ram-profile.patch
+patch patches/armbian/board-rk3328-roc-pc-dts-ram-profile.patch
+patch patches/armbian/board-rk3328-roc-pc.patch
+patch patches/armbian/board-rock3a-0001-emmc-sfc.patch
+patch patches/armbian/board-rock3a-0002-usb3.patch
+patch patches/armbian/board-rock3a-0003-add-gpio-names.patch
+patch patches/armbian/board-rock5c-add-gpio-names.patch
+patch patches/armbian/board-rock64-mali-supply.patch
+patch patches/armbian/board-rockpi3-enable-dmc.patch
+patch patches/armbian/board-rockpi4-0003-arm64-dts-pcie.patch
+patch patches/armbian/board-rockpis-dts-fixes.patch
+patch patches/armbian/board-rockpro64-0001-Add-pcie-bus-scan-delay.patch
+patch patches/armbian/board-rockpro64-change-rx_delay-for-gmac.patch
+patch patches/armbian/board-rockpro64-fix-emmc.patch
+patch patches/armbian/board-rockpro64-fix-spi1-flash-speed.patch
+patch patches/armbian/board-rockpro64-work-led-heartbeat.patch
+patch patches/armbian/board-rocks0.patch
+patch patches/armbian/board-sakurapi-rk3308b-fix-vop-panel.patch
+patch patches/armbian/board-sakurapi-rk3308b-fix-wlan-broken.patch
+patch patches/armbian/board-sakurapi-rk3308b-spidev.patch
+patch patches/armbian/board-station-m2.patch
+patch patches/armbian/board-station-p2.patch
+patch patches/menlo/can-mcp251xfd-tef-no-new-object.patch
+patch patches/armbian/drv-spi-spidev-remove-warnings.patch
+patch patches/armbian/general-ASoC-codecs-es8328-allow-sharing-LRCK-for-microphone.patch
+patch patches/armbian/general-add-hdmi-mks-ips50-resolutions.patch
+patch patches/armbian/general-add-miniDP-dt-doc.patch
+patch patches/armbian/general-add-miniDP-virtual-extcon.patch
+patch patches/armbian/general-add-overlay-compilation-support.patch
+patch patches/armbian/general-add-overlay-configfs.patch
+patch patches/armbian/general-add-panel-simple-dsi.patch
+patch patches/armbian/general-add-pll-hdmi-timings.patch
+patch patches/armbian/general-add-xtx-spi-nor-chips.patch
+patch patches/armbian/general-auxdisplay-add-a-driver-for-Vinka-VK2C21-Segment-LCD.patch
+patch patches/armbian/general-cryptov1-trng.patch
+patch patches/armbian/general-disable-mtu-validation.patch
+patch patches/armbian/general-driver-tm16xx-led-driver.patch
+patch patches/armbian/general-drm-panel-add-yixian-yx0345-panel.patch
+patch patches/armbian/general-drm-rockchip-Set-dma-mask-to-64-bit.patch
+# patches/armbian/general-dw-hdmi-qp-error2info-logging-k7.patch: its 3 patches (mbox messages), applied one at a time as the framework does
+patch patches/split/armbian/general-dw-hdmi-qp-error2info-logging-k7.1-of-3.patch
+patch patches/split/armbian/general-dw-hdmi-qp-error2info-logging-k7.2-of-3.patch
+patch patches/split/armbian/general-dw-hdmi-qp-error2info-logging-k7.3-of-3.patch
+patch patches/armbian/general-fix-es8316-kernel-panic.patch
+patch patches/armbian/general-fix-mmc-signal-voltage-before-reboot.patch
+patch patches/armbian/general-hdmi-clock-fixes.patch
+patch patches/armbian/general-increase-spdif-dma-burst.patch
+patch patches/armbian/general-increasing_DMA_block_memory_allocation_to_2048.patch
+patch patches/armbian/general-pl330-01-fix-periodic-transfers.patch
+patch patches/armbian/general-pl330-02-add-support-for-interleaved-transfers.patch
+patch patches/armbian/general-pl330-04-bigger-mcode-buffer.patch
+patch patches/armbian/general-pl330-05-fix-unbalanced-power-down.patch
+patch patches/armbian/general-pl330-06-fix-buffer-underruns.patch
+patch patches/armbian/general-possibility-of-disabling-rk808-rtc.patch
+patch patches/armbian/general-rk3328-dtsi-trb-ent-quirk.patch
+patch patches/armbian/general-rk3588-i2s-mclk-output-gate-1-bindings.patch
+patch patches/armbian/general-rk3588-i2s-mclk-output-gate-2-allow-grf-type-sys.patch
+patch patches/armbian/general-rk3588-i2s-mclk-output-gate-3-grf-header.patch
+patch patches/armbian/general-rk3588-i2s-mclk-output-gate-4-gate-grf-clocks.patch
+patch patches/armbian/general-rk3588-i2s-mclk-output-gate-5-ignore-unused.patch
+patch patches/armbian/general-rk808-configurable-switch-voltage-steps.patch
+patch patches/armbian/general-rockchip-overlays.patch
+patch patches/armbian/general-rt5651-add-mclk.patch
+patch patches/armbian/general-st7796-driver.patch
+patch patches/armbian/general-v4l2-iep-driver.patch
+patch patches/armbian/general-workaround-broadcom-bt-serdev.patch
+patch patches/armbian/kernel-6.8-tools-cgroup-makefile.patch
+patch patches/armbian/media-0002-media-rkvdec-remove-vb2_is_busy-check-in-rkvdec_s_ct.patch
+patch patches/armbian/media-0003-rk3568-disable-hantro-h264.patch
+patch patches/armbian/media-0007-add-verisilicon-AV1-iommu-driver.patch
+patch patches/armbian/mmc-sdio-skip-cmd11-voltage-switch-when-already-1v8.patch
+patch patches/armbian/net-ethernet-realtek-add-r8169-LED-configuration-from-OF.patch
+patch patches/armbian/net-phy-realtek-add-rtl8211x-LED-configuration-from-OF.patch
+patch patches/armbian/net-usb-r8152-add-LED-configuration-from-OF.patch
+patch patches/armbian/orangepi5-ultra-hdmirx-dts-fix.patch
+patch patches/armbian/regulator-add-fan53200-driver.patch
+patch patches/menlo/remove-pmic-sleep-4-binding.patch
+patch patches/armbian/rk3308-0001-pinctrl-slew-mux.patch
+patch patches/armbian/rk3308-acodec-vendor-driver.patch
+patch patches/armbian/rk3308-add-gmac-alias.patch
+patch patches/armbian/rk3308-add-missing-i2s-controllers.patch
+patch patches/armbian/rk3308-add-tsadc-driver.patch
+patch patches/armbian/rk3308-dts-legacy-cryptov2.patch
+patch patches/armbian/rk3308-dts-thermal-zones.patch
+patch patches/armbian/rk3308-fix-10mbit-ethernet.patch
+patch patches/armbian/rk3308-fix-uart-dma.patch
+patch patches/armbian/rk3308-internal-rgb-lcdc.patch
+patch patches/armbian/rk3308-vop-output.patch
+patch patches/armbian/rk3328-add-dmc-driver.patch
+patch patches/armbian/rk3328-add-rga-node.patch
+patch patches/armbian/rk3328-dtsi-spdif.patch
+patch patches/armbian/rk3328-dtsi-usb3-reset-properties.patch
+patch patches/armbian/rk3328-inno-usb3phy-driver.patch
+patch patches/armbian/rk3328-roc-cc-add-missing-nodes.patch
+patch patches/armbian/rk3399-add-sclk-i2sout-src-clock.patch
+patch patches/armbian/rk3399-dmc-polling-rate.patch
+patch patches/armbian/rk3399-enable-dwc3-xhci-usb-trb-quirk.patch
+patch patches/armbian/rk3399-fix-pci-phy.patch
+patch patches/armbian/rk3399-fix-usb-phy.patch
+patch patches/armbian/rk3399-rp64-pcie-Reimplement-rockchip-PCIe-bus-scan-delay.patch
+patch patches/armbian/rk3399-sd-drive-level-8ma.patch
+patch patches/armbian/rk3399-sd-pwr-pinctrl.patch
+patch patches/armbian/rk3399-unlock-temperature.patch
+patch patches/armbian/rk3399-usbc-Revert-usb-typec-tcpm-unregister-existing-source-cap.patch
+patch patches/armbian/rk3399-usbc-notify-typec-dp-hpd-state-through-extcon.patch
+patch patches/armbian/rk3399-usbc-phy-phy-rockchip-inno-usb2-Decrease-delay-between-po.patch
+patch patches/armbian/rk3399-usbc-phy-rockchip-inno-usb2-More-robust-charger-detection.patch
+patch patches/armbian/rk3399-usbc-phy-rockchip-naneng-Add-fallback-for-old-DTs.patch
+patch patches/armbian/rk3399-usbc-usb-dwc3-Extend-reset-quirk-support-to-include-role-.patch
+patch patches/armbian/rk3399-usbc-usb-dwc3-Track-the-power-state-of-usb3_generic_phy.patch
+patch patches/armbian/rk3399-usbc-usb-typec-altmodes-displayport-Respect-DP_CAP_RECEPT.patch
+patch patches/armbian/rk3399-usbc-usb-typec-tcpm-Fix-PD-devices-capabilities-registrat.patch
+patch patches/armbian/rk3399-usbc-usb-typec-tcpm-Unregister-altmodes-before-registerin.patch
+patch patches/armbian/rk3399-usbc-usb-typec-typec-extcon-Add-typec-extcon-bridge-drive.patch
+patch patches/armbian/rk3528-02-arm64-dts-rockchip-Add-SFC-node-for-RK3528.patch
+patch patches/armbian/rk3528-10-phy-rockchip-inno-usb2-Add-support-for-RK3528.patch
+patch patches/armbian/rk3528-11-arm64-dts-rockchip-rk3528-Add-USB-controller-and-PHY-nodes.patch
+patch patches/armbian/rk3528-12-arm64-dts-rockchip-nanopi-zero2-Enable-USB.patch
+patch patches/armbian/rk3528-13-phy-rockchip-inno-usb2-fix-otg-timer-cleanup.patch
+patch patches/armbian/rk3528-14-arm64-dts-rockchip-nanopi-zero2-fix-ethernet-phy-reset.patch
+# patches/armbian/rk3528-net-dsa-realtek-fixes-for-radxa-e24c-switch-chip.patch: its 3 patches (mbox messages), applied one at a time as the framework does
+patch patches/split/armbian/rk3528-net-dsa-realtek-fixes-for-radxa-e24c-switch-chip.1-of-3.patch
+patch patches/split/armbian/rk3528-net-dsa-realtek-fixes-for-radxa-e24c-switch-chip.2-of-3.patch
+patch patches/split/armbian/rk3528-net-dsa-realtek-fixes-for-radxa-e24c-switch-chip.3-of-3.patch
+patch patches/armbian/rk356x-add-51.2MHz-PLL-rate-for-HDMI.patch
+patch patches/armbian/rk356x-add-rkvdec2-support.patch
+# patches/armbian/rk3588-0010-fix-clk-divisions-INLINE-REWORK.patch: its 2 patches (mbox messages), applied one at a time as the framework does
+patch patches/split/armbian/rk3588-0010-fix-clk-divisions-INLINE-REWORK.1-of-2.patch
+patch patches/split/armbian/rk3588-0010-fix-clk-divisions-INLINE-REWORK.2-of-2.patch
+patch patches/armbian/rk3588-0025-add-missing-op-nodes.patch
+patch patches/armbian/rk3588-1010-arm64-dts-rock-5b-Slow-down-emmc-to-hs200.patch
+patch patches/armbian/rk3588-1040-board-khadas-edge2-add-nodes.patch
+# patches/armbian/rk3588-1041-board-khadas-edge2-mcu.patch: its 6 patches (mbox messages), applied one at a time as the framework does
+patch patches/split/armbian/rk3588-1041-board-khadas-edge2-mcu.1-of-6.patch
+patch patches/split/armbian/rk3588-1041-board-khadas-edge2-mcu.2-of-6.patch
+patch patches/split/armbian/rk3588-1041-board-khadas-edge2-mcu.3-of-6.patch
+patch patches/split/armbian/rk3588-1041-board-khadas-edge2-mcu.4-of-6.patch
+patch patches/split/armbian/rk3588-1041-board-khadas-edge2-mcu.5-of-6.patch
+patch patches/split/armbian/rk3588-1041-board-khadas-edge2-mcu.6-of-6.patch
+patch patches/armbian/rk3588-1051-board-nanopc-t6-fan-support.patch
+patch patches/armbian/rk3588-1052-board-nanopc-t6-fix-usb3-a.patch
+patch patches/armbian/rk3588-1063-arm64-dts-rockchip-Enable-automatic-fan-control-on-t.patch
+patch patches/armbian/rk3588-1064-arm64-dts-rockchip-Add-missing-hym8563-clock-frequen.patch
+patch patches/armbian/rk3588-1072-arm64-dts-rockchip-add-AP6275P-wifi-to-Orange-Pi-5B.patch
+patch patches/armbian/rk3588-1210-arm64-dts-rockchip-Enable-HDMI1-and-audio-for-HDMI0and1.patch
+patch patches/armbian/rk3588-1211-arm64-dts-rk3588s-roc-pc-Enable-HDMI-audio.patch
+patch patches/armbian/rk3588-1212-arm64-dts-Automatic-fan-speed-and-USB-3.0-Type-A-por.patch
+patch patches/armbian/rk3588-1213-arm64-dts-rk3588s-roc-pc-Enable-USB-type-C-port.patch
+# patches/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.patch: its 7 patches (mbox messages), applied one at a time as the framework does
+patch patches/split/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.1-of-7.patch
+patch patches/split/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.2-of-7.patch
+patch patches/split/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.3-of-7.patch
+patch patches/split/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.4-of-7.patch
+patch patches/split/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.5-of-7.patch
+patch patches/split/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.6-of-7.patch
+patch patches/split/armbian/rk3588-1220-arm64-dts-rockchip-describe-pcie-ethernets-on-many-boards.7-of-7.patch
+patch patches/armbian/rk3588-1221-arm64-fix-typec-for-orangepi-5-5b.patch
+patch patches/armbian/rk3588-1230-can-rockchip-add-rk3588-can-support.patch
+patch patches/armbian/rk3588-rock-5b-plus-add-gpio-line-names.patch
+patch patches/menlo/rk3588s-radxa-cm5-io-can-spi-pio.patch
+# patches/armbian/rk35xx-montjoie-crypto-v2-rk35xx.patch: its 5 patches (mbox messages), applied one at a time as the framework does
+patch patches/split/armbian/rk35xx-montjoie-crypto-v2-rk35xx.1-of-5.patch
+patch patches/split/armbian/rk35xx-montjoie-crypto-v2-rk35xx.2-of-5.patch
+patch patches/split/armbian/rk35xx-montjoie-crypto-v2-rk35xx.3-of-5.patch
+patch patches/split/armbian/rk35xx-montjoie-crypto-v2-rk35xx.4-of-5.patch
+patch patches/split/armbian/rk35xx-montjoie-crypto-v2-rk35xx.5-of-5.patch
+# patches/armbian/rk35xx-panthor-1GHz.patch: its 11 patches (mbox messages), applied one at a time as the framework does
+patch patches/split/armbian/rk35xx-panthor-1GHz.1-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.2-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.3-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.4-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.5-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.6-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.7-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.8-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.9-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.10-of-11.patch
+patch patches/split/armbian/rk35xx-panthor-1GHz.11-of-11.patch
+patch patches/armbian/temporary-workaround-dma-reset.patch
+patch patches/armbian/wifi-4003-add-bcm43342-chip.patch
+copy patches/armbian/overlay/Makefile arch/arm64/boot/dts/rockchip/overlay/Makefile
+copy patches/armbian/overlay/README.rockchip-overlays arch/arm64/boot/dts/rockchip/overlay/README.rockchip-overlays
+copy patches/armbian/overlay/hinlink-h88k-240x135-lcd.dtso arch/arm64/boot/dts/rockchip/overlay/hinlink-h88k-240x135-lcd.dtso
+copy patches/armbian/overlay/rk3308-b@1.3ghz.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-b@1.3ghz.dtso
+copy patches/armbian/overlay/rk3308-bs.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-bs.dtso
+copy patches/armbian/overlay/rk3308-bs@1.3ghz.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-bs@1.3ghz.dtso
+copy patches/armbian/overlay/rk3308-otg-host.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-otg-host.dtso
+copy patches/armbian/overlay/rk3308-pcm5102a.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-pcm5102a.dtso
+copy patches/armbian/overlay/rk3308-s0-ext-antenna.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-s0-ext-antenna.dtso
+copy patches/armbian/overlay/rk3308-uart1.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-uart1.dtso
+copy patches/armbian/overlay/rk3308-uart2.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-uart2.dtso
+copy patches/armbian/overlay/rk3308-uart3.dtso arch/arm64/boot/dts/rockchip/overlay/rk3308-uart3.dtso
+copy patches/armbian/overlay/rk35xx-radxa-zero-3w-ext-ant.dtso arch/arm64/boot/dts/rockchip/overlay/rk35xx-radxa-zero-3w-ext-ant.dtso
+copy patches/armbian/overlay/rockchip-dusun-010r-rp3328b.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-dusun-010r-rp3328b.dtso
+copy patches/armbian/overlay/rockchip-fixup.scr-cmd arch/arm64/boot/dts/rockchip/overlay/rockchip-fixup.scr-cmd
+copy patches/armbian/overlay/rockchip-rk3318-box-cpu-hs.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-cpu-hs.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-emmc-ddr.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-emmc-ddr.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-emmc-hs200.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-emmc-hs200.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-led-conf1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-led-conf1.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-led-conf2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-led-conf2.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-led-conf3.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-led-conf3.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-led-conf4.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-led-conf4.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-led-conf5.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-led-conf5.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-led-conf6.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-led-conf6.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-led-conf7.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-led-conf7.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-wlan-ap6330.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-wlan-ap6330.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-wlan-ap6334.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-wlan-ap6334.dtso
+copy patches/armbian/overlay/rockchip-rk3318-box-wlan-ext.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3318-box-wlan-ext.dtso
+copy patches/armbian/overlay/rockchip-rk3328-i2c0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-i2c0.dtso
+copy patches/armbian/overlay/rockchip-rk3328-i2s1-pcm5102.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-i2s1-pcm5102.dtso
+copy patches/armbian/overlay/rockchip-rk3328-mksklipad50-enable-rtc-end1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-mksklipad50-enable-rtc-end1.dtso
+copy patches/armbian/overlay/rockchip-rk3328-mksklipad50-enable-v4l2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-mksklipad50-enable-v4l2.dtso
+copy patches/armbian/overlay/rockchip-rk3328-mkspi-disable-lcd-spi.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-mkspi-disable-lcd-spi.dtso
+copy patches/armbian/overlay/rockchip-rk3328-opp-1.4ghz.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-opp-1.4ghz.dtso
+copy patches/armbian/overlay/rockchip-rk3328-opp-1.5ghz.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-opp-1.5ghz.dtso
+copy patches/armbian/overlay/rockchip-rk3328-spi-spidev.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-spi-spidev.dtso
+copy patches/armbian/overlay/rockchip-rk3328-uart1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3328-uart1.dtso
+copy patches/armbian/overlay/rockchip-rk3399-dwc3-0-host.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-dwc3-0-host.dtso
+copy patches/armbian/overlay/rockchip-rk3399-i2c7.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-i2c7.dtso
+copy patches/armbian/overlay/rockchip-rk3399-i2c8.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-i2c8.dtso
+copy patches/armbian/overlay/rockchip-rk3399-opp-2ghz.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-opp-2ghz.dtso
+copy patches/armbian/overlay/rockchip-rk3399-pcie-gen2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-pcie-gen2.dtso
+copy patches/armbian/overlay/rockchip-rk3399-spi-jedec-nor.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-spi-jedec-nor.dtso
+copy patches/armbian/overlay/rockchip-rk3399-spi-spidev.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-spi-spidev.dtso
+copy patches/armbian/overlay/rockchip-rk3399-uart4.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-uart4.dtso
+copy patches/armbian/overlay/rockchip-rk3399-w1-gpio.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3399-w1-gpio.dtso
+copy patches/armbian/overlay/rockchip-rk3566-i2c2-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-i2c2-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3566-i2c3-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-i2c3-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3566-i2c4-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-i2c4-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3566-pwm11-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-pwm11-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3566-pwm15-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-pwm15-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3566-pwm7.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-pwm7.dtso
+copy patches/armbian/overlay/rockchip-rk3566-sata2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-sata2.dtso
+copy patches/armbian/overlay/rockchip-rk3566-spi3-m0-cs0-spidev.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-spi3-m0-cs0-spidev.dtso
+copy patches/armbian/overlay/rockchip-rk3566-uart3-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-uart3-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3566-uart7-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-uart7-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3566-uart9-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3566-uart9-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-i2c0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-i2c0.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-i2c1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-i2c1.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-pwm1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-pwm1.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-pwm2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-pwm2.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-pwm9.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-pwm9.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-spi-spidev.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-spi-spidev.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-uart0-rts_cts.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-uart0-rts_cts.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-uart0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-uart0.dtso
+copy patches/armbian/overlay/rockchip-rk3568-hk-uart1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-hk-uart1.dtso
+copy patches/armbian/overlay/rockchip-rk3568-nanopi-r5c-leds.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-nanopi-r5c-leds.dtso
+copy patches/armbian/overlay/rockchip-rk3568-nanopi-r5s-leds.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-nanopi-r5s-leds.dtso
+copy patches/armbian/overlay/rockchip-rk3568-rock-3a-disable-uart2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3568-rock-3a-disable-uart2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-can0-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-can0-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-can0-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-can0-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-can1-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-can1-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-can1-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-can1-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-can2-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-can2-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-can2-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-can2-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-fanctrl.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-fanctrl.dtso
+copy patches/armbian/overlay/rockchip-rk3588-hdmirx.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-hdmirx.dtso
+copy patches/armbian/overlay/rockchip-rk3588-i2c8-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-i2c8-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-nanopc-t6-mmc-frequency.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-nanopc-t6-mmc-frequency.dtso
+copy patches/armbian/overlay/rockchip-rk3588-nanopi-m6-display-dsi1-yx35.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-nanopi-m6-display-dsi1-yx35.dtso
+copy patches/armbian/overlay/rockchip-rk3588-nanopi-m6-spi-nor-flash.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-nanopi-m6-spi-nor-flash.dtso
+copy patches/armbian/overlay/rockchip-rk3588-odroidm2-display-vu8s.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-odroidm2-display-vu8s.dtso
+copy patches/armbian/overlay/rockchip-rk3588-odroidm2-weather-board-zero.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-odroidm2-weather-board-zero.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm0-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm0-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm0-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm0-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm0-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm0-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm1-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm1-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm1-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm1-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm1-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm1-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm10-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm10-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm11-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm11-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm11-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm11-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm12-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm12-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm13-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm13-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm13-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm13-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm14-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm14-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm14-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm14-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm14-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm14-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm15-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm15-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm15-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm15-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm15-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm15-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm15-m3.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm15-m3.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm2-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm2-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm3-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm3-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm3-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm3-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm3-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm3-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm3-m3.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm3-m3.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm5-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm5-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm6-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm6-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm6-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm6-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm7-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm7-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm7-m3.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm7-m3.dtso
+copy patches/armbian/overlay/rockchip-rk3588-pwm8-m0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-pwm8-m0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-rkvenc-overlay.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-rkvenc-overlay.dtso
+copy patches/armbian/overlay/rockchip-rk3588-rock-5-itx-pwm-fan.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-rock-5-itx-pwm-fan.dtso
+copy patches/armbian/overlay/rockchip-rk3588-sata0.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-sata0.dtso
+copy patches/armbian/overlay/rockchip-rk3588-sata1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-sata1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-sata2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-sata2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-uart1-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-uart1-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-uart3-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-uart3-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-uart4-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-uart4-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-uart6-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-uart6-m1.dtso
+copy patches/armbian/overlay/rockchip-rk3588-uart7-m2.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-uart7-m2.dtso
+copy patches/armbian/overlay/rockchip-rk3588-uart8-m1.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rk3588-uart8-m1.dtso
+copy patches/armbian/overlay/rockchip-rockpi4cplus-usb-host.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rockpi4cplus-usb-host.dtso
+copy patches/armbian/overlay/rockchip-rockpro64-lcd.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-rockpro64-lcd.dtso
+copy patches/armbian/overlay/rockchip-sakurapi-rk3308b-pcm5102a.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-sakurapi-rk3308b-pcm5102a.dtso
+copy patches/armbian/overlay/rockchip-sakurapi-rk3308b-ws2812.dtso arch/arm64/boot/dts/rockchip/overlay/rockchip-sakurapi-rk3308b-ws2812.dtso
+copy patches/armbian/dt/rk3308-luckfox-nova.dts arch/arm64/boot/dts/rockchip/rk3308-luckfox-nova.dts
+copy patches/armbian/dt/rk3308-sakurapi-rk3308b.dts arch/arm64/boot/dts/rockchip/rk3308-sakurapi-rk3308b.dts
+copy patches/armbian/dt/rk3318-box.dts arch/arm64/boot/dts/rockchip/rk3318-box.dts
+copy patches/armbian/dt/rk3328-dusun-dsom-010r.dts arch/arm64/boot/dts/rockchip/rk3328-dusun-dsom-010r.dts
+copy patches/armbian/dt/rk3328-heltec.dts arch/arm64/boot/dts/rockchip/rk3328-heltec.dts
+copy patches/armbian/dt/rk3328-mksklipad50.dts arch/arm64/boot/dts/rockchip/rk3328-mksklipad50.dts
+copy patches/armbian/dt/rk3328-mkspi.dts arch/arm64/boot/dts/rockchip/rk3328-mkspi.dts
+copy patches/armbian/dt/rk3328-nanopi-neo3-rev02.dts arch/arm64/boot/dts/rockchip/rk3328-nanopi-neo3-rev02.dts
+copy patches/armbian/dt/rk3328-nanopi-r2-rev00.dts arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2-rev00.dts
+copy patches/armbian/dt/rk3328-nanopi-r2-rev06.dts arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2-rev06.dts
+copy patches/armbian/dt/rk3328-nanopi-r2-rev20.dts arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2-rev20.dts
+copy patches/armbian/dt/rk3328-nanopi-r2s-plus-rev00.dts arch/arm64/boot/dts/rockchip/rk3328-nanopi-r2s-plus-rev00.dts
+copy patches/armbian/dt/rk3328-qidi-x6.dts arch/arm64/boot/dts/rockchip/rk3328-qidi-x6.dts
+copy patches/armbian/dt/rk3328-z28pro.dts arch/arm64/boot/dts/rockchip/rk3328-z28pro.dts
+copy patches/armbian/dt/rk3399-am40.dts arch/arm64/boot/dts/rockchip/rk3399-am40.dts
+copy patches/armbian/dt/rk3399-emb-3531.dts arch/arm64/boot/dts/rockchip/rk3399-emb-3531.dts
+copy patches/armbian/dt/rk3399-fine3399.dts arch/arm64/boot/dts/rockchip/rk3399-fine3399.dts
+copy patches/armbian/dt/rk3399-nanopi-m4v2.dts arch/arm64/boot/dts/rockchip/rk3399-nanopi-m4v2.dts
+copy patches/armbian/dt/rk3399-nanopi-r4se.dts arch/arm64/boot/dts/rockchip/rk3399-nanopi-r4se.dts
+copy patches/armbian/dt/rk3399-orangepi-4-lts.dts arch/arm64/boot/dts/rockchip/rk3399-orangepi-4-lts.dts
+copy patches/armbian/dt/rk3399-orangepi-4.dts arch/arm64/boot/dts/rockchip/rk3399-orangepi-4.dts
+copy patches/armbian/dt/rk3399-rock-pi-4.dts arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4.dts
+copy patches/armbian/dt/rk3399-tinker-2.dts arch/arm64/boot/dts/rockchip/rk3399-tinker-2.dts
+copy patches/armbian/dt/rk3399-xiaobao-nas.dts arch/arm64/boot/dts/rockchip/rk3399-xiaobao-nas.dts
+copy patches/armbian/dt/rk3528-radxa-e24c-spi.dts arch/arm64/boot/dts/rockchip/rk3528-radxa-e24c-spi.dts
+copy patches/armbian/dt/rk3528-radxa-e24c.dts arch/arm64/boot/dts/rockchip/rk3528-radxa-e24c.dts
+copy patches/armbian/dt/rk3566-h96-tvbox.dts arch/arm64/boot/dts/rockchip/rk3566-h96-tvbox.dts
+copy patches/armbian/dt/rk3566-jp-tvbox.dts arch/arm64/boot/dts/rockchip/rk3566-jp-tvbox.dts
+copy patches/armbian/dt/rk3566-lckfb-tspi.dts arch/arm64/boot/dts/rockchip/rk3566-lckfb-tspi.dts
+copy patches/armbian/dt/rk3566-nanopi-r3s-lts.dts arch/arm64/boot/dts/rockchip/rk3566-nanopi-r3s-lts.dts
+copy patches/armbian/dt/rk3566-panther-x2.dts arch/arm64/boot/dts/rockchip/rk3566-panther-x2.dts
+copy patches/armbian/dt/rk3568-easepi-a2.dts arch/arm64/boot/dts/rockchip/rk3568-easepi-a2.dts
+copy patches/armbian/dt/rk3568-graperain-g3568-v2.dts arch/arm64/boot/dts/rockchip/rk3568-graperain-g3568-v2.dts
+copy patches/armbian/dt/rk3568-hinlink-h66k.dts arch/arm64/boot/dts/rockchip/rk3568-hinlink-h66k.dts
+copy patches/armbian/dt/rk3568-hinlink-h68k.dts arch/arm64/boot/dts/rockchip/rk3568-hinlink-h68k.dts
+copy patches/armbian/dt/rk3568-hinlink-hnas.dts arch/arm64/boot/dts/rockchip/rk3568-hinlink-hnas.dts
+copy patches/armbian/dt/rk3568-mixtile-edge2.dts arch/arm64/boot/dts/rockchip/rk3568-mixtile-edge2.dts
+copy patches/armbian/dt/rk3568-yy3568.dts arch/arm64/boot/dts/rockchip/rk3568-yy3568.dts
+copy patches/armbian/dt/rk3576-bananapi-m5-pro.dts arch/arm64/boot/dts/rockchip/rk3576-bananapi-m5-pro.dts
+copy patches/armbian/dt/rk3576-nanopi-r76s.dts arch/arm64/boot/dts/rockchip/rk3576-nanopi-r76s.dts
+copy patches/armbian/dt/rk3588-bananapi-m7.dts arch/arm64/boot/dts/rockchip/rk3588-bananapi-m7.dts
+copy patches/armbian/dt/rk3588-blueberry-edge-v12-linux.dts arch/arm64/boot/dts/rockchip/rk3588-blueberry-edge-v12-linux.dts
+copy patches/armbian/dt/rk3588-blueberry-r58-4x4.dts arch/arm64/boot/dts/rockchip/rk3588-blueberry-r58-4x4.dts
+copy patches/armbian/dt/rk3588-cyber-aib.dts arch/arm64/boot/dts/rockchip/rk3588-cyber-aib.dts
+copy patches/armbian/dt/rk3588-easepi-r2.dts arch/arm64/boot/dts/rockchip/rk3588-easepi-r2.dts
+copy patches/armbian/dt/rk3588-hinlink-h88k.dts arch/arm64/boot/dts/rockchip/rk3588-hinlink-h88k.dts
+copy patches/armbian/dt/rk3588-lubancat-5io.dts arch/arm64/boot/dts/rockchip/rk3588-lubancat-5io.dts
+copy patches/armbian/dt/rk3588-mekotronics-r58x-pro.dts arch/arm64/boot/dts/rockchip/rk3588-mekotronics-r58x-pro.dts
+copy patches/armbian/dt/rk3588-mixtile-blade3.dts arch/arm64/boot/dts/rockchip/rk3588-mixtile-blade3.dts
+copy patches/armbian/dt/rk3588-mixtile-core3588e.dts arch/arm64/boot/dts/rockchip/rk3588-mixtile-core3588e.dts
+copy patches/armbian/dt/rk3588-nanopc-t6-lts-plus.dts arch/arm64/boot/dts/rockchip/rk3588-nanopc-t6-lts-plus.dts
+copy patches/armbian/dt/rk3588-youyeetoo-yy3588.dts arch/arm64/boot/dts/rockchip/rk3588-youyeetoo-yy3588.dts
+copy patches/armbian/dt/rk3588s-nanopi-m6.dts arch/arm64/boot/dts/rockchip/rk3588s-nanopi-m6.dts
+copy patches/armbian/dt/rk3588s-orangepi-5-pro.dts arch/arm64/boot/dts/rockchip/rk3588s-orangepi-5-pro.dts
+copy patches/armbian/dt/rk3588s-youyeetoo-r1.dts arch/arm64/boot/dts/rockchip/rk3588s-youyeetoo-r1.dts
+patch patches/generated/armbian-dt-makefile.patch
+tree 112688876fe780a6db4228470da80a415abc0bf9

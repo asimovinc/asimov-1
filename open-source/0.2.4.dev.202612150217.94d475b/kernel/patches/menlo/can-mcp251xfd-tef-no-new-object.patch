@@ -1,0 +1,138 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: James Lim <jameslim@menlo.ai>
+Date: Thu, 12 Nov 2026 20:40:00 +0800
+Subject: can: mcp251xfd: tef: don't shut down the chip if no new TEF object is
+ found
+
+The TEF interrupt handler computes the number of new TEF objects from the
+TX-FIFO's tail index (FIFOCI in the FIFOSTA register) and the driver's TEF
+tail. If the TEF interrupt is pending but that computation gives 0,
+mcp251xfd_handle_tefif() calls mcp251xfd_tef_obj_read() with a length of
+0. regmap_bulk_read() rejects a val_count of 0 with -EINVAL before any
+SPI transfer, so the IRQ handler fails:
+
+| mcp251xfd spi0.1 can_left_leg: IRQ handler mcp251xfd_handle_tefif() returned -22.
+| mcp251xfd spi0.1 can_left_leg: IRQ handler returned -22 (intf=0x3f1a0016).
+
+and disables the chip's interrupts. The interface stays UP and
+ERROR-ACTIVE, but no frame is sent or received any more, every send
+fails with ENOBUFS until the interface is restarted.
+
+mcp2518fd erratum DS80000789E 6. documents that the FIFOCI bits of an RX
+FIFO's FIFOSTA register may read corrupted if a certain timing is met
+with regards to a frame on the CAN bus, that the CRC matches the false
+data, and that a subsequent read returns the correct value. The erratum
+names RX FIFOs only; since the 2024 rework of this workaround the driver
+treats the TX-FIFO's tail index as affected too. Here the same happens
+on the TX-FIFO's FIFOSTA (CRC-checked register reads, so the false value
+passed the CRC). Captured on a RK3588 with the
+TX-FIFO's FIFOSTA read twice, 81 us apart, 6 of 8 TX objects in use and
+the driver's TEF tail at 6:
+
+| 1st read: 0x00000603 (FIFOCI = 6, not empty)  -> len = 0
+| 2nd read: 0x00000407 (FIFOCI = 4, empty)      -> len = 6
+
+A CAN frame takes about 120 us here, so FIFOCI was changing from 3 to 4
+during the 1st read. The value read, 6, mixes old and new bits and
+equals the TEF tail. The TEF was not empty and the object at the TEF
+tail carried the expected sequence number.
+
+The RX path already copes with "interrupt pending, but 0 new objects":
+its read loop doesn't run and the handler returns 0.
+
+Do the same in the TEF path: if no new TEF object is found, return 0
+instead of reading 0 objects. The TEF interrupt is level triggered and
+not ACKed by the handler, so with an unhandled TEF object it is still
+pending and the main IRQ handler loop reads the FIFOSTA register again.
+Count the event in tx_fifo_errors, as for the other effect of this
+erratum.
+
+To not loop forever on a real inconsistency between the chip and the
+driver, fail after MCP251XFD_TEF_LEN0_MAX consecutive attempts, as
+before, but with a message that names the problem.
+
+Link: https://github.com/raspberrypi/linux/issues/6644
+Signed-off-by: James Lim <jameslim@menlo.ai>
+---
+ drivers/net/can/spi/mcp251xfd/mcp251xfd.h
+ drivers/net/can/spi/mcp251xfd/mcp251xfd-ring.c
+ drivers/net/can/spi/mcp251xfd/mcp251xfd-tef.c
+ 3 files changed, 37 insertions(+), 0 deletions(-)
+
+diff --git a/drivers/net/can/spi/mcp251xfd/mcp251xfd.h b/drivers/net/can/spi/mcp251xfd/mcp251xfd.h
+--- a/drivers/net/can/spi/mcp251xfd/mcp251xfd.h
++++ b/drivers/net/can/spi/mcp251xfd/mcp251xfd.h
+@@ -418,6 +418,7 @@
+ 
+ #define MCP251XFD_TX_OBJ_NUM_MIN 2U
+ #define MCP251XFD_TX_OBJ_NUM_MAX 16U
++#define MCP251XFD_TEF_LEN0_MAX 16U
+ #define MCP251XFD_TX_OBJ_NUM_CAN_DEFAULT 8U
+ #define MCP251XFD_TX_OBJ_NUM_CANFD_DEFAULT 4U
+ #define MCP251XFD_TX_FIFO_DEPTH_MIN 2U
+@@ -528,6 +529,7 @@
+ struct mcp251xfd_tef_ring {
+ 	unsigned int head;
+ 	unsigned int tail;
++	unsigned int len0_cnt;
+ 
+ 	/* u8 obj_num equals tx_ring->obj_num */
+ 	/* u8 obj_size equals sizeof(struct mcp251xfd_hw_tef_obj) */
+diff --git a/drivers/net/can/spi/mcp251xfd/mcp251xfd-ring.c b/drivers/net/can/spi/mcp251xfd/mcp251xfd-ring.c
+--- a/drivers/net/can/spi/mcp251xfd/mcp251xfd-ring.c
++++ b/drivers/net/can/spi/mcp251xfd/mcp251xfd-ring.c
+@@ -77,6 +77,7 @@
+ 	tef_ring = priv->tef;
+ 	tef_ring->head = 0;
+ 	tef_ring->tail = 0;
++	tef_ring->len0_cnt = 0;
+ 
+ 	/* TEF- and TX-FIFO have same number of objects */
+ 	*base = mcp251xfd_get_tef_obj_addr(priv->tx->obj_num);
+diff --git a/drivers/net/can/spi/mcp251xfd/mcp251xfd-tef.c b/drivers/net/can/spi/mcp251xfd/mcp251xfd-tef.c
+--- a/drivers/net/can/spi/mcp251xfd/mcp251xfd-tef.c
++++ b/drivers/net/can/spi/mcp251xfd/mcp251xfd-tef.c
+@@ -221,6 +221,40 @@
+ 	if (err)
+ 		return err;
+ 
++	/* The TEF interrupt is pending, but according to the TX-FIFO's
++	 * tail index (FIFOCI) there is no new TEF object.
++	 *
++	 * mcp2518fd erratum DS80000789E 6. documents corrupted FIFOCI
++	 * reads for RX FIFOs (a subsequent read returns the correct
++	 * value); the TX-FIFO's tail index is affected the same way
++	 * (see mcp251xfd_get_tef_len()).
++	 *
++	 * Don't read 0 TEF objects from the chip, regmap_bulk_read()
++	 * fails with -EINVAL for a length of 0 and the IRQ handler
++	 * would shut down the chip's interrupts. The TEF interrupt is
++	 * level triggered, it's still pending if there is an unhandled
++	 * TEF object: Leave here, the main IRQ handler loop reads the
++	 * FIFOSTA register again.
++	 *
++	 * Bail out if this happens too often in a row to avoid
++	 * looping forever on a real inconsistency.
++	 */
++	if (!len) {
++		struct mcp251xfd_tef_ring *ring = priv->tef;
++
++		priv->ndev->stats.tx_fifo_errors++;
++
++		if (++ring->len0_cnt > MCP251XFD_TEF_LEN0_MAX) {
++			netdev_err(priv->ndev,
++				   "TEF interrupt pending, but no TEF object found (%u times in a row).\n",
++				   ring->len0_cnt);
++			return -EIO;
++		}
++
++		return 0;
++	}
++	priv->tef->len0_cnt = 0;
++
+ 	tef_tail = mcp251xfd_get_tef_tail(priv);
+ 	l = mcp251xfd_get_tef_linear_len(priv, len);
+ 	err = mcp251xfd_tef_obj_read(priv, hw_tef_obj, tef_tail, l);
+-- 
+2.43.0
+

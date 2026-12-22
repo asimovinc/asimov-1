@@ -1,0 +1,26 @@
+/dts-v1/;
+/plugin/;
+
+/* Route Linux reboot through the RK3588 CRU first global reset
+ * (GLB_SRST_FST = 0xfdb9) instead of PSCI SYSTEM_RESET: the Rockchip BL31
+ * blob's PSCI reset is a partial reset with a bench-measured ~50% hang rate
+ * on warm reboot. syscon-reboot at priority 200 beats PSCI (129).
+ * Works with asimov-pmic-reset, which makes this reset PMIC-hard. */
+/ {
+    fragment@0 {
+        target-path = "/";
+        __overlay__ {
+            cru_syscon: syscon@fd7c0000 {
+                compatible = "syscon";
+                reg = <0x0 0xfd7c0000 0x0 0x1000>;
+            };
+            reboot-cru {
+                compatible = "syscon-reboot";
+                regmap = <&cru_syscon>;
+                offset = <0xc08>;
+                value = <0xfdb9>;
+                priority = <200>;
+            };
+        };
+    };
+};

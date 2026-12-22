@@ -1,0 +1,80 @@
+{
+  "schema": "asimov-third-party-v1",
+  "component": "rpu-image",
+  "title": "RPU operating system",
+  "intro": "The RPU (the Radxa CM5 controller board) runs a Debian 13 system built with the Armbian build framework. This lists the parts of that system that Menlo Research builds, changes or adds; every other package keeps its own notice where Debian puts it, in `/usr/share/doc/<package>/copyright` on the RPU. The firmware's own notices are in `/usr/share/doc/asimov-firmware/`.",
+  "packages": [
+    {
+      "name": "Linux kernel",
+      "version": "7.1.8 (Armbian edge, rockchip64)",
+      "license": "GPL-2.0-only",
+      "homepage": "https://www.kernel.org",
+      "copyright": "Linus Torvalds and others",
+      "modified": "built with a real-time (PREEMPT_RT) configuration and three patches (`can-mcp251xfd-tef-no-new-object`, `remove-pmic-sleep-4-binding`, `rk3588s-radxa-cm5-io-can-spi-pio`), with three device-tree overlays added (`mcb-io`, `asimov-reset`, `asimov-pmic-reset`).",
+      "license_exception": "The operating system kernel, a separate program from the robot's own software. Its source, with the changes, is offered under Source code below.",
+      "files_at": "/usr/share/doc/linux-image-edge-rockchip64/copyright"
+    },
+    {
+      "name": "U-Boot",
+      "version": "Radxa fork, branch next-dev-v2024.10",
+      "license": "GPL-2.0-or-later",
+      "homepage": "https://github.com/radxa/u-boot",
+      "copyright": "Wolfgang Denk and others",
+      "modified": "one patch (`asimov-persistent-env-defines`), so that the boot environment the A/B update uses is kept on the eMMC.",
+      "license_exception": "The boot loader, a separate program from the robot's own software. Its source, with the change, is offered under Source code below.",
+      "files_at": "/usr/share/common-licenses/GPL-2"
+    },
+    {
+      "name": "Rockchip boot firmware",
+      "version": "as built into U-Boot's `u-boot.itb` by Armbian",
+      "license": "Rockchip binary licence (redistribution allowed, no source)",
+      "homepage": "https://github.com/rockchip-linux/rkbin",
+      "copyright": "2017-2023 Rockchip Electronics Co., Ltd.",
+      "note": "The memory-initialisation code and the ARM Trusted Firmware (BL31) image for the RK3588S, shipped by Rockchip as binaries.",
+      "files": [
+        "rockchip-rkbin/LICENSE"
+      ]
+    },
+    {
+      "name": "Device firmware files",
+      "version": "armbian-firmware",
+      "license": "Various redistributable firmware licences",
+      "homepage": "https://github.com/armbian/firmware",
+      "note": "Binary firmware for peripheral chips, under `/lib/firmware`. Each vendor's licence is in the directory named here.",
+      "files_at": "/lib/firmware/LICENSES"
+    },
+    {
+      "name": "RAUC",
+      "version": "1.15.2",
+      "license": "LGPL-2.1-or-later",
+      "homepage": "https://rauc.io",
+      "note": "The A/B update client, unmodified, from Debian.",
+      "files_at": "/usr/share/doc/rauc/copyright"
+    },
+    {
+      "name": "libnl",
+      "version": "3.12",
+      "license": "LGPL-2.1-only",
+      "homepage": "https://github.com/thom311/libnl",
+      "note": "Used by RAUC, unmodified, from Debian.",
+      "files_at": "/usr/share/doc/libnl-3-200/copyright"
+    },
+    {
+      "name": "Debian packages",
+      "version": "Debian 13 (trixie), built by Armbian",
+      "license": "Various; each package states its own",
+      "homepage": "https://www.debian.org",
+      "note": "About 290 unmodified packages. Each one's licence and copyright notice is in `/usr/share/doc/<package>/copyright`; the full texts of the common licences are in `/usr/share/common-licenses/`.",
+      "files_at": "/usr/share/doc"
+    }
+  ],
+  "source_offer": {
+    "text": "Menlo Research provides the complete source code of the GPL and LGPL programs in this software, such as the Linux kernel, to anyone, free of charge, as a download, for at least three years after this version was last shipped. To get it, write to the contact below and name the software version.",
+    "contact": "opensource@menlo.ai",
+    "covers": [
+      "the Linux kernel, with its configuration, the three patches and the device-tree overlays",
+      "U-Boot, with its patch",
+      "the GPL and LGPL packages of the Debian system, including RAUC and libnl"
+    ]
+  }
+}

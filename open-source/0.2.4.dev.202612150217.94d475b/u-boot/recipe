@@ -1,0 +1,70 @@
+# u-boot: the tree that was compiled, rebuilt by ./prepare-source.sh
+archive u-boot-39cd993e5d6296635438e84f4576b3a9bf76f86e.tar.gz 1
+patch patches/armbian/add-board-nanopi-r76s.patch
+patch patches/menlo/asimov-persistent-env-defines.patch
+patch patches/armbian/fix-u-boot-itb-dependency-on-u-boot-dtb.patch
+patch patches/armbian/rk3566-Add-rk3566-to-soc-name.patch
+copy patches/armbian/dt/rk3528-hinlink-h28k.dts arch/arm/dts/rk3528-hinlink-h28k.dts
+copy patches/armbian/dt/rk3568-armsom-sige3.dts arch/arm/dts/rk3568-armsom-sige3.dts
+copy patches/armbian/dt/rk3568-easepi-a2.dts arch/arm/dts/rk3568-easepi-a2.dts
+copy patches/armbian/dt/rk3568-mixtile-edge2.dts arch/arm/dts/rk3568-mixtile-edge2.dts
+copy patches/armbian/dt/rk3568-yy3568.dts arch/arm/dts/rk3568-yy3568.dts
+copy patches/armbian/dt/rk3576-armsom-cm5-io.dts arch/arm/dts/rk3576-armsom-cm5-io.dts
+copy patches/armbian/dt/rk3576-armsom-sige5.dts arch/arm/dts/rk3576-armsom-sige5.dts
+copy patches/armbian/dt/rk3576-bananapi-m5-pro.dts arch/arm/dts/rk3576-bananapi-m5-pro.dts
+copy patches/armbian/dt/rk3576-recomputer-rk3576-devkit.dts arch/arm/dts/rk3576-recomputer-rk3576-devkit.dts
+copy patches/armbian/dt/rk3588-armsom-aim7-io.dts arch/arm/dts/rk3588-armsom-aim7-io.dts
+copy patches/armbian/dt/rk3588-armsom-sige7.dts arch/arm/dts/rk3588-armsom-sige7.dts
+copy patches/armbian/dt/rk3588-armsom-w3.dts arch/arm/dts/rk3588-armsom-w3.dts
+copy patches/armbian/dt/rk3588-blade3-sata.dts arch/arm/dts/rk3588-blade3-sata.dts
+copy patches/armbian/dt/rk3588-blade3.dts arch/arm/dts/rk3588-blade3.dts
+copy patches/armbian/dt/rk3588-blueberry-edge-v12.dts arch/arm/dts/rk3588-blueberry-edge-v12.dts
+copy patches/armbian/dt/rk3588-blueberry-hd3.dts arch/arm/dts/rk3588-blueberry-hd3.dts
+copy patches/armbian/dt/rk3588-cyber-aib.dts arch/arm/dts/rk3588-cyber-aib.dts
+copy patches/armbian/dt/rk3588-easepi-r2.dts arch/arm/dts/rk3588-easepi-r2.dts
+copy patches/armbian/dt/rk3588-nanopc-t6.dts arch/arm/dts/rk3588-nanopc-t6.dts
+copy patches/armbian/dt/rk3588-orangepi-5-max.dts arch/arm/dts/rk3588-orangepi-5-max.dts
+copy patches/armbian/dt/rk3588-orangepi-5-plus.dts arch/arm/dts/rk3588-orangepi-5-plus.dts
+copy patches/armbian/dt/rk3588-orangepi-5-ultra.dts arch/arm/dts/rk3588-orangepi-5-ultra.dts
+copy patches/armbian/dt/rk3588-recomputer-rk3588-devkit.dts arch/arm/dts/rk3588-recomputer-rk3588-devkit.dts
+copy patches/armbian/dt/rk3588s-blueberry-rp01a.dts arch/arm/dts/rk3588s-blueberry-rp01a.dts
+copy patches/armbian/dt/rk3588s-orangepi-5-sata.dts arch/arm/dts/rk3588s-orangepi-5-sata.dts
+copy patches/armbian/dt/rk3588s-orangepi-5.dts arch/arm/dts/rk3588s-orangepi-5.dts
+copy patches/armbian/dt/rk3588s-orangepi-5b.dts arch/arm/dts/rk3588s-orangepi-5b.dts
+copy patches/armbian/dt/rk3588s-retro-lite-cm5.dts arch/arm/dts/rk3588s-retro-lite-cm5.dts
+copy patches/armbian/dt/rk3588s-roc-pc.dts arch/arm/dts/rk3588s-roc-pc.dts
+copy patches/armbian/defconfig/armsom-aim7-io-rk3588_defconfig configs/armsom-aim7-io-rk3588_defconfig
+copy patches/armbian/defconfig/armsom-cm5-io-rk3576_defconfig configs/armsom-cm5-io-rk3576_defconfig
+copy patches/armbian/defconfig/armsom-cm5-rpi-cm4-io-rk3576_defconfig configs/armsom-cm5-rpi-cm4-io-rk3576_defconfig
+copy patches/armbian/defconfig/armsom-sige3-rk3568_defconfig configs/armsom-sige3-rk3568_defconfig
+copy patches/armbian/defconfig/armsom-sige5-rk3576_defconfig configs/armsom-sige5-rk3576_defconfig
+copy patches/armbian/defconfig/armsom-sige7-rk3588_defconfig configs/armsom-sige7-rk3588_defconfig
+copy patches/armbian/defconfig/armsom-w3-rk3588_defconfig configs/armsom-w3-rk3588_defconfig
+copy patches/armbian/defconfig/bananapi-m5-pro-rk3576_defconfig configs/bananapi-m5-pro-rk3576_defconfig
+copy patches/armbian/defconfig/blade3_defconfig configs/blade3_defconfig
+copy patches/armbian/defconfig/blade3_sata_defconfig configs/blade3_sata_defconfig
+copy patches/armbian/defconfig/dshanpi-a1-rk3576_defconfig configs/dshanpi-a1-rk3576_defconfig
+copy patches/armbian/defconfig/easepi-a2-rk3568_defconfig configs/easepi-a2-rk3568_defconfig
+copy patches/armbian/defconfig/easepi-r2-rk3588_defconfig configs/easepi-r2-rk3588_defconfig
+copy patches/armbian/defconfig/hinlink_rk3528_defconfig configs/hinlink_rk3528_defconfig
+copy patches/armbian/defconfig/imb3588_defconfig configs/imb3588_defconfig
+copy patches/armbian/defconfig/mekotronics_r58-rk3588_defconfig configs/mekotronics_r58-rk3588_defconfig
+copy patches/armbian/defconfig/mekotronics_r58hd-rk3588_defconfig configs/mekotronics_r58hd-rk3588_defconfig
+copy patches/armbian/defconfig/mekotronics_r58s2-rk3588_defconfig configs/mekotronics_r58s2-rk3588_defconfig
+copy patches/armbian/defconfig/mekotronics_r58x-rk3588_defconfig configs/mekotronics_r58x-rk3588_defconfig
+copy patches/armbian/defconfig/mixtile-edge2-rk3568_defconfig configs/mixtile-edge2-rk3568_defconfig
+copy patches/armbian/defconfig/nanopc_t6_defconfig configs/nanopc_t6_defconfig
+copy patches/armbian/defconfig/orangepi-5-max-rk3588_defconfig configs/orangepi-5-max-rk3588_defconfig
+copy patches/armbian/defconfig/orangepi-5-plus-rk3588_defconfig configs/orangepi-5-plus-rk3588_defconfig
+copy patches/armbian/defconfig/orangepi-5-rk3588s_defconfig configs/orangepi-5-rk3588s_defconfig
+copy patches/armbian/defconfig/orangepi-5-sata-rk3588s_defconfig configs/orangepi-5-sata-rk3588s_defconfig
+copy patches/armbian/defconfig/orangepi-5-ultra-rk3588_defconfig configs/orangepi-5-ultra-rk3588_defconfig
+copy patches/armbian/defconfig/orangepi-5b-rk3588s_defconfig configs/orangepi-5b-rk3588s_defconfig
+copy patches/armbian/defconfig/radxa_e20c_rk3528_defconfig configs/radxa_e20c_rk3528_defconfig
+copy patches/armbian/defconfig/recomputer-rk3576-devkit_defconfig configs/recomputer-rk3576-devkit_defconfig
+copy patches/armbian/defconfig/recomputer-rk3588-devkit_defconfig configs/recomputer-rk3588-devkit_defconfig
+copy patches/armbian/defconfig/retro-lite-cm5-rk3588s_defconfig configs/retro-lite-cm5-rk3588s_defconfig
+copy patches/armbian/defconfig/rk3588-cyber-aib_defconfig configs/rk3588-cyber-aib_defconfig
+copy patches/armbian/defconfig/roc-pc-rk3588s_defconfig configs/roc-pc-rk3588s_defconfig
+copy patches/armbian/defconfig/yy3568-rk3568_defconfig configs/yy3568-rk3568_defconfig
+tree 7c8d6ddba1e8e2f841a694e370b9268c9a7ec366
