@@ -1,43 +1,46 @@
 # Simulation Model
 
-URDF and MuJoCo models for two Asimov v1 configurations:
+URDF and MuJoCo (MJCF) models for Asimov v1, built for locomotion policy training and hardware-in-the-loop testing. Two configurations of the same robot:
 
-- `asimov_1_25dof`: 25 revolute joints and 26 STL meshes; its links match the shared links of the 27-DOF model (joint zero angles keep the 25-DOF convention). The MJCF has a floating base and friction-tuned foot contacts for locomotion training. Actuators are configured by the training code.
-- `asimov_1_27dof`: 27 body joints plus two gripper drivers and ten coupled gripper joints, using 42 meshes. The MJCF has a fixed base, primitive collision geoms (body and foot geoms shared with the 25-DOF model, plus forearm and gripper primitives), gripper coupling constraints, and two gripper motors.
+| | `asimov_1_25dof` | `asimov_1_27dof` |
+|---|---|---|
+| Hinge joints | 25 | 39: 27 body joints, 2 gripper drivers, 10 coupled gripper joints |
+| Gripper coupling | — | 10 equality constraints (from the URDF `<mimic>` joints) |
+| STL meshes | 28 | 46 |
 
 ## Contents
 
 ```
-sim-model/
-├── asimov_1_25dof/
-│   ├── urdf/
-│   │   └── asimov_1_25dof.urdf
-│   ├── xml/
-│   │   └── asimov_1_25dof.xml
-│   └── meshes/          26 STL meshes
-└── asimov_1_27dof/
-    ├── urdf/
-    │   └── asimov_1_27dof.urdf
-    ├── xml/
-    │   └── asimov_1_27dof.xml
-    └── meshes/          42 STL meshes
+urdf/asimov_1_27dof.urdf    27-DOF model
+urdf/asimov_1_25dof.urdf    25-DOF model
+xmls/asimov_1_27dof.xml     MuJoCo model of each
+xmls/asimov_1_25dof.xml
+assets/meshes/              STL meshes, shared by both configurations
+motors.yaml                 motor specs by part number: armature, torque, speed, friction
 ```
 
-Each variant's URDF and MJCF share its `meshes/` directory. All asset paths are relative to the model files. The 27-DOF waist and gripper base STLs are decimated to 195,000 triangles to stay under MuJoCo's 200,000-triangle STL limit (max surface deviation < 0.7 mm). Keep any re-exported mesh under that limit.
+Each actuated joint in the URDFs names its motor (`motor="<part number>"`), and `motors.yaml` holds that motor's parameters: read the two together. All mesh paths are relative to the model files.
+
+What the MuJoCo XMLs contain:
+
+- **Floating base** (`floating_base` free joint); the robot starts standing on the floor.
+- **No actuators.** The XMLs define none; the training sim configures them. Each actuated joint carries the `armature` and `frictionloss` of its motor in `motors.yaml`, and an `actuatorfrcrange` from the URDF effort limit.
+- **Friction-tuned foot contacts:** box collision geoms on the soles (class `foot`, friction 0.6), and `left_foot` / `right_foot` sites at the centre of each sole.
+- **IMU:** an `imu` site (LSM6DSV on the motion control board) with gyro, velocimeter, accelerometer and orientation sensors, plus root angular momentum.
+- Standalone physics options, a floor, lights and cameras for the MuJoCo viewer. The training sim sets its own physics options.
 
 ## Usage
 
-From `sim-model/`, open either MJCF:
+From this folder:
 
 ```bash
-python3 -m mujoco.viewer --mjcf=asimov_1_25dof/xml/asimov_1_25dof.xml
-python3 -m mujoco.viewer --mjcf=asimov_1_27dof/xml/asimov_1_27dof.xml
+python3 -m mujoco.viewer --mjcf=xmls/asimov_1_25dof.xml
+python3 -m mujoco.viewer --mjcf=xmls/asimov_1_27dof.xml
 ```
 
-Validated with [MuJoCo](https://mujoco.org/) 3.4.0. The URDF files also include MuJoCo compiler settings to resolve their relative mesh paths and retain visual geometry when imported directly.
+Every URDF passes `check_urdf` (urdfdom) and an inertia check, and every model loads in [MuJoCo](https://mujoco.org/) 3.17.0.
 
 ## Resources
 
-- [Locomotion Control guide](https://manual.asimov.inc/v1/locomotion) — policy training, control modes, and hardware-in-the-loop setup
-- [Asimov API](https://manual.asimov.inc/v1/api) — deploy policies to the real robot
+- [Locomotion Control guide](https://github.com/asimovinc/cyclotron) — policy training and evaluation (cyclotron)
 - [Discord](https://discord.gg/HzDfGN7kUw) — questions and discussion
